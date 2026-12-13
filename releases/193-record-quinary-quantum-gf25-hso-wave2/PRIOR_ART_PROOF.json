@@ -1,0 +1,19 @@
+{
+  "verified_at_utc": "2026-12-13T23:51:58Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "Strongest comparable prior results are the live lower bounds in M. Grassl's quantum code tables (https://www.codetables.de/QECC/, q=5 over GF(25), footer 'Last change: 10.06.2024'), fetched for all 29 cells on 2026-12-14. Each is exactly one below the release's value: [[19,5]] 6-8, [[20,0]] 9-11, [[20,3]] 7-9, [[20,4]] 7-9, [[20,5]] 6-8, [[21,4]] 7-9, [[23,3]] 8-11, [[23,5]] 7-10, [[24,2]] 9-12, [[24,3]] 8-11, [[24,4]] 8-11, [[25,2]] 9-12, [[29,3]] 10-14, [[29,5]] 9-13, [[29,13]] 6-9, [[30,1]] 11-15, [[30,2]] 11-15, [[30,3]] 10-14, [[30,4]] 10-14, [[30,5]] 9-13, [[30,6]] 9-13, [[30,11]] 7-10, [[30,12]] 7-10, [[31,2]] 11-15, [[31,4]] 10-14, [[36,13]] 8-12, [[36,14]] 8-11, [[36,20]] 6-8, [[37,14]] 8-12. Other q=5 literature found at lengths 19-37 does not tie or beat any cell: arXiv:2210.08716 Table 7 ([[22,10,6]]_5, [[26,12,6]]_5, [[26,16,5]]_5, [[32,26,5]]_5), arXiv:2412.13613v3 ([[31,15,7]]_5, [[31,12,8]]_5, [[31,24,4]]_5, [[31,14,>=7]]_5), arXiv:2405.15057v2 Table II ([[24,11,6]]_5, [[31,7,10]]_5, [[31,9,9]]_5, [[35,15,8]]_5).",
+  "sources_checked": [
+    "https://www.codetables.de/QECC/QECC.php?q=25&n=30&k=2 (Grassl live table; all 29 claimed (n,k) cells fetched, footer 'Last change: 10.06.2024')",
+    "https://arxiv.org/abs/2210.08716 (Guan, Li, Lu, Liu, Song, dual-containing quasi-cyclic codes; Table 7 q=5 codes read via https://ar5iv.labs.arxiv.org/html/2210.08716)",
+    "https://arxiv.org/html/2412.13613v3 (Bag, Dinh, Panario, New Nonbinary Quantum Codes from Quasi-Twisted Codes with Scalar and Matrix Twists)",
+    "https://arxiv.org/html/2405.15057v2 (Ezerman, Grassl, Ling, Özbudak, Özkaya, Nearly Self-Orthogonal Quasi-Twisted Codes; Tables I-II read, Hermitian tables VI-VIII not reachable)",
+    "https://arxiv.org/html/quant-ph/0508070v2 (Ketkar, Klappenecker, Kumar, Sarvepalli, Nonbinary stabilizer codes over finite fields)",
+    "https://www.arxiv.org/pdf/1601.00144 (Sangwisut, Jitman, Udomkavanich, constacyclic and quasi-twisted Hermitian self-dual codes; search snippet only)",
+    "https://arxiv.org/html/2603.06309v1 (Hermitian duals of index-2 quasi-twisted codes; search snippet only)",
+    "https://arxiv.org/html/2511.02813v3 (self-orthogonal quasi-cyclic codes from constituent codes; search snippet only)",
+    "https://arxiv.org/abs/2012.11998 (Galindo, Hernando, Hermitian self-orthogonal q^{2m}-ary construction; search snippet only)",
+    "https://arxiv.org/pdf/1803.07927 (quantum MDS codes from constacyclic codes; search snippet only)",
+    "eprint.iacr.org (search returned no relevant results)",
+    "GitHub / public repositories (search for the headline parameters returned no hits)"
+  ]
+}

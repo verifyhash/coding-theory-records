@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.9.0` | `2026-12-13T23:51:58Z` | **New Record Quinary Quantum Stabilizer Codes over GF(25) (Lengths 19-37, Wave 2)** | [`10.5281/zenodo.25169467`](https://doi.org/10.5281/zenodo.25169467) | [`releases/193-record-quinary-quantum-gf25-hso-wave2/`](releases/193-record-quinary-quantum-gf25-hso-wave2/) |
 | `v1.8.0` | `2026-12-13T23:21:40Z` | **New Record Octonary Quantum Stabilizer Codes over GF(64) (Lengths 20-31)** | [`10.5281/zenodo.25169007`](https://doi.org/10.5281/zenodo.25169007) | [`releases/192-record-octonary-quantum-gf64-hso-wave2/`](releases/192-record-octonary-quantum-gf64-hso-wave2/) |
 | `v1.7.0` | `2026-12-13T22:46:00Z` | **11 New Record Binary Linear Codes over GF(2) (k in {17, 18, 22, 23})** | [`10.5281/zenodo.25168343`](https://doi.org/10.5281/zenodo.25168343) | [`releases/191-record-binary-linear-codes-gf2-wave3/`](releases/191-record-binary-linear-codes-gf2-wave3/) |
 | `v1.6.0` | `2026-12-13T22:24:08Z` | **New Record Septenary Quantum Stabilizer Codes [[15, 5, 6]]_7 (Quantum MDS) and [[20, 2, 9]]_7 from Explicit GF(49)-Linear Hermitian Self-Orthogonal Quasi-Cyclic Codes** | [`10.5281/zenodo.25168035`](https://doi.org/10.5281/zenodo.25168035) | [`releases/188-record-septenary-quantum-gf49-qmds-wave2/`](releases/188-record-septenary-quantum-gf49-qmds-wave2/) |
