@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use these explicit GF(64)-linear Hermitian self-orthogonal codes or verifiers, please cite this release."
+title: "New Record Octonary Quantum Stabilizer Codes [[n, k, d]]_8 from Explicit GF(64)-Linear Hermitian Self-Orthogonal Codes"
+version: "1.3.0"
+date-released: "2026-12-13"
+license: "MIT"
+authors:
+  - name: "VerifyHash Research"
+repository-code: "https://github.com/verifyhash/coding-theory-records"
+doi: "10.5281/zenodo.25167344"

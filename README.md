@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.3.0` | `2026-12-13T21:43:26Z` | **New Record Octonary Quantum Stabilizer Codes [[n, k, d]]_8 from Explicit GF(64)-Linear Hermitian Self-Orthogonal Codes** | [`10.5281/zenodo.25167344`](https://doi.org/10.5281/zenodo.25167344) | [`releases/181-record-octonary-quantum-gf64-hso/`](releases/181-record-octonary-quantum-gf64-hso/) |
 | `v1.2.0` | `2026-12-13T19:47:37Z` | **New Record Constant-Weight Binary Code: A(28, 8, 11) >= 3879** | [`10.5281/zenodo.25165278`](https://doi.org/10.5281/zenodo.25165278) | [`releases/185-record-constant-weight-code-a28-8-11-3879/`](releases/185-record-constant-weight-code-a28-8-11-3879/) |
 | `v1.1.0` | `2026-12-13T13:51:34Z` | **Five New High-Distance (d_perp in {9, 11}) Quaternary Hermitian Self-Orthogonal Codes Improving Open CRSS Stabilizer Bounds** | [`10.5281/zenodo.25156258`](https://doi.org/10.5281/zenodo.25156258) | [`releases/166-record-hso-crss-codes-wave4/`](releases/166-record-hso-crss-codes-wave4/) |
 | `v1.0.0` | `2026-12-13T13:36:48Z` | **New Best-Known Ternary Euclidean LCD Codes and Quaternary Hermitian LCD Code (Wave 5)** | [`10.5281/zenodo.25155891`](https://doi.org/10.5281/zenodo.25155891) | [`releases/170-record-lcd-codes-gf3-gf4-wave5/`](releases/170-record-lcd-codes-gf3-gf4-wave5/) |

@@ -1,0 +1,17 @@
+{
+  "verified_at_utc": "2026-12-13T21:43:26Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "Best prior lower bounds are the live codetables.de quoct entries (Grassl, color table last changed 23.05.2024, detail pages 10.06.2024): [[13,3,5]]_8, [[14,2,6]]_8, [[15,5,5]]_8, [[19,3,7]]_8, [[20,4,7]]_8, [[31,13,7]]_8, [[20,3,7]]_8, with upper bounds 6, 7, 6, 9, 9, 10, 9. Grassl–Rötteler (ISIT 2015, arXiv:1502.05267, Sec. VI.F) give q=8 QMDS codes only for d=6 at n in {16, 18..65} and d=7 at n in {24..65}. Ball–Vilar (arXiv:2106.10180, Thm 4.3) imply that no Hermitian self-orthogonal truncated GRS code [n,5]_64 exists below n=16, nor [n,6]_64 below n=24, so no GRS-based construction reaches [[13,3,6]]_8, [[15,5,6]]_8 or [[14,2,7]]_8. No public source was found that ties or beats any of the 7 claimed entries.",
+  "sources_checked": [
+    "https://codetables.de/QECC/QECC.php?q=64&n=13&k=3 (and the same page for (n,k) = (14,2), (15,5), (19,3), (20,4), (31,13), (20,3)) — live bounds 5-6, 6-7, 5-6, 7-9, 7-9, 7-10, 7-9; all match README and PRIOR_ART_PROOF.json",
+    "https://codetables.de/QECC/Tables_color.php?q=64&n0=1&n1=35&k0=0&k1=15 — quoct table [[n,k,d]]_8, footer 'Last change: 23.05.2024' (matches README)",
+    "https://ar5iv.labs.arxiv.org/html/1502.05267 — Grassl & Rötteler, Quantum MDS Codes over Small Fields (ISIT 2015), Sec. VI.F: q=8 d=6 lengths 16,18..65 (17 not found); d=7 lengths 24..65",
+    "https://ar5iv.labs.arxiv.org/html/2106.10180 — Ball & Vilar, Determining when a truncated generalised Reed-Solomon code is Hermitian self-orthogonal (IEEE TIT 2022), Thm 4.3: minimum HSO GRS length q(k+1-q/2) for q even",
+    "https://ar5iv.labs.arxiv.org/html/1907.04391 — Ball, Some constructions of quantum MDS codes (DCC 2021): q=8 results only at length 65 and a k=9 non-existence remark",
+    "https://arxiv.org/pdf/2503.13069 — New quantum codes from homothetic-BCH codes ([[91,55,>=11]]_8, [[92,55,>=11]]_8; no overlap)",
+    "https://arxiv.org/pdf/2302.06169 and https://arxiv.org/pdf/2501.17010 — QMDS from Hermitian self-orthogonal GRS codes (search hits only, not read in full; GRS-based, so excluded at these lengths by Ball–Vilar)",
+    "https://arxiv.org/abs/2511.02813 — Self-orthogonal quasi-cyclic codes via constituent codes (search hit only; no q=8 overlap seen)",
+    "eprint.iacr.org / arxiv.org site-restricted search for GF(8)/F_64 Hermitian self-orthogonal quantum code records 2025-2026 — no hit for any of the 7 parameter sets",
+    "Exact-parameter search for [[13,3,6]]_8, [[14,2,7]]_8, [[15,5,6]]_8, [[19,3,8]]_8, [[20,4,8]]_8, [[31,13,8]]_8 — no hit"
+  ]
+}

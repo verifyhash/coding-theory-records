@@ -1,0 +1,22 @@
+{
+  "title": "New Record Octonary Quantum Stabilizer Codes [[n, k, d]]_8 from Explicit GF(64)-Linear Hermitian Self-Orthogonal Codes",
+  "upload_type": "dataset",
+  "description": "Six explicit GF(64)-linear Hermitian self-orthogonal codes yielding six pure octonary (q=8) quantum stabilizer codes [[13,3,6]]_8, [[14,2,7]]_8, [[15,5,6]]_8 (three quantum MDS upper-bound closures), [[19,3,8]]_8, [[20,4,8]]_8, and [[31,13,8]]_8, plus one single-step propagation corollary [[20,3,>=8]]_8, strictly improving 7 open bounds in Grassl's live codetables.de (q=8) with independent zero-symmetry Python, C++20, and Magma verifiers.",
+  "creators": [
+    {
+      "name": "VerifyHash Research"
+    }
+  ],
+  "keywords": [
+    "quantum error-correcting codes",
+    "octonary quantum stabilizer codes",
+    "quantum MDS codes",
+    "Hermitian self-orthogonal codes",
+    "GF(64)",
+    "bordered quasi-cyclic codes",
+    "codetables.de"
+  ],
+  "license": "MIT",
+  "version": "1.3.0",
+  "publication_date": "2026-12-13"
+}
