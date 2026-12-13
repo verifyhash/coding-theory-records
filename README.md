@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.5.0` | `2026-12-13T22:05:09Z` | **New Record Ternary Quantum Stabilizer Codes [[n, k, d]]_3 from Explicit GF(9)-Linear Hermitian Self-Orthogonal Codes (Wave 2)** | [`10.5281/zenodo.25167765`](https://doi.org/10.5281/zenodo.25167765) | [`releases/184-record-ternary-quantum-gf9-hso-wave2/`](releases/184-record-ternary-quantum-gf9-hso-wave2/) |
 | `v1.4.0` | `2026-12-13T21:55:58Z` | **New Record Quaternary Quantum Stabilizer Codes [[n, k, d]]_4 from Explicit GF(16)-Linear Hermitian Self-Orthogonal Codes (Wave 2)** | [`10.5281/zenodo.25167544`](https://doi.org/10.5281/zenodo.25167544) | [`releases/186-record-quaternary-quantum-gf16-hso-wave2/`](releases/186-record-quaternary-quantum-gf16-hso-wave2/) |
 | `v1.3.0` | `2026-12-13T21:43:26Z` | **New Record Octonary Quantum Stabilizer Codes [[n, k, d]]_8 from Explicit GF(64)-Linear Hermitian Self-Orthogonal Codes** | [`10.5281/zenodo.25167344`](https://doi.org/10.5281/zenodo.25167344) | [`releases/181-record-octonary-quantum-gf64-hso/`](releases/181-record-octonary-quantum-gf64-hso/) |
 | `v1.2.0` | `2026-12-13T19:47:37Z` | **New Record Constant-Weight Binary Code: A(28, 8, 11) >= 3879** | [`10.5281/zenodo.25165278`](https://doi.org/10.5281/zenodo.25165278) | [`releases/185-record-constant-weight-code-a28-8-11-3879/`](releases/185-record-constant-weight-code-a28-8-11-3879/) |

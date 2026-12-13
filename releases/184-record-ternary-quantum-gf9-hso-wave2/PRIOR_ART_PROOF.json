@@ -1,0 +1,21 @@
+{
+  "verified_at_utc": "2026-12-13T22:05:09Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "Markus Grassl, codetables.de quantum code tables (q=9 pages, headed [[n,k]]_3), fetched live 2026-12-13: lower..upper bounds [[13,1]] 5..6, [[20,10]] 4..5, [[21,5]] 6..8, [[22,5]] 6..8, [[22,6]] 6..8, [[23,6]] 6..8, [[28,8]] 7..10, [[29,8]] 7..10, [[31,13]] 6..9, [[35,17]] 6..9, [[43,23]] 6..9. Every claimed d exceeds the listed lower bound by exactly 1, and the two claimed closures equal the listed upper bounds. No public source found that states any of the 11 parameter sets or a dominating code. Caveat: the codetables footer is dated 10.06.2024, and two 2026 journal papers claiming new record ternary codes (Zhang-Li-Xing, IJTP 65:84; QIP 25:14) could not be read, so their parameters are unverified in either direction.",
+  "sources_checked": [
+    "https://codetables.de/QECC.php?q=9&n=13&k=1 (plus the 10 other per-cell pages for (20,10),(21,5),(22,6),(28,8),(31,13),(35,17),(43,23),(22,5),(23,6),(29,8); all 11 fetched live 2026-12-13, bounds match README exactly: 5..6, 4..5, 6..8, 6..8, 7..10, 6..9, 6..9, 6..9, 6..8, 6..8, 7..10; footer 'Last change: 10.06.2024')",
+    "https://arxiv.org/pdf/1906.04964 (Ezerman-Ling-Ozkaya-Sole, Good Stabilizer Codes from Quasi-Cyclic Codes over F4 and F9) - search hit, cited in README",
+    "https://arxiv.org/pdf/2405.15057 (Ezerman-Grassl-Ling-Ozbudak-Ozkaya, nearly self-orthogonal QT codes) - search hit, cited in README",
+    "https://arxiv.org/pdf/2412.13613 (Bag-Dinh-Panario, QT codes with scalar and matrix twists) - search hit, cited in README",
+    "https://arxiv.org/pdf/2009.02543 (Lv-Li-Yao, extended QC quantum codes) - search hit, cited in README",
+    "https://arxiv.org/pdf/2312.12288 (Seneviratne et al., qutrit MDC codes; lengths 51-57 only) - search hit, cited in README",
+    "https://www.jstage.jst.go.jp/article/transfun/E108.A/2/E108.A_2024EAP1055/_article (Z. Li et al., IEICE E108-A(2) 2025, 16 new ternary codes; tables not readable) - cited in README",
+    "https://link.springer.com/article/10.1007/s10773-026-06280-x (Zhang, Li, Xing, Some New Ternary Quantum Stabilizer Codes From Classical Quasi-twisted Codes, Int J Theor Phys 65:84, 9 Mar 2026; abstract claims six record-breaking ternary codes; login-walled, parameters NOT readable; NOT cited in README)",
+    "https://link.springer.com/article/10.1007/s11128-025-05035-7 (Galois duals of 1-generator quasi-twisted codes and their applications in quantum codes construction, Quantum Inf Process 25:14, 2026; abstract claims three record-improving codes; parameters NOT readable; NOT cited in README)",
+    "https://arxiv.org/abs/2607.02170 (Generalized Extended Codes with Applications in Entanglement-Assisted Qubit and Qutrit Codes; EA codes only in the parts read, not comparable)",
+    "https://arxiv.org/pdf/1106.2428 and https://www.ii.uib.no/~larsed/nonbinary/ (Danielsen, Hermitian self-dual additive GF(9) codes, n<=12; not comparable)",
+    "https://arxiv.org/pdf/1912.05142 (Constructions of quasi-twisted quantum codes; search hit, PDF fetch returned 404, not read)",
+    "WebSearch site:eprint.iacr.org ternary quantum stabilizer GF(9) Hermitian self-orthogonal quasi-cyclic: zero IACR ePrint results",
+    "WebSearch for exact strings [[13,1,6]]_3, [[20,10,5]]_3, [[21,5,7]]_3, [[22,6,7]]_3, [[28,8,8]]_3, [[31,13,7]], [[35,17,7]], [[43,23,7]] and for GitHub/qutrit code databases: no source reporting any of these parameter sets"
+  ]
+}

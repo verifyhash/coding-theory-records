@@ -1,0 +1,148 @@
+{
+  "release_id": "184",
+  "slug": "record-ternary-quantum-gf9-hso-wave2",
+  "alphabet_q": 3,
+  "classical_field": "GF(9) = F_3[i]/(i^2+1)",
+  "direct_explicit_count": 8,
+  "ub_closures_count": 2,
+  "corollary_count": 3,
+  "total_codetables_improvements": 11,
+  "codes": [
+    {
+      "code_id": "q3_13_1_d6",
+      "file": "codes/q3_13_1_d6.json",
+      "n": 13,
+      "k": 1,
+      "r": 6,
+      "d_exact": 6,
+      "pure": true,
+      "structure": "Bordered 6-quasi-cyclic (m=2, ell=6, b=1, lam=1, border_omega=-1)",
+      "codetables_live_lb": 5,
+      "codetables_live_ub": 6,
+      "closes_upper_bound": true
+    },
+    {
+      "code_id": "q3_20_10_d5",
+      "file": "codes/q3_20_10_d5.json",
+      "n": 20,
+      "k": 10,
+      "r": 5,
+      "d_exact": 5,
+      "pure": true,
+      "structure": "4-quasi-cyclic (m=5, ell=4, b=0, lam=1)",
+      "codetables_live_lb": 4,
+      "codetables_live_ub": 5,
+      "closes_upper_bound": true
+    },
+    {
+      "code_id": "q3_21_5_d7",
+      "file": "codes/q3_21_5_d7.json",
+      "n": 21,
+      "k": 5,
+      "r": 8,
+      "d_exact": 7,
+      "pure": true,
+      "structure": "Bordered 4-quasi-cyclic (m=5, ell=4, b=1, lam=1, border_omega=1)",
+      "codetables_live_lb": 6,
+      "codetables_live_ub": 8,
+      "closes_upper_bound": false
+    },
+    {
+      "code_id": "q3_22_6_d7",
+      "file": "codes/q3_22_6_d7.json",
+      "n": 22,
+      "k": 6,
+      "r": 8,
+      "d_exact": 7,
+      "pure": true,
+      "structure": "Bordered negacyclic 3-quasi-twisted (m=7, ell=3, b=1, lam=-1, border_omega=-1)",
+      "codetables_live_lb": 6,
+      "codetables_live_ub": 8,
+      "closes_upper_bound": false
+    },
+    {
+      "code_id": "q3_28_8_d8",
+      "file": "codes/q3_28_8_d8.json",
+      "n": 28,
+      "k": 8,
+      "r": 10,
+      "d_exact": 8,
+      "pure": true,
+      "structure": "Negacyclic 2-quasi-twisted (m=14, ell=2, b=0, lam=-1)",
+      "codetables_live_lb": 7,
+      "codetables_live_ub": 10,
+      "closes_upper_bound": false
+    },
+    {
+      "code_id": "q3_31_13_d7",
+      "file": "codes/q3_31_13_d7.json",
+      "n": 31,
+      "k": 13,
+      "r": 9,
+      "d_exact": 7,
+      "pure": true,
+      "structure": "Bordered 3-quasi-cyclic (m=10, ell=3, b=1, lam=1, border_omega=-1)",
+      "codetables_live_lb": 6,
+      "codetables_live_ub": 9,
+      "closes_upper_bound": false
+    },
+    {
+      "code_id": "q3_35_17_d7",
+      "file": "codes/q3_35_17_d7.json",
+      "n": 35,
+      "k": 17,
+      "r": 9,
+      "d_exact": 7,
+      "pure": true,
+      "structure": "Bordered 2-quasi-cyclic (m=17, ell=2, b=1, lam=1, border_omega=1)",
+      "codetables_live_lb": 6,
+      "codetables_live_ub": 9,
+      "closes_upper_bound": false
+    },
+    {
+      "code_id": "q3_43_23_d7",
+      "file": "codes/q3_43_23_d7.json",
+      "n": 43,
+      "k": 23,
+      "r": 10,
+      "d_exact": 7,
+      "pure": true,
+      "structure": "Bordered 3-quasi-cyclic (m=14, ell=3, b=1, lam=1, border_omega=-1)",
+      "codetables_live_lb": 6,
+      "codetables_live_ub": 9,
+      "closes_upper_bound": false
+    }
+  ],
+  "corollaries": [
+    {
+      "n": 22,
+      "k": 5,
+      "d_lb": 7,
+      "ct_lb": 6,
+      "ct_ub": 8,
+      "parent": "q3_21_5_d7",
+      "parent_label": "[[21,5,7]]_3",
+      "rule": "Single-step lengthening (Ketkar et al. 2006, Cor. 20(c))"
+    },
+    {
+      "n": 23,
+      "k": 6,
+      "d_lb": 7,
+      "ct_lb": 6,
+      "ct_ub": 8,
+      "parent": "q3_22_6_d7",
+      "parent_label": "[[22,6,7]]_3",
+      "rule": "Single-step lengthening (Ketkar et al. 2006, Cor. 20(c))"
+    },
+    {
+      "n": 29,
+      "k": 8,
+      "d_lb": 8,
+      "ct_lb": 7,
+      "ct_ub": 10,
+      "parent": "q3_28_8_d8",
+      "parent_label": "[[28,8,8]]_3",
+      "rule": "Single-step lengthening (Ketkar et al. 2006, Cor. 20(c))"
+    }
+  ]
+}

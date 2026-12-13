@@ -1,0 +1,20 @@
+{
+  "title": "New Record Ternary Quantum Stabilizer Codes [[n, k, d]]_3 from Explicit GF(9)-Linear Hermitian Self-Orthogonal Codes (Wave 2)",
+  "upload_type": "dataset",
+  "publication_date": "2026-12-13",
+  "description": "8 explicit GF(9)-linear Hermitian self-orthogonal codes yielding 8 pure ternary quantum stabilizer codes ([[13,1,6]]_3 and [[20,10,5]]_3 exact UB closures; [[21,5,7]]_3, [[22,6,7]]_3, [[28,8,8]]_3, [[31,13,7]]_3, [[35,17,7]]_3, [[43,23,7]]_3) plus 3 single-step lengthening corollaries strictly raising 11 open lower bounds on live codetables.de (q=3), with zero-symmetry exact C++20, Python, and Magma verifiers.",
+  "creators": [
+    {
+      "name": "VerifyHash Research"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "quantum error-correcting codes",
+    "ternary quantum codes",
+    "GF(9)",
+    "Hermitian self-orthogonal codes",
+    "codetables.de"
+  ],
+  "version": "1.5.0"
+}

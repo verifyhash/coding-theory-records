@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use these explicit GF(9) Hermitian self-orthogonal codes or ternary quantum stabilizer codes, please cite this dataset."
+title: "New Record Ternary Quantum Stabilizer Codes [[n, k, d]]_3 from Explicit GF(9)-Linear Hermitian Self-Orthogonal Codes (Wave 2)"
+version: "1.5.0"
+date-released: "2026-12-13"
+license: "MIT"
+authors:
+  - name: "VerifyHash Research"
+keywords:
+  - "quantum error-correcting codes"
+  - "ternary quantum stabilizer codes"
+  - "Hermitian self-orthogonal codes"
+  - "GF(9)"
+  - "quasi-cyclic codes"
+  - "quasi-twisted codes"
+  - "codetables.de"
+repository-code: "https://github.com/verifyhash/coding-theory-records"
+doi: "10.5281/zenodo.25167765"
