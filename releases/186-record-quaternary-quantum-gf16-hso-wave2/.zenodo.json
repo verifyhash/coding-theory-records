@@ -1,0 +1,20 @@
+{
+  "title": "New Record Quaternary Quantum Stabilizer Codes [[n, k, d]]_4 from Explicit GF(16)-Linear Hermitian Self-Orthogonal Codes (Wave 2)",
+  "upload_type": "dataset",
+  "publication_date": "2026-12-13",
+  "description": "9 explicit GF(16)-linear Hermitian self-orthogonal codes yielding 9 pure quaternary quantum stabilizer codes ([[17,3,7]]_4 and [[23,13,5]]_4 exact UB closures; [[16,4,6]]_4, [[21,9,6]]_4, [[22,4,8]]_4, [[22,6,7]]_4, [[26,8,8]]_4, [[27,11,7]]_4, [[28,12,7]]_4) + 7 single-step propagation corollaries strictly improving 16 open lower bounds on live codetables.de (q=4). Includes zero-symmetry exact C++20, Python, and Magma verifiers.",
+  "creators": [
+    {
+      "name": "VerifyHash Research"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "quantum error-correcting codes",
+    "quaternary quantum codes",
+    "GF(16)",
+    "Hermitian self-orthogonal codes",
+    "codetables.de"
+  ],
+  "version": "1.4.0"
+}

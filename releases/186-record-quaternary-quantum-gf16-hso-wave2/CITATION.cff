@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use these explicit GF(16) Hermitian self-orthogonal codes or quaternary quantum stabilizer codes, please cite this dataset."
+title: "New Record Quaternary Quantum Stabilizer Codes [[n, k, d]]_4 from Explicit GF(16)-Linear Hermitian Self-Orthogonal Codes (Wave 2)"
+version: "1.4.0"
+date-released: "2026-12-13"
+license: "MIT"
+authors:
+  - name: "VerifyHash Research"
+keywords:
+  - "quantum error-correcting codes"
+  - "quaternary quantum stabilizer codes"
+  - "Hermitian self-orthogonal codes"
+  - "GF(16)"
+  - "quasi-cyclic codes"
+  - "bordered quasi-cyclic codes"
+  - "codetables.de"
+repository-code: "https://github.com/verifyhash/coding-theory-records"
+doi: "10.5281/zenodo.25167544"

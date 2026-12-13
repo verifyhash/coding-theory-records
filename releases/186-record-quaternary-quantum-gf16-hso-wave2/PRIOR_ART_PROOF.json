@@ -1,0 +1,22 @@
+{
+  "verified_at_utc": "2026-12-13T21:55:58Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "M. Grassl, codetables.de, 'Bounds on the minimum distance of additive quantum codes', q=16 index (page heading [[n,k]]4), per-cell pages last changed 10.06.2024, fetched live 2026-12-13. Lower..upper bounds: [[16,4]] 5..7, [[17,3]] 6..7, [[21,9]] 5..7, [[22,4]] 7..10, [[22,6]] 6..9, [[23,13]] 4..5, [[26,8]] 7..9, [[27,11]] 6..8, [[28,12]] 6..8; corollary cells [[17,2]] 6..8, [[18,3]] 6..8, [[23,4]] 7..10, [[26,7]] 7..10, [[27,8]] 7..10, [[27,10]] 6..9, [[29,12]] 6..9. All lower bounds there come from stored generator matrices dated 2010. Closest newer literature results are from Ezerman et al. (arXiv:2405.15057): [[22,5,7]]_4 and [[27,7,8]]_4, each one dimension short of the claimed [[22,6,7]]_4 and [[27,8,>=8]]_4. No source read ties or beats any of the 16 claimed cells.",
+  "sources_checked": [
+    "https://codetables.de/QECC.php?q=16&n=16&k=4 (and the 15 other per-cell pages (17,3),(21,9),(22,4),(22,6),(23,13),(26,8),(27,11),(28,12),(17,2),(18,3),(23,4),(26,7),(27,8),(27,10),(29,12); all 16 fetched live 2026-12-13, heading 'Bounds on [[n,k]]4', footer 'Last change: 10.06.2024'; every lower..upper bound matches README exactly)",
+    "https://arxiv.org/html/2405.15057v2 (Ezerman, Grassl, Ling, Özbudak, Özkaya, IEEE TIT 2025; q=4 codes read: [[15,3,6]]_4, [[21,11,5]]_4, [[22,10,6]]_4, [[22,5,7]]_4 verbatim; [[23,7,7]]_4, [[27,7,8]]_4, [[28,8,8]]_4, [[29,9,8]]_4, [[30,10,8]]_4, [[30,20,5]]_4 from a partial read of Table V; none ties or beats any of the 16 cells)",
+    "https://arxiv.org/html/2606.14253 (Cao, Zhou, 'Quantum codes and optimal pure quantum (r,δ)-LRCs via the MP construction', June 2026; 4-ary records found: [[30,6,>=10]]_4, [[31,6,>=10]]_4, [[30,5,>=10]]_4; no overlap; Tables III/IV not fully read; NOT cited in README)",
+    "https://arxiv.org/html/2412.13613 (Bag, Dinh, Panario; tables cover q=3,5,7 only, no q=4 codes)",
+    "https://arxiv.org/abs/2108.03567 (Aydin, Liu, Yoshino, 'A Database of Quantum Codes', covers F_{q^2} for q<=29; its database site quantumcodes.info was unreachable (ECONNRESET on 4 attempts), so its q=4 entries were NOT checked; NOT cited in README)",
+    "https://arxiv.org/abs/2412.13616 (Bag, Panario, 'Quantum Codes from Group Codes'; existence and title confirmed)",
+    "https://arxiv.org/abs/2512.16482 (Campion, Hernando, McGuire; existence and title confirmed)",
+    "https://arxiv.org/abs/2603.06309 (Abdukhalikov, Verma; existence and title confirmed)",
+    "https://arxiv.org/abs/2607.12242 (Lu, Yang, Liu, Fu, Guo; existence and title confirmed)",
+    "https://arxiv.org/abs/2611.13963 (Heng, Xie; existence and title confirmed)",
+    "https://arxiv.org/abs/2501.17010 (Campion, Hernando, McGuire; existence and title confirmed)",
+    "https://arxiv.org/abs/2401.15265 (Harada, DCC 2024; existence and title confirmed)",
+    "https://arxiv.org/pdf/1912.05142 (Constructions of quasi-twisted quantum codes, F_9/F_16; fetch returned 404, not read)",
+    "https://www.ii.uib.no/~larsed/nonbinary/ (Danielsen database of self-dual additive codes over GF(4)/GF(9)/GF(16)/GF(25); appeared in search results only, not opened)",
+    "WebSearch incl. site:eprint.iacr.org and GitHub queries for the exact parameter strings [[17,3,7]]_4, [[23,13,5]]_4, [[22,4,8]]_4, [[26,8,8]]_4, [[16,4,6]], [[21,9,6]], [[27,11,7]], [[28,12,7]]: no hits (no IACR ePrint or GitHub source lists these codes)"
+  ]
+}
