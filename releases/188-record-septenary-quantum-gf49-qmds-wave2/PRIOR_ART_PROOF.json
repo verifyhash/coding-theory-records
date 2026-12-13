@@ -1,0 +1,18 @@
+{
+  "verified_at_utc": "2026-12-13T22:24:08Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "Markus Grassl's codetables.de (q=7, footer \"Last change: 10.06.2024\", fetched 2026-12-13) is the strongest comparable prior result: [[15,5]]_7 lower bound 5 / upper bound 6 (stored [[13,5,5]] code extended by 2), [[20,2]]_7 lower bound 8 / upper bound 10 (quasi-cyclic [[20,2,8]]), [[21,2]]_7 lower bound 8 / upper bound 10. Grassl–Rötteler (ISIT 2015, arXiv:1502.05267, Sec. VI-E) obtain d=6 septenary QMDS codes for n=10,11,12 and n=16,18..50 and state \"We have not yet found a code [[17,7,6]]_7\"; n=15 is not obtained. The smallest q=7 codes in Ezerman et al. (arXiv:2405.15057, Table VII) are [[18,4,7]]_7, [[25,5,9]]_7, [[26,2,11]]_7, none of which gives [[15,5,6]]_7, [[20,2,9]]_7 or [[21,2,9]]_7 by the standard propagation rules. No source found ties or beats any of the three claimed entries.",
+  "sources_checked": [
+    "https://www.codetables.de/QECC/QECC.php?q=49&n=15&k=5 (live: lower bound 5, upper bound 6, last change 10.06.2024)",
+    "https://www.codetables.de/QECC/QECC.php?q=49&n=20&k=2 (live: lower bound 8, upper bound 10)",
+    "https://www.codetables.de/QECC/QECC.php?q=49&n=21&k=2 (live: lower bound 8, upper bound 10)",
+    "https://www.codetables.de/QECC/QECC.php?q=49&n=14&k=4 (6/6), https://www.codetables.de/QECC/QECC.php?q=49&n=13&k=3 (5/6), https://www.codetables.de/QECC/QECC.php?q=49&n=17&k=7 (5/6)",
+    "https://arxiv.org/abs/1502.05267 Grassl & Rötteler, Quantum MDS codes over small fields, ISIT 2015 (PDF text read, Section VI-E on q=7)",
+    "https://arxiv.org/abs/2405.15057 Ezerman, Grassl, Ling, Özbudak, Özkaya (PDF text read; Table II and Table VII q=7 rows)",
+    "https://arxiv.org/abs/2412.13613 Bag, Dinh, Panario (PDF text pattern-searched for q=7 codes with n<=21: none)",
+    "https://arxiv.org/abs/2501.17010 Campion, Hernando, McGuire (search-result level: q=7 examples [[12,4,5]], [[18,10,5]], [[24,16,5]], [[24,12,7]])",
+    "https://arxiv.org/abs/2609.09943 Hu & Ji (exists; abstract and first sections read, no length-15 q=7 code)",
+    "https://arxiv.org/abs/1311.3009, https://arxiv.org/abs/1803.06602, https://arxiv.org/abs/1804.08213 (QMDS families from Hermitian self-orthogonal GRS codes, surfaced by search; no [[15,5,6]]_7)",
+    "WebSearch incl. site:eprint.iacr.org / site:arxiv.org for \"[[15,5,6]]\" q=7 and \"[[20,2,9]]_7\": no hits"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "release": "188-record-septenary-quantum-gf49-qmds-wave2",
+  "q": 7,
+  "field": "GF(49) = F_7[w] / (w^2 + 6w + 3)",
+  "direct_count": 2,
+  "corollary_count": 1,
+  "total_codetables_improvements": 3,
+  "codes": [
+    {
+      "id": "q7_15_5_d6",
+      "file": "codes/q7_15_5_d6.json",
+      "q": 7,
+      "n": 15,
+      "r": 5,
+      "k": 5,
+      "d": 6,
+      "quantum_params": "[[15, 5, 6]]_7",
+      "classical_hso_params": "[15, 5]_49",
+      "is_quantum_mds": true,
+      "algebraic_structure": "3-quasi-cyclic (m=5, ell=3)",
+      "codetables_lb": 5,
+      "codetables_ub": 6,
+      "delta": 1
+    },
+    {
+      "id": "q7_20_2_d9",
+      "file": "codes/q7_20_2_d9.json",
+      "q": 7,
+      "n": 20,
+      "r": 9,
+      "k": 2,
+      "d": 9,
+      "quantum_params": "[[20, 2, 9]]_7",
+      "classical_hso_params": "[20, 9]_49",
+      "is_quantum_mds": false,
+      "algebraic_structure": "2-quasi-cyclic (m=10, ell=2)",
+      "codetables_lb": 8,
+      "codetables_ub": 10,
+      "delta": 1
+    }
+  ],
+  "corollaries": [
+    {
+      "quantum_params": "[[21, 2, >=9]]_7",
+      "n": 21,
+      "k": 2,
+      "d_lb": 9,
+      "parent_id": "q7_20_2_d9",
+      "rule": "Lengthening (Ketkar et al. 2006, Theorem 6(b); Rains 1999)",
+      "codetables_lb": 8,
+      "codetables_ub": 10,
+      "delta": 1
+    }
+  ]
+}

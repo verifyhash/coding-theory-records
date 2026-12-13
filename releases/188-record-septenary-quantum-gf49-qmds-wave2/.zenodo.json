@@ -1,0 +1,30 @@
+{
+  "title": "New Record Septenary Quantum Stabilizer Codes [[15, 5, 6]]_7 (Quantum MDS) and [[20, 2, 9]]_7 from Explicit GF(49)-Linear Hermitian Self-Orthogonal Quasi-Cyclic Codes",
+  "upload_type": "software",
+  "description": "Two explicit GF(49)-linear Hermitian self-orthogonal quasi-cyclic codes yielding pure septenary (q=7) quantum stabilizer codes [[15,5,6]]_7 (Quantum MDS upper-bound closure resolving the Grassl-Rotteler 2015 n=15 gap) and [[20,2,9]]_7, plus lengthening corollary [[21,2,>=9]]_7, strictly improving 3 open entries on live codetables.de (q=7).",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.6.0",
+  "keywords": [
+    "quantum error-correcting codes",
+    "septenary quantum codes",
+    "GF(49)",
+    "Hermitian self-orthogonal codes",
+    "quantum MDS codes",
+    "quasi-cyclic codes",
+    "codetables"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/record-septenary-quantum-gf49-qmds-wave2/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
