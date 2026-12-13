@@ -1,0 +1,32 @@
+{
+  "title": "New Record Constant-Weight Binary Code: A(28, 8, 11) >= 3879",
+  "upload_type": "software",
+  "description": "Explicit 44-orbit G_192-invariant binary constant-weight code of length 28, minimum Hamming distance 8, weight 11, and size 3,879, improving A. E. Brouwer's live table lower bound 3,842 by +37 codewords, with exhaustive 7,521,381-pair verification and Magma script.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.2.0",
+  "keywords": [
+    "constant-weight codes",
+    "binary codes",
+    "Johnson space",
+    "coding theory",
+    "combinatorics",
+    "Brouwer table",
+    "A(28",
+    "8",
+    "11)"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/record-constant-weight-code-a28-8-11-3879/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

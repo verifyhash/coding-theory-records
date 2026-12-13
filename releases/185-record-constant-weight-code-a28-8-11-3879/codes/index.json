@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "entries": [
+    {
+      "id": "A_28_8_11_3879",
+      "n": 28,
+      "d": 8,
+      "w": 11,
+      "M": 3879,
+      "previous_lower_bound": 3842,
+      "previous_lower_bound_source": "Thibaud Francony (2026-12-07), via A. E. Brouwer live table",
+      "upper_bound": 11896,
+      "upper_bound_source": "H. K. Kim & P. T. Toan (arXiv:1212.3467), via A. E. Brouwer live table",
+      "delta_over_previous": 37,
+      "group_order": 192,
+      "num_orbits": 44,
+      "orbit_size_histogram": {
+        "3": 1,
+        "6": 2,
+        "24": 13,
+        "48": 6,
+        "96": 10,
+        "192": 12
+      },
+      "suffix_distribution": {
+        "0001": 648,
+        "0010": 768,
+        "0100": 672,
+        "0111": 264,
+        "1000": 648,
+        "1011": 303,
+        "1101": 312,
+        "1110": 264
+      },
+      "coordinate_weights": [
+        1521,
+        1521,
+        1521,
+        1521,
+        1521,
+        1521,
+        1521,
+        1521,
+        1521,
+        1521,
+        1521,
+        1521,
+        1521,
+        1521,
+        1521,
+        1521,
+        1521,
+        1521,
+        1521,
+        1521,
+        1521,
+        1521,
+        1521,
+        1521,
+        1527,
+        1512,
+        1599,
+        1527
+      ],
+      "exact_min_distance": 8,
+      "total_pairs": 7521381,
+      "distance_spectrum": {
+        "8": 425868,
+        "10": 811056,
+        "12": 2038416,
+        "14": 2367648,
+        "16": 1310961,
+        "18": 485976,
+        "20": 78240,
+        "22": 3216
+      },
+      "code_file": "codes/a28_8_11_3879.txt",
+      "orbits_file": "codes/a28_8_11_3879_orbits.json"
+    }
+  ]
+}

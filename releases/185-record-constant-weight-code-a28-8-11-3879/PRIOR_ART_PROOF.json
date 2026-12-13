@@ -1,0 +1,14 @@
+{
+  "verified_at_utc": "2026-12-13T19:47:37Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "A(28,8,11) >= 3842, Thibaud Francony (email 2026-12-07), listed in A. E. Brouwer's table https://www.win.tue.nl/~aeb/codes/Andw.html, which supersedes the older group code bound of 2688. The upper bound is 11896 (Kim & Toan, arXiv:1212.3467). None of the recent arXiv CW-code papers (2603.00174, 2608.13906, 2610.24025, 2611.24958) gives a value for (28,8,11).",
+  "sources_checked": [
+    "https://www.win.tue.nl/~aeb/codes/Andw.html (Brouwer live table: 3842 <= A(28,8,11) <= 11896, Fra 2026-12-07 / KT)",
+    "https://arxiv.org/abs/2608.13906 (Echols, tabu search CW codes: no (28,8,11) entry)",
+    "https://arxiv.org/abs/2603.00174 (Rosin, automated discovery of CW codes: no (28,8,11) entry)",
+    "https://arxiv.org/abs/2610.24025 (Dzoba, prescribed-automorphism CW codes: d=6 only)",
+    "https://arxiv.org/abs/2611.24958 (Iskandar, 13 improved CW codes: d<=6 only)",
+    "https://arxiv.org/abs/1212.3467 (Kim & Toan SDP upper bound 11896)",
+    "https://www.combinatorics.org/ojs/index.php/eljc/article/view/v19i4p4/4435 (Smith & Montemanni, permutation-group CW codes)"
+  ]
+}
