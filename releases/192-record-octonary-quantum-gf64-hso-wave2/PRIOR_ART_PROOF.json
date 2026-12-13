@@ -1,0 +1,22 @@
+{
+  "verified_at_utc": "2026-12-13T23:21:40Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "Markus Grassl's codetables.de quantum tables for q=8 (GF(64), footer \"Last change: 10.06.2024\"), fetched live for 8 of the 13 cells: [[21,5]] 7-9, [[21,1]] 9-11, [[30,8]] 9-12, [[26,10]] 7-9, [[22,2]] 9-11, [[29,9]] 8-11, [[20,2]] 8-10, [[31,8]] 9-12. Every fetched lower bound is exactly one below the bundle's distance and matches README and PRIOR_ART_PROOF.json. The nearest published q=8 code in this length range is [[21,4,8]]_8 in Ezerman-Grassl-Ling-Ozbudak-Ozkaya, arXiv:2405.15057v2, Table II; it neither ties nor implies any of the 13 claimed parameter sets ([[21,5,8]]_8 has larger k at the same d; [[21,3,9]]_8 and [[22,3,>=9]]_8 have larger d).",
+  "sources_checked": [
+    "https://www.codetables.de/QECC/QECC.php?q=64&n=21&k=5 (live: lb 7, ub 9, footer Last change 10.06.2024)",
+    "https://www.codetables.de/QECC/QECC.php?q=64&n=21&k=1 (live: 9-11)",
+    "https://www.codetables.de/QECC/QECC.php?q=64&n=30&k=8 (live: 9-12)",
+    "https://www.codetables.de/QECC/QECC.php?q=64&n=26&k=10 (live: 7-9)",
+    "https://www.codetables.de/QECC/QECC.php?q=64&n=22&k=2 (live: 9-11)",
+    "https://www.codetables.de/QECC/QECC.php?q=64&n=29&k=9 (live: 8-11)",
+    "https://www.codetables.de/QECC/QECC.php?q=64&n=20&k=2 (live: 8-10)",
+    "https://www.codetables.de/QECC/QECC.php?q=64&n=31&k=8 (live: 9-12)",
+    "https://arxiv.org/abs/2405.15057 and https://arxiv.org/html/2405.15057v2 (Ezerman, Grassl, Ling, Ozbudak, Ozkaya; Table II lists [[21,4,8]]_8 and [[71,56,6]]_8; Tables VI-VIII not fully readable)",
+    "https://arxiv.org/abs/1502.05267 (Grassl-Roetteler, Quantum MDS codes over small fields; cited by README, not re-read)",
+    "https://arxiv.org/pdf/2503.13069 (New quantum codes from homothetic-BCH codes; q=8 codes [[91,55,>=11]]_8, [[92,55,>=11]]_8 only, no overlap)",
+    "https://arxiv.org/pdf/1311.2705 (Quantum stabilizer codes from maximal curves; [[128,108,6]]_8 etc., no overlap)",
+    "https://arxiv.org/abs/2511.02813 (self-orthogonal quasi-cyclic families; no GF(64) small-length records found)",
+    "https://arxiv.org/pdf/1912.05142 (Constructions of quasi-twisted quantum codes; surfaced in search, no matching q=8 parameters seen in results)",
+    "Web searches on eprint.iacr.org / arxiv.org / GitHub for the exact parameter strings [[21,1,10]]_8, [[22,2,10]]_8, [[30,8,10]]_8, [[20,2,9]]_8: no hits"
+  ]
+}

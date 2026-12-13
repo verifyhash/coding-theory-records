@@ -1,0 +1,31 @@
+{
+  "title": "New Record Octonary Quantum Stabilizer Codes over GF(64) (Lengths 20-31)",
+  "upload_type": "software",
+  "description": "Eight explicit GF(64)-linear Hermitian self-orthogonal codes (six quasi-cyclic codes of lengths 21, 22, 26, 30 and two explicit coordinate-0 shortenings of lengths 20, 29) yielding pure octonary quantum stabilizer codes [[20,2,9]]_8, [[21,5,8]]_8, [[21,3,9]]_8, [[21,1,10]]_8, [[22,2,10]]_8, [[26,10,8]]_8, [[29,9,9]]_8, and [[30,8,10]]_8, plus five single-step lengthening corollaries, strictly improving 13 open live codetables.de (q=8) lower bounds.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.8.0",
+  "keywords": [
+    "quantum error-correcting codes",
+    "stabilizer codes",
+    "Hermitian self-orthogonal codes",
+    "quasi-cyclic codes",
+    "finite fields",
+    "GF(64)",
+    "octonary quantum codes",
+    "codetables"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/record-octonary-quantum-gf64-hso-wave2/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
