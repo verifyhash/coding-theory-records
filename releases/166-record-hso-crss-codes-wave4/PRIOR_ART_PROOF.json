@@ -1,0 +1,19 @@
+{
+  "verified_at_utc": "2026-12-13T13:51:34Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "Grassl codetables.de (fetched live per entry): [[57,13,10]], [[58,13,10]], [[59,13,10]], [[96,54,8]], [[96,53,8]], [[101,57,8]], [[107,63,8]], [[121,75,8]]. Upper bounds are 16, 16, 17, 14, 14, 14, 14 and 14. Searches of 2025–2026 arXiv work turned up no publicly indexed source that ties or beats [[57,13,11]], [[96,54,9]], [[101,57,9]], [[107,63,9]] or [[121,75,9]]. That covers Girard arXiv:2611.08744, Fu/Lu/Xu/Yang arXiv:2610.36700, arXiv:2607.12242, arXiv:2210.04487, arXiv:2405.15057 and arXiv:2507.17319; their full tables were not read.",
+  "sources_checked": [
+    "https://codetables.de/QECC/QECC.php?q=4&n=57&k=13 (lb 10, ub 16; also n=58,k=13: 10-16; n=59,k=13: 10-17)",
+    "https://codetables.de/QECC/QECC.php?q=4&n=96&k=54 (8-14; n=96,k=53: 8-14)",
+    "https://codetables.de/QECC/QECC.php?q=4&n=101&k=57 (8-14)",
+    "https://codetables.de/QECC/QECC.php?q=4&n=107&k=63 (8-14)",
+    "https://codetables.de/QECC/QECC.php?q=4&n=121&k=75 (8-14)",
+    "https://arxiv.org/pdf/2611.08744 (Random encoders and expurgation improve 1,873 entries of the Grassl qubit code tables)",
+    "https://arxiv.org/pdf/2610.36700 (Fu, Lu, Xu, Yang - Ancestor Lifting of Quasi-Cyclic Additive Codes and Certified Quantum Codes)",
+    "https://arxiv.org/abs/2210.04487 (Lu et al., New binary quantum codes from Hermitian dual-containing quasi-cyclic codes)",
+    "https://arxiv.org/pdf/2405.15057 (Ezerman et al., nearly self-orthogonal quasi-twisted codes)",
+    "https://arxiv.org/pdf/2507.17319 (Gao, Sun, Yan, Zhao, self-orthogonal QC codes)",
+    "https://arxiv.org/abs/2607.12242 (Jordan-canonical-form record stabilizer codes, 2026)",
+    "https://arxiv.org/abs/2211.00891 (quaternary Hermitian self-dual codes, nearly self-orthogonal cyclic/duadic)"
+  ]
+}
