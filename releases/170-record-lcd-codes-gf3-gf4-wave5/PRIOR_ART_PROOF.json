@@ -1,0 +1,18 @@
+{
+  "verified_at_utc": "2026-12-13T13:36:48Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "Ternary: Li, Shi, Liu (2024, Cryptogr. Commun. 16:779-800, arXiv:2206.04936), Table 8 and Corollary 5.8. Its bounds are d3(23,11)=7-8, d3(24,8)=10-11, d3(24,11)=7-9, d3(24,12)=7-8, d3(25,10)=9-11, d3(25,12)=7-9. An-Hong-Kim-Lim (arXiv:2601.20600) does not touch these parameters. Quaternary Hermitian: d4^H(23,11)=8-9, from Ishizuka (arXiv:2207.00801, Table 2) and the Araya-Harada Table 6 used by Abdukhalikov-Ho-Shat (arXiv:2609.31300). The best known code is [23,11,8]_4^H (shortened [30,18,8] code, arXiv:2010.10166). EAQECC: [[23,11,8;12]]_2 (Li-Ezerman-Li-Ling-Sun, arXiv:2607.02170, Table IV No. 61). No published source I found ties or beats any of the 7 claimed codes.",
+  "sources_checked": [
+    "https://arxiv.org/pdf/2206.04936 (Li, Shi, Liu 2024): Table 8 gives d3(23,11)=7-8, d3(24,8)=10-11, d3(24,11)=7-9, d3(24,12)=7-8, d3(25,10)=9-11, d3(25,12)=7-9; Corollary 5.8 proves d3(23,11), d3(24,12) <= 8. All match the README.",
+    "https://www.arxiv.org/pdf/2601.20600 (An, Hong, Kim, Lim 2026): Table 1 has new ternary codes [23,4,14], [23,5,12], [24,6,12], [25,5,14] and the F4 code [21,10,8]. None of these overlap the claimed parameters.",
+    "https://arxiv.org/pdf/2012.12093 (Lu et al., Optimal ternary LCD codes): its tables only cover n <= 20.",
+    "https://arxiv.org/pdf/2207.00801 (Ishizuka, Construction of quaternary Hermitian LCD codes): Table 2 gives d4^H(23,11)=8-9, consistent with the README.",
+    "https://arxiv.org/pdf/2609.31300 (Abdukhalikov, Ho, Shat 2026): Table 3 improvements are [26,12,10], [26,13,9], [30,15,10], [21,7,11], [27,7,15], [27,9,13]. There is no [23,11] entry. It uses Araya-Harada Table 6 as its baseline.",
+    "https://arxiv.org/abs/2603.15071 (Abdukhalikov, Ho 2026): Hermitian LCD [22,10,9]_4 only, not (23,11).",
+    "https://arxiv.org/pdf/2607.02170 (Li, Ezerman, Li, Ling, Sun 2026): Table IV entry No. 61 is [[23,11,8;12]]_2, confirmed.",
+    "https://arxiv.org/pdf/2610.30561 (Ishizuka 2026, classification): covers ternary n<=15 and quaternary Hermitian n<=13 only.",
+    "https://www.codetables.de/BKLC/BKLC.php?q=3&n=24&k=8 and related queries: linear bounds are 11/11 for (24,8)_3; 10-11 for (25,10)_3; 9/9 for (23,11)_3, (24,11)_3, (25,12)_3; and 9/9 for (23,11)_4. All match the README.",
+    "https://github.com/karabakla/code_search: the repository's tables were not opened (output CSVs only).",
+    "https://avesis.metu.edu.tr/yayin/7788f0e3-e584-4f1d-896e-8f6a62cca6fd/extended-lp-bound-for-lcd-codes-and-new-binary-and-ternary-lcd-codes (Karabakla & Ozkaya 2026, abstract only)"
+  ]
+}

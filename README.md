@@ -1,0 +1,10 @@
+# VerifyHash — Constructive Linear, LCD, Self-Orthogonal, Constant-Weight & Subspace Code World Records
+
+Independently verified constructive mathematical & cryptographic releases by [VerifyHash](https://verifyhash.com).
+Each subdirectory under `releases/` is **100% self-contained and immutable**, carrying its own standalone verifier, `PRIOR_ART_PROOF.json`, `SHA256SUMS`, and independent Bitcoin mainnet OpenTimestamps (`SHA256SUMS.ots`) proof.
+
+## Releases
+
+| Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
+| :---: | :---: | :--- | :--- | :--- |
+| `v1.0.0` | `2026-12-13T13:36:48Z` | **New Best-Known Ternary Euclidean LCD Codes and Quaternary Hermitian LCD Code (Wave 5)** | [`10.5281/zenodo.25155891`](https://doi.org/10.5281/zenodo.25155891) | [`releases/170-record-lcd-codes-gf3-gf4-wave5/`](releases/170-record-lcd-codes-gf3-gf4-wave5/) |

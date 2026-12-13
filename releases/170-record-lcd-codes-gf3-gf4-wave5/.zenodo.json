@@ -1,0 +1,31 @@
+{
+  "title": "New Best-Known Ternary Euclidean LCD Codes and Quaternary Hermitian LCD Code (Wave 5)",
+  "upload_type": "software",
+  "description": "Seven explicit linear complementary dual (LCD) codes improving published 2024-2026 minimum-weight lower bounds: six ternary Euclidean LCD codes over GF(3) ([23,11,8], [24,8,11], [24,11,8], [24,12,8], [25,10,10], [25,12,8]) and one quaternary Hermitian LCD code over GF(4) ([23,11,9]), closing four previously open parameters (d_3(23,11)=8, d_3(24,8)=11, d_3(24,12)=8, d_4^H(23,11)=9) to exact optimality and inducing the improved binary maximal-entanglement EAQECC [[23,11,9;12]]_2. All generator matrices, nonsingular Gram determinants, and complete weight enumerators are exhaustively verified.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.0.0",
+  "keywords": [
+    "coding theory",
+    "LCD codes",
+    "ternary LCD codes",
+    "quaternary Hermitian LCD codes",
+    "EAQECC",
+    "finite fields",
+    "weight enumerator",
+    "optimal linear codes"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/record-lcd-codes-gf3-gf4-wave5/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
