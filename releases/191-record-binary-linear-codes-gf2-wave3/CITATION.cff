@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these verified mathematical artifacts, please cite this release."
+title: "11 New Record Binary Linear Codes over GF(2) (k in {17, 18, 22, 23})"
+type: software
+authors:
+  - name: "VerifyHash"
+version: "1.7.0"
+date-released: "2026-12-13"
+license: MIT
+repository-code: "https://github.com/verifyhash/coding-theory-records"
+doi: "10.5281/zenodo.25168343"
