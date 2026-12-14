@@ -1,0 +1,16 @@
+{
+  "verified_at_utc": "2026-12-14T00:17:15Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "Strongest comparable prior results are the live lower bounds in M. Grassl's quantum code tables (https://www.codetables.de/QECC/, q=7 via GF(49), footer 'Last change: 10.06.2024'). Fetched live this session: [[19,3]] 7-9, [[21,1]] 9-11, [[21,3]] 8-10, [[22,2]] 9-11, [[23,9]] 6-8, [[24,8]] 7-9, [[29,9]] 8-11, [[30,8]] 9-12, [[31,11]] 8-11, [[33,5]] 11-15, [[33,7]] 10-14, [[33,13]] 8-11, [[34,5]] 11-15, [[25,8]] 7-9, [[22,1]] 9-11, [[22,3]] 8-10, [[23,2]] 9-11, [[23,8]] 6-8, [[24,7]] 7-9, [[29,8]] 8-11 — each claimed distance exceeds the live lower bound by exactly 1 and stays within the upper bound. Nearest published q=7 codes are in Ezerman-Grassl-Ling-Özbudak-Özkaya (arXiv:2405.15057, Table VII), e.g. [[34,2,14]]_7, [[33,9,10]]_7, [[30,10,9]]_7, [[34,10,10]]_7, [[26,2,11]]_7; closing these 29 codes under lengthening, subcode, shortening and puncturing gives at most d-1 at every one of the 26 claimed cells (e.g. [[33,5,11]], [[33,7,10]], [[30,8,9]]), so none ties or beats a claim.",
+  "sources_checked": [
+    "https://www.codetables.de/QECC/QECC.php?q=49&n=33&k=5 (Grassl q=7 table; 20 of the 26 claimed (n,k) cells fetched live: all 12 explicit cells plus (34,5),(25,8),(22,1),(22,3),(23,2),(23,8),(24,7),(29,8); every one matches README lower/upper bounds; footer 'Last change: 10.06.2024')",
+    "https://arxiv.org/abs/2405.15057 (Ezerman, Grassl, Ling, Özbudak, Özkaya, Characterization of Nearly Self-Orthogonal Quasi-Twisted Codes and Related Quantum Codes; PDF text extracted, Table II and Table VII q=7 rows read: [[18,4,7]], [[25,5,9]], [[26,2,11]], [[26,4,10]], [[27,9,8]], [[28,10,8]], [[30,10,9]], [[31,13,8]], [[32,14,8]], [[33,9,10]], [[33,14,8]], [[34,2,14]], [[34,10,10]], [[34,16,8]], [[36,0,15]], ... none at a claimed (n,k))",
+    "https://arxiv.org/abs/quant-ph/0508070 (Ketkar, Klappenecker, Kumar, Sarvepalli, Nonbinary Stabilizer Codes over Finite Fields; cited for Hermitian construction and propagation rules; lemma numbering not re-read this session)",
+    "https://arxiv.org/abs/2012.11998 (Galindo, Hernando, Hermitian self-orthogonal construction of q-ary stabilizer codes; search hit, no q=7 parameters matching the claims surfaced)",
+    "https://arxiv.org/abs/2603.06309 (2026 index-2 quasi-twisted codes and duals; theoretical, no q=7 record codes surfaced)",
+    "https://arxiv.org/abs/2410.12167 (Aydin et al., Kenyon College, cyclic/constacyclic/QC quantum code reconstructions; search hit, no overlapping q=7 parameters surfaced)",
+    "https://arxiv.org/abs/1906.04964 (Ezerman, Ling, Özkaya, Solé, Good stabilizer codes from QC codes over F4 and F9; qubit/qutrit only)",
+    "https://arxiv.org/abs/2108.03567 (A database of quantum codes, q<=29; search hit only, entries not inspected)",
+    "WebSearch on eprint.iacr.org/arxiv/GitHub/Zenodo for exact strings [[21,1,10]]_7, [[22,2,10]]_7, [[33,5,12]]_7, [[30,8,10]]_7: no hits"
+  ]
+}

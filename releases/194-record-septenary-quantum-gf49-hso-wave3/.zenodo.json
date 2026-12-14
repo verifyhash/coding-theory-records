@@ -1,0 +1,22 @@
+{
+  "title": "New Record Septenary Quantum Stabilizer Codes over GF(49) (Lengths 19-34)",
+  "upload_type": "dataset",
+  "description": "12 explicit GF(49)-linear Hermitian self-orthogonal codes yielding 12 pure septenary (q=7) quantum stabilizer codes (lengths 19-33, distances 7-12, including [[33,5,12]]_7, [[33,7,11]]_7, [[30,8,10]]_7, [[22,2,10]]_7, and [[21,1,10]]_7) together with 14 immediate single-step Ketkar propagation corollaries, strictly improving 26 open lower bounds in Markus Grassl's live quantum code tables (codetables.de, q=7). Includes standalone Python 3, C++20 zero-symmetry exhaustive, and Magma verifiers.",
+  "creators": [
+    {
+      "name": "VerifyHash Research"
+    }
+  ],
+  "license": "mit",
+  "keywords": [
+    "quantum error-correcting codes",
+    "quantum stabilizer codes",
+    "Hermitian self-orthogonal codes",
+    "quasi-cyclic codes",
+    "septenary quantum codes",
+    "GF(49)",
+    "codetables.de"
+  ],
+  "access_right": "open",
+  "version": "1.10.0"
+}

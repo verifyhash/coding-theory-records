@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use these explicit septenary quantum stabilizer codes, please cite this dataset."
+title: "New Record Septenary Quantum Stabilizer Codes over GF(49) (Lengths 19-34)"
+authors:
+  - name: "VerifyHash Research"
+license: MIT
+date-released: "2026-12-14"
+keywords:
+  - quantum-error-correction
+  - stabilizer-codes
+  - hermitian-self-orthogonal
+  - quasi-cyclic-codes
+  - gf49
+repository-code: "https://github.com/verifyhash/coding-theory-records"
+version: "1.10.0"
+doi: "10.5281/zenodo.25169891"
