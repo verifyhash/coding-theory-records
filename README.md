@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.18.0` | `2026-12-14T11:37:54Z` | **New Record Septenary (GF(49)) and Octonary (GF(64)) Quantum Stabilizer Codes from Maximal Genus-2 Algebraic Curves** | [`10.5281/zenodo.25189861`](https://doi.org/10.5281/zenodo.25189861) | [`releases/235-record-genus2-quantum-gf49-gf64-hso/`](releases/235-record-genus2-quantum-gf49-gf64-hso/) |
 | `v1.17.0` | `2026-12-14T11:25:35Z` | **New Record Septenary Quantum Stabilizer Codes over GF(49) from the Maximal Elliptic Curve y^2 = x^3 - x (Wave 4)** | [`10.5281/zenodo.25189402`](https://doi.org/10.5281/zenodo.25189402) | [`releases/227-record-septenary-quantum-gf49-elliptic-wave4/`](releases/227-record-septenary-quantum-gf49-elliptic-wave4/) |
 | `v1.16.0` | `2026-12-14T08:03:00Z` | **Eight Beyond-Elliptic Almost-QMDS Permanent Optimality Closures (LB == UB) over GF(16), GF(25), and GF(49)** | [`10.5281/zenodo.25182227`](https://doi.org/10.5281/zenodo.25182227) | [`releases/232-beyond-elliptic-quantum-almost-mds-closures/`](releases/232-beyond-elliptic-quantum-almost-mds-closures/) |
 | `v1.15.0` | `2026-12-14T08:00:51Z` | **New Record Octonary Quantum Stabilizer Codes over GF(64) from the Maximal Elliptic Curve y^2 + y = x^3 — Wave 4** | [`10.5281/zenodo.25182160`](https://doi.org/10.5281/zenodo.25182160) | [`releases/231-record-octonary-quantum-gf64-elliptic-wave4/`](releases/231-record-octonary-quantum-gf64-elliptic-wave4/) |

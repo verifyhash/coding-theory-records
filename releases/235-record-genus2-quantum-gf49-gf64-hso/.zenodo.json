@@ -1,0 +1,31 @@
+{
+  "title": "New Record Septenary (GF(49)) and Octonary (GF(64)) Quantum Stabilizer Codes from Maximal Genus-2 Algebraic Curves",
+  "upload_type": "software",
+  "description": "42 explicit pure Hermitian self-orthogonal (HSO) genus-2 algebraic-geometry linear codes strictly beyond the elliptic Hasse-Weil ceiling (13 septenary codes on X_49: y^2 = x^5 + x over GF(49) for 67 <= n <= 78 and 29 octonary codes on X_64: y^2 + y = x^5 + x^3 + 15x over GF(64) for 84 <= n <= 97) plus 29 single-step Ketkar Lemma 69 corollaries, strictly improving 71 open lower bounds in codetables.de (q=49 and q=64) including 24 improvements of +2 led by unique-kernel full-length [[97, 77, 9]]_8 and [[78, 60, 8]]_7.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.18.0",
+  "keywords": [
+    "quantum error-correcting codes",
+    "Hermitian self-orthogonal codes",
+    "algebraic geometry codes",
+    "maximal curves",
+    "genus-2 curves",
+    "GF(49)",
+    "GF(64)",
+    "codetables.de"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/record-genus2-quantum-gf49-gf64-hso/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
