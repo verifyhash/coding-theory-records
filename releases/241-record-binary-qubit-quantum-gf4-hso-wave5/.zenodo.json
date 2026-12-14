@@ -1,0 +1,30 @@
+{
+  "title": "Record Binary Qubit Quantum Stabilizer Codes over GF(4) (Wave 5: 11 New Live Improvements on CodeTables.de)",
+  "upload_type": "dataset",
+  "description": "8 explicit pure Hermitian self-orthogonal linear codes over GF(4) = F_2[w]/(w^2 + w + 1) yielding 8 explicit binary qubit quantum stabilizer codes ([[38,6,9]]_2, [[38,14,7]]_2, [[44,12,9]]_2, [[47,27,6]]_2, [[58,36,6]]_2, [[59,37,6]]_2, [[61,39,6]]_2, [[62,34,7]]_2) plus 3 single-step CRSS (1998) Theorem 6 corollaries ([[44,11,9]]_2, [[45,12,9]]_2, [[59,36,6]]_2), giving 11 new strict lower-bound improvements on Markus Grassl's live codetables.de (q=4, Last change 10.06.2024, audited 2026-12-14) and surveyed 2024-2026 preprints including Girard (arXiv:2611.08744). Includes standalone zero-symmetry Python 3, C++20/OpenMP, and Magma verifiers.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.20.0",
+  "keywords": [
+    "quantum error-correcting codes",
+    "stabilizer codes",
+    "binary qubit codes",
+    "Hermitian self-orthogonal codes",
+    "GF(4)",
+    "quasi-cyclic codes",
+    "codetables"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/record-binary-qubit-quantum-gf4-hso-wave5/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

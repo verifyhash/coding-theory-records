@@ -1,0 +1,15 @@
+{
+  "verified_at_utc": "2026-12-14T13:59:21Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "The strongest prior results found are the lower bounds in Grassl's codetables.de q=4 tables, as the README states: d=8 for [[38,6]], [[44,12]], [[44,11]] and [[45,12]]; d=6 for [[38,14]] and [[62,34]]; d=5 for [[47,27]], [[58,36]], [[59,37]], [[59,36]] and [[61,39]]. The closest recent preprint is M. Girard, arXiv:2611.08744 (Nov 2026), whose raised_entries.csv starts at n=53. Its only overlap is [[62,33,7]] (round2-003). The README already excludes that derived code from its count and credits Girard for it. No published source found ties or beats any of the 11 claimed parameter sets.",
+  "sources_checked": [
+    "https://www.codetables.de/QECC/Tables.php?q=4 (per-cell links in README, e.g. https://www.codetables.de/QECC/QECC.php?q=4&n=38&k=6)",
+    "https://arxiv.org/abs/2611.08744 (M. Girard, Random encoders and expurgation improve 1,873 entries of the Grassl qubit code tables)",
+    "https://raw.githubusercontent.com/MarinAndreGirard/qubit-stabilizer-codes-2026/main/comparison/raised_entries.csv (whole file read; only n=62,k=33,6->7 overlaps a derived cell, which the README already excludes and credits)",
+    "https://arxiv.org/abs/2607.12242 (Lu, Yang, Liu, Fu, Guo, Hermitian Hulls of Cyclic Codes and Exact Dual Distances of Extended Linear Codes; binary codes in n=38..62 seen: [[61,25,9]], [[45,15,8]], [[52,18,9]], [[53..61, 24..29, 8]], none matching)",
+    "https://arxiv.org/abs/2405.15057 (Ezerman, Grassl, Ling, Özbudak, Özkaya, nearly self-orthogonal QT codes)",
+    "https://arxiv.org/abs/2210.04487 (Lu, Guan, Li, Ren, Quasi-cyclic Hermitian construction of binary quantum codes; names [[42,10,9]], [[74,36,9]], [[78,40,9]], none matching)",
+    "https://arxiv.org/abs/2112.07137 (Guan, Li, Lu, Yao, New binary quantum codes from quasi-cyclic codes, symplectic)",
+    "https://arxiv.org/pdf/1912.05142 (Constructions of quasi-twisted quantum codes)"
+  ]
+}

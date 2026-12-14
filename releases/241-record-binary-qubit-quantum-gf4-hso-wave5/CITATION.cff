@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these quantum stabilizer codes or verifiers, please cite this release."
+title: "Record Binary Qubit Quantum Stabilizer Codes over GF(4) (Wave 5: 11 New Live Improvements on CodeTables.de)"
+version: "1.20.0"
+date-released: "2026-12-14"
+license: MIT
+authors:
+  - name: "VerifyHash"
+    affiliation: "VerifyHash"
+repository-code: "https://github.com/verifyhash/coding-theory-records"
+doi: "10.5281/zenodo.25196052"
