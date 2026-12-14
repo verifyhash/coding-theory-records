@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use these quantum stabilizer codes or verification artifacts, please cite this release."
+title: "Eight Beyond-Elliptic Almost-QMDS Permanent Optimality Closures (LB == UB) over GF(16), GF(25), and GF(49)"
+version: "1.16.0"
+date-released: "2026-12-14"
+license: MIT
+authors:
+  - name: "VerifyHash"
+repository-code: "https://github.com/verifyhash/coding-theory-records"
+keywords:
+  - quantum error-correcting codes
+  - stabilizer codes
+  - Hermitian self-orthogonal codes
+  - almost-QMDS codes
+  - codetables
+  - GF(16)
+  - GF(25)
+  - GF(49)
+doi: "10.5281/zenodo.25182227"

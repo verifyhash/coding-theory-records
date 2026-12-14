@@ -1,0 +1,568 @@
+{
+  "release_id": "232",
+  "slug": "beyond-elliptic-quantum-almost-mds-closures",
+  "audited_utc": "2026-12-14T07:49:32Z",
+  "codetables_last_change": "10.06.2024",
+  "total_codes": 8,
+  "total_permanent_closures": 8,
+  "total_unreduced_4subsets": 4102452,
+  "fields": {
+    "4": {
+      "field": "GF(16)",
+      "base_q": 4,
+      "q2": 16,
+      "char": 2,
+      "defining_polynomial": "w^4 + w + 1 over GF(2)",
+      "encoding": "integer a in 0..15 encodes sum_{i=0}^3 ((a >> i) & 1) * w^i",
+      "conjugation": "conj(a) = a^4",
+      "elliptic_bound": 25
+    },
+    "5": {
+      "field": "GF(25)",
+      "base_q": 5,
+      "q2": 25,
+      "char": 5,
+      "defining_polynomial": "w^2 + 4*w + 2 over GF(5) (equivalently w^2 = w + 3)",
+      "encoding": "integer a = a0 + 5*a1 in 0..24 encodes a0 + a1*w with a0,a1 in 0..4",
+      "conjugation": "conj(a) = a^5",
+      "elliptic_bound": 36
+    },
+    "7": {
+      "field": "GF(49)",
+      "base_q": 7,
+      "q2": 49,
+      "char": 7,
+      "defining_polynomial": "w^2 + 6*w + 3 over GF(7) (equivalently w^2 = w + 4)",
+      "encoding": "integer a = a0 + 7*a1 in 0..48 encodes a0 + a1*w with a0,a1 in 0..6",
+      "conjugation": "conj(a) = a^7",
+      "elliptic_bound": 64
+    }
+  },
+  "codes": [
+    {
+      "id": "q4_27_17_d5",
+      "file": "codes/q4_27_17_d5.txt",
+      "q": 4,
+      "q2": 16,
+      "field": "GF(16)",
+      "n": 27,
+      "r": 5,
+      "k": 17,
+      "d": 5,
+      "elliptic_ceiling": 25,
+      "excess_over_elliptic": 2,
+      "bqc_m": 5,
+      "bqc_ell": 5,
+      "bqc_b": 2,
+      "bqc_lam": 1,
+      "bqc_split": [
+        2,
+        0,
+        1,
+        1,
+        1
+      ],
+      "comb_n_choose_4": 17550,
+      "projective_1_2_spans": 5292,
+      "weight5_pure_dual_witness": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          14,
+          13
+        ],
+        [
+          21,
+          2
+        ]
+      ],
+      "codetables_lb_before": 4,
+      "codetables_ub": 5,
+      "codetables_url": "https://www.codetables.de/QECC/QECC.php?q=16&n=27&k=17",
+      "codetables_last_change": "10.06.2024",
+      "audited_utc": "2026-12-14T07:49:32Z"
+    },
+    {
+      "id": "q5_41_31_d5",
+      "file": "codes/q5_41_31_d5.txt",
+      "q": 5,
+      "q2": 25,
+      "field": "GF(25)",
+      "n": 41,
+      "r": 5,
+      "k": 31,
+      "d": 5,
+      "elliptic_ceiling": 36,
+      "excess_over_elliptic": 5,
+      "bqc_m": 8,
+      "bqc_ell": 5,
+      "bqc_b": 1,
+      "bqc_lam": 1,
+      "bqc_split": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        2,
+        0
+      ],
+      "comb_n_choose_4": 101270,
+      "projective_1_2_spans": 19721,
+      "weight5_pure_dual_witness": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          21,
+          4
+        ],
+        [
+          23,
+          2
+        ]
+      ],
+      "codetables_lb_before": 4,
+      "codetables_ub": 5,
+      "codetables_url": "https://www.codetables.de/QECC/QECC.php?q=25&n=41&k=31",
+      "codetables_last_change": "10.06.2024",
+      "audited_utc": "2026-12-14T07:49:32Z"
+    },
+    {
+      "id": "q5_48_38_d5",
+      "file": "codes/q5_48_38_d5.txt",
+      "q": 5,
+      "q2": 25,
+      "field": "GF(25)",
+      "n": 48,
+      "r": 5,
+      "k": 38,
+      "d": 5,
+      "elliptic_ceiling": 36,
+      "excess_over_elliptic": 12,
+      "bqc_m": 24,
+      "bqc_ell": 2,
+      "bqc_b": 0,
+      "bqc_lam": 1,
+      "bqc_split": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "comb_n_choose_4": 194580,
+      "projective_1_2_spans": 27120,
+      "weight5_pure_dual_witness": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          26,
+          14
+        ],
+        [
+          46,
+          8
+        ]
+      ],
+      "codetables_lb_before": 4,
+      "codetables_ub": 5,
+      "codetables_url": "https://www.codetables.de/QECC/QECC.php?q=25&n=48&k=38",
+      "codetables_last_change": "10.06.2024",
+      "audited_utc": "2026-12-14T07:49:32Z"
+    },
+    {
+      "id": "q5_49_39_d5",
+      "file": "codes/q5_49_39_d5.txt",
+      "q": 5,
+      "q2": 25,
+      "field": "GF(25)",
+      "n": 49,
+      "r": 5,
+      "k": 39,
+      "d": 5,
+      "elliptic_ceiling": 36,
+      "excess_over_elliptic": 13,
+      "bqc_m": 24,
+      "bqc_ell": 2,
+      "bqc_b": 1,
+      "bqc_lam": 1,
+      "bqc_split": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "comb_n_choose_4": 211876,
+      "projective_1_2_spans": 28273,
+      "weight5_pure_dual_witness": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          21
+        ],
+        [
+          41,
+          6
+        ],
+        [
+          44,
+          1
+        ]
+      ],
+      "codetables_lb_before": 4,
+      "codetables_ub": 5,
+      "codetables_url": "https://www.codetables.de/QECC/QECC.php?q=25&n=49&k=39",
+      "codetables_last_change": "10.06.2024",
+      "audited_utc": "2026-12-14T07:49:32Z"
+    },
+    {
+      "id": "q7_65_55_d5",
+      "file": "codes/q7_65_55_d5.txt",
+      "q": 7,
+      "q2": 49,
+      "field": "GF(49)",
+      "n": 65,
+      "r": 5,
+      "k": 55,
+      "d": 5,
+      "elliptic_ceiling": 64,
+      "excess_over_elliptic": 1,
+      "bqc_m": 16,
+      "bqc_ell": 4,
+      "bqc_b": 1,
+      "bqc_lam": 1,
+      "bqc_split": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "comb_n_choose_4": 677040,
+      "projective_1_2_spans": 99905,
+      "weight5_pure_dual_witness": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          42
+        ],
+        [
+          17,
+          32
+        ],
+        [
+          53,
+          23
+        ]
+      ],
+      "codetables_lb_before": 4,
+      "codetables_ub": 5,
+      "codetables_url": "https://www.codetables.de/QECC/QECC.php?q=49&n=65&k=55",
+      "codetables_last_change": "10.06.2024",
+      "audited_utc": "2026-12-14T07:49:32Z"
+    },
+    {
+      "id": "q7_66_56_d5",
+      "file": "codes/q7_66_56_d5.txt",
+      "q": 7,
+      "q2": 49,
+      "field": "GF(49)",
+      "n": 66,
+      "r": 5,
+      "k": 56,
+      "d": 5,
+      "elliptic_ceiling": 64,
+      "excess_over_elliptic": 2,
+      "bqc_m": 16,
+      "bqc_ell": 4,
+      "bqc_b": 2,
+      "bqc_lam": 1,
+      "bqc_split": [
+        2,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "comb_n_choose_4": 720720,
+      "projective_1_2_spans": 103026,
+      "weight5_pure_dual_witness": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          33
+        ],
+        [
+          4,
+          25
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "codetables_lb_before": 4,
+      "codetables_ub": 5,
+      "codetables_url": "https://www.codetables.de/QECC/QECC.php?q=49&n=66&k=56",
+      "codetables_last_change": "10.06.2024",
+      "audited_utc": "2026-12-14T07:49:32Z"
+    },
+    {
+      "id": "q7_72_62_d5",
+      "file": "codes/q7_72_62_d5.txt",
+      "q": 7,
+      "q2": 49,
+      "field": "GF(49)",
+      "n": 72,
+      "r": 5,
+      "k": 62,
+      "d": 5,
+      "elliptic_ceiling": 64,
+      "excess_over_elliptic": 8,
+      "bqc_m": 24,
+      "bqc_ell": 3,
+      "bqc_b": 0,
+      "bqc_lam": 1,
+      "bqc_split": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "comb_n_choose_4": 1028790,
+      "projective_1_2_spans": 122760,
+      "weight5_pure_dual_witness": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          45
+        ],
+        [
+          23,
+          46
+        ],
+        [
+          36,
+          15
+        ]
+      ],
+      "codetables_lb_before": 4,
+      "codetables_ub": 5,
+      "codetables_url": "https://www.codetables.de/QECC/QECC.php?q=49&n=72&k=62",
+      "codetables_last_change": "10.06.2024",
+      "audited_utc": "2026-12-14T07:49:32Z"
+    },
+    {
+      "id": "q7_74_64_d5",
+      "file": "codes/q7_74_64_d5.txt",
+      "q": 7,
+      "q2": 49,
+      "field": "GF(49)",
+      "n": 74,
+      "r": 5,
+      "k": 64,
+      "d": 5,
+      "elliptic_ceiling": 64,
+      "excess_over_elliptic": 10,
+      "bqc_m": 24,
+      "bqc_ell": 3,
+      "bqc_b": 2,
+      "bqc_lam": 1,
+      "bqc_split": [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "comb_n_choose_4": 1150626,
+      "projective_1_2_spans": 129722,
+      "weight5_pure_dual_witness": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          45
+        ],
+        [
+          3,
+          42
+        ],
+        [
+          23,
+          16
+        ]
+      ],
+      "codetables_lb_before": 4,
+      "codetables_ub": 5,
+      "codetables_url": "https://www.codetables.de/QECC/QECC.php?q=49&n=74&k=64",
+      "codetables_last_change": "10.06.2024",
+      "audited_utc": "2026-12-14T07:49:32Z"
+    }
+  ]
+}

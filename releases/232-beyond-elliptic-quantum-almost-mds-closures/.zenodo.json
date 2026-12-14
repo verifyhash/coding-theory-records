@@ -1,0 +1,31 @@
+{
+  "title": "Eight Beyond-Elliptic Almost-QMDS Permanent Optimality Closures (LB == UB) over GF(16), GF(25), and GF(49)",
+  "upload_type": "software",
+  "description": "Eight explicit pure Hermitian self-orthogonal [n, 5] linear codes over GF(16), GF(25), and GF(49) with block lengths strictly beyond the Hasse-Weil maximal elliptic-curve ceiling (q+1)^2: [[27,17,5]]_4, [[41,31,5]]_5, [[48,38,5]]_5, [[49,39,5]]_5, [[65,55,5]]_7, [[66,56,5]]_7, [[72,62,5]]_7, and [[74,64,5]]_7. Every code permanently closes an open 4-5 lower-to-upper-bound gap on live codetables.de to exact optimality (LB == UB = 5) and is exhaustively certified across all 4,102,452 unreduced 4-column subsets.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.16.0",
+  "keywords": [
+    "quantum error-correcting codes",
+    "stabilizer codes",
+    "Hermitian self-orthogonal codes",
+    "almost-QMDS codes",
+    "GF(16)",
+    "GF(25)",
+    "GF(49)",
+    "codetables"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/beyond-elliptic-quantum-almost-mds-closures/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

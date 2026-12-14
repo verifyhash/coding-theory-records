@@ -1,0 +1,10 @@
+# Pure Hermitian self-orthogonal [27, 5]_16 linear code -> [[27, 17, 5]]_4 quantum stabilizer code
+# Field: GF(16) = w^4 + w + 1 over GF(2)
+# Encoding: integer a in 0..15 encodes sum_{i=0}^3 ((a >> i) & 1) * w^i
+# Structure: bordered quasi-cyclic (m=5, ell=5, b=2, lam=1, split=[2, 0, 1, 1, 1])
+# Parameters: q=4 q2=16 n=27 r=5 k=17 d=5
+15 15 15 15 15 1 1 1 1 1 5 5 5 5 5 14 14 14 14 14 6 6 6 6 6 2 15
+13 13 13 13 13 8 8 8 8 8 6 6 6 6 6 0 0 0 0 0 6 6 6 6 6 0 4
+13 11 2 7 3 13 11 2 7 3 9 5 4 14 6 2 7 3 13 11 15 12 1 10 8 0 0
+3 7 2 11 13 13 3 7 2 11 6 14 4 5 9 12 15 8 10 1 7 2 11 13 3 0 0
+10 12 8 1 15 5 6 4 9 14 11 3 2 13 7 4 9 14 5 6 14 5 6 4 9 0 0

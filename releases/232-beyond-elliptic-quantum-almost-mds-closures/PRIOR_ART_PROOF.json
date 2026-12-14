@@ -1,0 +1,18 @@
+{
+  "verified_at_utc": "2026-12-14T08:03:00Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "Grassl, codetables.de (live, footer 'Last change: 10.06.2024'): lower bound d=4 / upper bound d=5 for all checked parameters, e.g. [[27,17,4]]_4 (stored matrix, 2010), [[48,38,4]]_5 (stored matrix, 2014), [[65,55,4]]_7 and [[74,64,4]]_7 (extensions of [[63,55,4]]_7 and [[72,64,4]]_7, 2024). The best published beyond-elliptic Hermitian AG constructions (Sok, arXiv:2110.00769) reach only d=4 at these lengths. I found no published d=5 code at any of the 8 parameter sets.",
+  "sources_checked": [
+    "https://www.codetables.de/QECC/QECC.php?q=16&n=27&k=17 (live: 4–5, LB from stored [[27,17,4]] matrix, footer 10.06.2024)",
+    "https://www.codetables.de/QECC/QECC.php?q=25&n=48&k=38 (live: 4–5)",
+    "https://www.codetables.de/QECC/QECC.php?q=49&n=74&k=64 (live: 4–5, [[72,64,4]] extended by 2)",
+    "https://www.codetables.de/QECC/QECC.php?q=49&n=65&k=55 (live: 4–5, [[63,55,4]] extended by 2)",
+    "https://arxiv.org/pdf/2110.00769 (Sok, Hermitian self-orthogonal AG codes; d=4 beyond (q+1)^2)",
+    "https://arxiv.org/html/2405.15057v2 (Ezerman–Grassl–Ling–Özbudak–Özkaya, quasi-twisted)",
+    "https://arxiv.org/pdf/2307.15488 (Barbero-Lucas et al., Hermitian almost-MDS from monomial-Cartesian codes, n>q^2+1 but d>=3 only)",
+    "https://arxiv.org/pdf/1907.04391 (Ball, quantum MDS from GRS, n<=q^2+1)",
+    "https://arxiv.org/pdf/1502.05267 (Quantum MDS codes over small fields; q=5,7 d=5 codes only at short lengths)",
+    "https://arxiv.org/pdf/2210.08716 (dual-containing quasi-cyclic quantum codes)",
+    "https://arxiv.org/pdf/2105.00513 (Hermitian hull codes over GF(49), short lengths)"
+  ]
+}
