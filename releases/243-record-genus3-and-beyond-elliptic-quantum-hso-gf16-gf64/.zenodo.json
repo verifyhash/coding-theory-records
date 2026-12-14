@@ -1,0 +1,31 @@
+{
+  "title": "Record Quantum Stabilizer Codes over GF(16), GF(25), GF(49), and GF(64): Maximal Genus-3 Curve Codes at n = 100 and 20 Beyond-Elliptic Permanent Optimality Closures (LB == UB)",
+  "upload_type": "software",
+  "description": "22 explicit pure Hermitian self-orthogonal (HSO) linear codes across GF(16), GF(25), GF(49), and GF(64) — comprising 2 maximal genus-3 Artin-Schreier curve codes on y^4 + y = x^3 over GF(64) at n = 100 ([[100, 82, 7]]_8 and [[100, 80, 8]]_8, strictly beyond the genus-2 ceiling n = 97) and 20 beyond-elliptic almost-QMDS permanent optimality closures (4-5 -> 5, LB == UB) via residue-scaled HSO lifting (n > r^2 = 25) — plus 2 single-step Ketkar Lemma 69 corollaries, strictly improving 24 open lower bounds in codetables.de.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.19.0",
+  "keywords": [
+    "quantum error-correcting codes",
+    "Hermitian self-orthogonal codes",
+    "algebraic geometry codes",
+    "maximal curves",
+    "genus-3 Artin-Schreier curve",
+    "almost-QMDS codes",
+    "finite fields",
+    "codetables.de"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/record-genus3-and-beyond-elliptic-quantum-hso-gf16-gf64/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

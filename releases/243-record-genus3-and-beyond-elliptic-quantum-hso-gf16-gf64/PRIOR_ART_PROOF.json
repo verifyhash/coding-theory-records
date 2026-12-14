@@ -1,0 +1,17 @@
+{
+  "verified_at_utc": "2026-12-14T13:38:44Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "The live codetables.de entries (M. Grassl, https://www.codetables.de) are the strongest prior results. [[100,80]]_8 has bounds 6–10, from a [[94,80,6]] twisted-code construction extended by 6. [[28,18]]_4 has bounds 4–5. [[71,61]]_7 has bounds 4–5, from a [[69,61,4]] code extended by 2. No published paper (Jin 2014, Sok 2021, Wang–Luo 2025, arXiv:2506.00994, quantum caps literature) gives these parameters with a higher distance.",
+  "sources_checked": [
+    "https://www.codetables.de/QECC/QECC.php?q=64&n=100&k=80 (live: 6–10, [[94,80,6]] extended)",
+    "https://www.codetables.de/QECC/QECC.php?q=16&n=28&k=18 (live: 4–5)",
+    "https://www.codetables.de/QECC/QECC.php?q=49&n=71&k=61 (live: 4–5)",
+    "https://arxiv.org/abs/1311.2705 (Jin, Quantum stabilizer codes from maximal curves)",
+    "https://arxiv.org/abs/2501.16343 (Wang–Luo, self-orthogonal codes from maximal curves)",
+    "https://arxiv.org/abs/2506.00994 (generic construction of self-orthogonal AG codes, y^q+y=x^m)",
+    "https://arxiv.org/abs/2110.00769 (Sok, HSO AG quantum codes)",
+    "https://arxiv.org/abs/0905.1059 (Bierbrauer et al., quantum caps in PG(4,4))",
+    "https://arxiv.org/abs/2405.15057 (Ezerman–Grassl–Ling–Özbudak–Özkaya)",
+    "https://arxiv.org/abs/2609.09943 (quantum MDS codes from complements of subsets)"
+  ]
+}
