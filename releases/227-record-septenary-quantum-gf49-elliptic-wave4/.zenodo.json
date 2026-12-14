@@ -1,0 +1,31 @@
+{
+  "title": "New Record Septenary Quantum Stabilizer Codes over GF(49) from the Maximal Elliptic Curve y^2 = x^3 - x (Wave 4)",
+  "upload_type": "software",
+  "description": "37 explicit pure Hermitian self-orthogonal elliptic AG codes over GF(49) on y^2 = x^3 - x (|E(GF(49))| = 64) plus 26 single-step Ketkar propagation corollaries strictly improving 63 live codetables.de (q=7) lower bounds, including 31 permanent exact upper-bound closures and the +2 exact upper-bound closure [[64, 48, 8]]_7 (6-8 -> 8). Exhaustively certified across all 1,228,295,275 unreduced column subsets.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.17.0",
+  "keywords": [
+    "quantum error-correcting codes",
+    "stabilizer codes",
+    "septenary quantum codes",
+    "Hermitian self-orthogonal codes",
+    "algebraic geometry codes",
+    "elliptic curves",
+    "GF(49)",
+    "codetables"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/record-septenary-quantum-gf49-elliptic-wave4/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

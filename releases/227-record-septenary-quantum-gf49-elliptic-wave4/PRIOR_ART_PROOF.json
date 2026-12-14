@@ -1,0 +1,20 @@
+{
+  "verified_at_utc": "2026-12-14T11:25:35Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "Strongest comparable prior result is Grassl's live codetables.de QECC table (q=49, i.e. [[n,k]]_7; footer 'Last change: 10.06.2024'). For the headline cell [[64,48]]_7 it gives lower bound 6, upper bound 8 (construction: stored [[62,48,6]] extended by 2). Our [[64,48,8]]_7 beats that by +2 and meets the upper bound. Other spot-checked cells: [[64,54]] 4-5, [[53,43]] 4-6, [[60,46]] 6-7, [[58,46]] 5-6, [[64,47]] 7-9, [[65,48]] 7-9, all as the README states. No paper found (arXiv:2405.15057, 2412.13613, 2607.12242, 2606.14253, 2604.11350, 2110.00769, 1308.3575) lists a q=7 code tying or beating any of the 63 claimed cells; Cao-Zhou 2606.14253 q=7 records start at n=66, and the readable Bag-Dinh-Panario q=7 codes in n=53..65 all have n-k>=23.",
+  "sources_checked": [
+    "https://www.codetables.de/QECC/QECC.php?q=49&n=64&k=48 (live: 6-8; also fetched cells (64,54)=4-5, (53,43)=4-6, (60,46)=6-7, (64,47)=7-9, (65,48)=7-9, (58,46)=5-6; footer 'Last change: 10.06.2024' - all match README)",
+    "https://arxiv.org/abs/2405.15057 (Ezerman-Grassl-Ling-Ozbudak-Ozkaya, nearly self-orthogonal quasi-twisted codes, IEEE TIT 2025)",
+    "https://arxiv.org/abs/2412.13613 (Bag-Dinh-Panario; readable q=7 codes with 53<=n<=65 all have n-k>=23, none in our cells)",
+    "https://arxiv.org/abs/2607.12242 (Lu-Yang-Liu-Fu-Guo, Hermitian hulls of cyclic codes; no q=7 code seen in the parts read)",
+    "https://arxiv.org/abs/2606.14253 (Cao-Zhou, 222 record codes via MP construction; q=7 codes only at n=66-81)",
+    "https://arxiv.org/abs/2604.11350 (Liu-Wu-Cheng-Zhou, generalized Roth-Lempel HSO codes; quantum table not readable)",
+    "https://arxiv.org/abs/2110.00769 (Sok, HSO AG codes incl. elliptic curves)",
+    "https://arxiv.org/abs/1308.3575 (Jin-Xing, IEEE TIT 58(8) 2012)",
+    "https://arxiv.org/abs/2105.00513 (Hermitian hull codes from elliptic curves, EAQECC)",
+    "https://arxiv.org/abs/2501.16343 (Self-orthogonal and self-dual codes from maximal curves)",
+    "https://arxiv.org/abs/math/0211107 (On near-MDS elliptic codes)",
+    "https://arxiv.org/abs/2012.11998 (Galindo-Hernando)",
+    "eprint.iacr.org (site-restricted query returned no relevant hits)"
+  ]
+}
