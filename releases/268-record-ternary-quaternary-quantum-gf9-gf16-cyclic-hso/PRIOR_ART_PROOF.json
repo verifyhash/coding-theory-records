@@ -1,0 +1,15 @@
+{
+  "verified_at_utc": "2026-12-14T22:06:27Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "The strongest prior results are Grassl's live codetables.de QECC tables (last change 23.05.2024), queried today for all 142 claimed (q,n,k) entries. For q=3 (n=69..72, k=n-12), the tables give LB=4, UB=5. For q=4 they give LB=5, UB=6 or 7 for [[n,n-14]], and LB=4, UB=5 or 6 for [[n,n-12]] (excluding n=67 and n=91, which already have LB=5 via the EzermanGrasslLingOzbudakOzkaya construction). For the Ketkar corollary entries the tables give LB=4 or 5. In every case the release's claimed d is strictly above the live LB and at most the live UB. The literature search found nothing reaching these parameters: the closest is arXiv:2208.06187, which gives [[72,60,>=4]]_3 and [[72,56,>=5]]_3, both weaker than [[72,60,5]]_3.",
+  "sources_checked": [
+    "https://www.codetables.de/QECC.php?q=16&n=100&k=86 (plus a live query of all 142 claimed (q,n,k) entries for q=9 and q=16)",
+    "https://arxiv.org/pdf/2208.06187 (trace-depending stabilizer codes: [[72,60,>=4]]_3, [[72,56,>=5]]_3)",
+    "https://arxiv.org/pdf/2405.15057 (Ezerman-Ling-Ozkaya-Sole, nearly self-orthogonal quasi-twisted codes)",
+    "https://arxiv.org/abs/quant-ph/0008129 (Thangaraj-McLaughlin, quantum codes from cyclic codes over GF(4^m))",
+    "https://arxiv.org/pdf/cs/0606106 (self-orthogonality of q-ary images of q^m-ary codes)",
+    "https://arxiv.org/html/2312.06504v2 (quantum codes from duadic constacyclic codes)",
+    "https://arxiv.org/pdf/2312.12288 (new qutrit codes from multidimensional circulant construction)",
+    "https://www.jstage.jst.go.jp/article/transfun/E108.A/2/E108.A_2024EAP1055/_article/-char/en (IEICE 2025 ternary quantum codes from quasi-twisted codes)"
+  ]
+}

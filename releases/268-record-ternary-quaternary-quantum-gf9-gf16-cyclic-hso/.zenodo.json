@@ -1,0 +1,31 @@
+{
+  "title": "Record Ternary (GF(9)) and Post-Hermitian Quaternary (GF(16)) Quantum Stabilizer Codes via Hermitian-Scaled N = Q^2 - Q + 1 Cyclic Codes",
+  "upload_type": "software",
+  "description": "73 explicit Pareto-independent pure Hermitian self-orthogonal quantum stabilizer codes over GF(9) (n=69..72) and post-Hermitian GF(16) (n=65..100), yielding 34 permanent exact upper-bound closures (LB==UB) and 69 single-step Ketkar Lemma 69 pure lengthenings (142 total live codetables.de improvements), exhaustively certified with zero symmetry assumptions.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.22.0",
+  "keywords": [
+    "quantum error-correcting codes",
+    "stabilizer codes",
+    "Hermitian self-orthogonal codes",
+    "cyclic codes",
+    "GF(9)",
+    "GF(16)",
+    "codetables.de",
+    "upper-bound closures"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/record-ternary-quaternary-quantum-gf9-gf16-cyclic-hso/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

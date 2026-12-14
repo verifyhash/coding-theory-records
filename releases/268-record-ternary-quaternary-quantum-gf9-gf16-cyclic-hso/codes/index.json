@@ -1,0 +1,3881 @@
+{
+  "release_id": "268",
+  "slug": "record-ternary-quaternary-quantum-gf9-gf16-cyclic-hso",
+  "codetables_snapshot_date": "2024-05-23",
+  "live_audit_date": "2026-12-14",
+  "field_conventions": {
+    "GF(9)": {
+      "q": 3,
+      "q2": 9,
+      "modulus": "w^2 + 2*w + 2 = 0 over F_3 (w^2 = w + 1)",
+      "encoding": "integer a0 + 3*a1 representing a0 + a1*w (a0, a1 in {0,1,2}); primitive element w = 3",
+      "conjugation": "x -> x^3",
+      "generator_poly_N73": [
+        2,
+        6,
+        4,
+        5,
+        7,
+        8,
+        3,
+        1
+      ],
+      "generator_poly_N73_symbolic": "x^7 + w*x^6 + w^6*x^5 + w^3*x^4 + w^7*x^3 + w^2*x^2 + w^5*x + 2"
+    },
+    "GF(16)": {
+      "q": 4,
+      "q2": 16,
+      "modulus": "a^4 + a + 1 = 0 over F_2 (0x13)",
+      "encoding": "4-bit integer sum_{i=0}^3 b_i * 2^i representing sum b_i * a^i; primitive element a = 2",
+      "conjugation": "x -> x^4",
+      "generator_poly_N241": [
+        1,
+        3,
+        10,
+        12,
+        12,
+        10,
+        3,
+        1
+      ],
+      "generator_poly_N241_symbolic": "x^7 + (a+1)*x^6 + (a^3+a)*x^5 + (a^3+a^2)*x^4 + (a^3+a^2)*x^3 + (a^3+a)*x^2 + (a+1)*x + 1"
+    }
+  },
+  "summary": {
+    "explicit_hso_codes": 73,
+    "explicit_gf9": 4,
+    "explicit_gf16_r7_d6": 36,
+    "explicit_gf16_r6_d5": 33,
+    "explicit_gf16_total": 69,
+    "permanent_ub_closures_explicit": 34,
+    "permanent_ub_closures_gf9": 4,
+    "permanent_ub_closures_gf16_r7": 24,
+    "permanent_ub_closures_gf16_r6": 6,
+    "permanent_ub_closures_gf16_total": 30,
+    "ketkar_lemma69_corollaries": 69,
+    "ketkar_lemma69_gf9": 4,
+    "ketkar_lemma69_gf16": 65,
+    "permanent_ub_closures_corollaries": 0,
+    "total_live_codetables_improvements": 142,
+    "total_dm1_subsets_certified": 1255355528
+  },
+  "explicit_codes": [
+    {
+      "id": "gf9_n69_r6_d5",
+      "file": "codes/gf9_n69_r6_d5.txt",
+      "q": 3,
+      "q2": 9,
+      "n": 69,
+      "k": 57,
+      "r": 6,
+      "d": 5,
+      "live_lb": 4,
+      "live_ub": 5,
+      "delta_lb": 1,
+      "permanent_ub_closure": true,
+      "parent_family": "gf9_n72_r6",
+      "dm1_subsets": 864501,
+      "pure_dual_witness": [
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          59,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf9_n70_r6_d5",
+      "file": "codes/gf9_n70_r6_d5.txt",
+      "q": 3,
+      "q2": 9,
+      "n": 70,
+      "k": 58,
+      "r": 6,
+      "d": 5,
+      "live_lb": 4,
+      "live_ub": 5,
+      "delta_lb": 1,
+      "permanent_ub_closure": true,
+      "parent_family": "gf9_n72_r6",
+      "dm1_subsets": 916895,
+      "pure_dual_witness": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          60,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf9_n71_r6_d5",
+      "file": "codes/gf9_n71_r6_d5.txt",
+      "q": 3,
+      "q2": 9,
+      "n": 71,
+      "k": 59,
+      "r": 6,
+      "d": 5,
+      "live_lb": 4,
+      "live_ub": 5,
+      "delta_lb": 1,
+      "permanent_ub_closure": true,
+      "parent_family": "gf9_n72_r6",
+      "dm1_subsets": 971635,
+      "pure_dual_witness": [
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          61,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf9_n72_r6_d5",
+      "file": "codes/gf9_n72_r6_d5.txt",
+      "q": 3,
+      "q2": 9,
+      "n": 72,
+      "k": 60,
+      "r": 6,
+      "d": 5,
+      "live_lb": 4,
+      "live_ub": 5,
+      "delta_lb": 1,
+      "permanent_ub_closure": true,
+      "parent_family": "gf9_n72_r6",
+      "dm1_subsets": 1028790,
+      "pure_dual_witness": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          62,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf16_n65_r7_d6",
+      "file": "codes/gf16_n65_r7_d6.txt",
+      "q": 4,
+      "q2": 16,
+      "n": 65,
+      "k": 51,
+      "r": 7,
+      "d": 6,
+      "live_lb": 5,
+      "live_ub": 7,
+      "delta_lb": 1,
+      "permanent_ub_closure": false,
+      "parent_family": "gf16_n241_r7",
+      "dm1_subsets": 8259888,
+      "pure_dual_witness": [
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          14
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          14,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf16_n66_r7_d6",
+      "file": "codes/gf16_n66_r7_d6.txt",
+      "q": 4,
+      "q2": 16,
+      "n": 66,
+      "k": 52,
+      "r": 7,
+      "d": 6,
+      "live_lb": 5,
+      "live_ub": 7,
+      "delta_lb": 1,
+      "permanent_ub_closure": false,
+      "parent_family": "gf16_n241_r7",
+      "dm1_subsets": 8936928,
+      "pure_dual_witness": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          8,
+          14
+        ],
+        [
+          14,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf16_n67_r7_d6",
+      "file": "codes/gf16_n67_r7_d6.txt",
+      "q": 4,
+      "q2": 16,
+      "n": 67,
+      "k": 53,
+      "r": 7,
+      "d": 6,
+      "live_lb": 5,
+      "live_ub": 7,
+      "delta_lb": 1,
+      "permanent_ub_closure": false,
+      "parent_family": "gf16_n241_r7",
+      "dm1_subsets": 9657648,
+      "pure_dual_witness": [
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          14,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf16_n68_r7_d6",
+      "file": "codes/gf16_n68_r7_d6.txt",
+      "q": 4,
+      "q2": 16,
+      "n": 68,
+      "k": 54,
+      "r": 7,
+      "d": 6,
+      "live_lb": 5,
+      "live_ub": 7,
+      "delta_lb": 1,
+      "permanent_ub_closure": false,
+      "parent_family": "gf16_n241_r7",
+      "dm1_subsets": 10424128,
+      "pure_dual_witness": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          8,
+          14
+        ],
+        [
+          14,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf16_n69_r7_d6",
+      "file": "codes/gf16_n69_r7_d6.txt",
+      "q": 4,
+      "q2": 16,
+      "n": 69,
+      "k": 55,
+      "r": 7,
+      "d": 6,
+      "live_lb": 5,
+      "live_ub": 7,
+      "delta_lb": 1,
+      "permanent_ub_closure": false,
+      "parent_family": "gf16_n241_r7",
+      "dm1_subsets": 11238513,
+      "pure_dual_witness": [
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          14,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf16_n70_r7_d6",
+      "file": "codes/gf16_n70_r7_d6.txt",
+      "q": 4,
+      "q2": 16,
+      "n": 70,
+      "k": 56,
+      "r": 7,
+      "d": 6,
+      "live_lb": 5,
+      "live_ub": 7,
+      "delta_lb": 1,
+      "permanent_ub_closure": false,
+      "parent_family": "gf16_n241_r7",
+      "dm1_subsets": 12103014,
+      "pure_dual_witness": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          15
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          14,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf16_n71_r7_d6",
+      "file": "codes/gf16_n71_r7_d6.txt",
+      "q": 4,
+      "q2": 16,
+      "n": 71,
+      "k": 57,
+      "r": 7,
+      "d": 6,
+      "live_lb": 5,
+      "live_ub": 7,
+      "delta_lb": 1,
+      "permanent_ub_closure": false,
+      "parent_family": "gf16_n241_r7",
+      "dm1_subsets": 13019909,
+      "pure_dual_witness": [
+        [
+          0,
+          10
+        ],
+        [
+          1,
+          13
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          8,
+          14
+        ],
+        [
+          14,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf16_n72_r7_d6",
+      "file": "codes/gf16_n72_r7_d6.txt",
+      "q": 4,
+      "q2": 16,
+      "n": 72,
+      "k": 58,
+      "r": 7,
+      "d": 6,
+      "live_lb": 5,
+      "live_ub": 7,
+      "delta_lb": 1,
+      "permanent_ub_closure": false,
+      "parent_family": "gf16_n241_r7",
+      "dm1_subsets": 13991544,
+      "pure_dual_witness": [
+        [
+          0,
+          10
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          15
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          14,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf16_n73_r7_d6",
+      "file": "codes/gf16_n73_r7_d6.txt",
+      "q": 4,
+      "q2": 16,
+      "n": 73,
+      "k": 59,
+      "r": 7,
+      "d": 6,
+      "live_lb": 5,
+      "live_ub": 7,
+      "delta_lb": 1,
+      "permanent_ub_closure": false,
+      "parent_family": "gf16_n241_r7",
+      "dm1_subsets": 15020334,
+      "pure_dual_witness": [
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          3,
+          14
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          14,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf16_n74_r7_d6",
+      "file": "codes/gf16_n74_r7_d6.txt",
+      "q": 4,
+      "q2": 16,
+      "n": 74,
+      "k": 60,
+      "r": 7,
+      "d": 6,
+      "live_lb": 5,
+      "live_ub": 7,
+      "delta_lb": 1,
+      "permanent_ub_closure": false,
+      "parent_family": "gf16_n241_r7",
+      "dm1_subsets": 16108764,
+      "pure_dual_witness": [
+        [
+          0,
+          15
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          3,
+          14
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          14,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf16_n75_r7_d6",
+      "file": "codes/gf16_n75_r7_d6.txt",
+      "q": 4,
+      "q2": 16,
+      "n": 75,
+      "k": 61,
+      "r": 7,
+      "d": 6,
+      "live_lb": 5,
+      "live_ub": 7,
+      "delta_lb": 1,
+      "permanent_ub_closure": false,
+      "parent_family": "gf16_n241_r7",
+      "dm1_subsets": 17259390,
+      "pure_dual_witness": [
+        [
+          0,
+          15
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          14,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf16_n76_r7_d6",
+      "file": "codes/gf16_n76_r7_d6.txt",
+      "q": 4,
+      "q2": 16,
+      "n": 76,
+      "k": 62,
+      "r": 7,
+      "d": 6,
+      "live_lb": 5,
+      "live_ub": 7,
+      "delta_lb": 1,
+      "permanent_ub_closure": false,
+      "parent_family": "gf16_n241_r7",
+      "dm1_subsets": 18474840,
+      "pure_dual_witness": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          13
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          8,
+          14
+        ],
+        [
+          14,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf16_n77_r7_d6",
+      "file": "codes/gf16_n77_r7_d6.txt",
+      "q": 4,
+      "q2": 16,
+      "n": 77,
+      "k": 63,
+      "r": 7,
+      "d": 6,
+      "live_lb": 5,
+      "live_ub": 6,
+      "delta_lb": 1,
+      "permanent_ub_closure": true,
+      "parent_family": "gf16_n241_r7",
+      "dm1_subsets": 19757815,
+      "pure_dual_witness": [
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          14,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf16_n78_r7_d6",
+      "file": "codes/gf16_n78_r7_d6.txt",
+      "q": 4,
+      "q2": 16,
+      "n": 78,
+      "k": 64,
+      "r": 7,
+      "d": 6,
+      "live_lb": 5,
+      "live_ub": 6,
+      "delta_lb": 1,
+      "permanent_ub_closure": true,
+      "parent_family": "gf16_n241_r7",
+      "dm1_subsets": 21111090,
+      "pure_dual_witness": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          13
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          14,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf16_n79_r7_d6",
+      "file": "codes/gf16_n79_r7_d6.txt",
+      "q": 4,
+      "q2": 16,
+      "n": 79,
+      "k": 65,
+      "r": 7,
+      "d": 6,
+      "live_lb": 5,
+      "live_ub": 6,
+      "delta_lb": 1,
+      "permanent_ub_closure": true,
+      "parent_family": "gf16_n241_r7",
+      "dm1_subsets": 22537515,
+      "pure_dual_witness": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          14,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf16_n80_r7_d6",
+      "file": "codes/gf16_n80_r7_d6.txt",
+      "q": 4,
+      "q2": 16,
+      "n": 80,
+      "k": 66,
+      "r": 7,
+      "d": 6,
+      "live_lb": 5,
+      "live_ub": 6,
+      "delta_lb": 1,
+      "permanent_ub_closure": true,
+      "parent_family": "gf16_n241_r7",
+      "dm1_subsets": 24040016,
+      "pure_dual_witness": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          14,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf16_n81_r7_d6",
+      "file": "codes/gf16_n81_r7_d6.txt",
+      "q": 4,
+      "q2": 16,
+      "n": 81,
+      "k": 67,
+      "r": 7,
+      "d": 6,
+      "live_lb": 5,
+      "live_ub": 6,
+      "delta_lb": 1,
+      "permanent_ub_closure": true,
+      "parent_family": "gf16_n241_r7",
+      "dm1_subsets": 25621596,
+      "pure_dual_witness": [
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          13
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          14,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf16_n82_r7_d6",
+      "file": "codes/gf16_n82_r7_d6.txt",
+      "q": 4,
+      "q2": 16,
+      "n": 82,
+      "k": 68,
+      "r": 7,
+      "d": 6,
+      "live_lb": 5,
+      "live_ub": 6,
+      "delta_lb": 1,
+      "permanent_ub_closure": true,
+      "parent_family": "gf16_n241_r7",
+      "dm1_subsets": 27285336,
+      "pure_dual_witness": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          13
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          14,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf16_n83_r7_d6",
+      "file": "codes/gf16_n83_r7_d6.txt",
+      "q": 4,
+      "q2": 16,
+      "n": 83,
+      "k": 69,
+      "r": 7,
+      "d": 6,
+      "live_lb": 5,
+      "live_ub": 6,
+      "delta_lb": 1,
+      "permanent_ub_closure": true,
+      "parent_family": "gf16_n241_r7",
+      "dm1_subsets": 29034396,
+      "pure_dual_witness": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          8,
+          14
+        ],
+        [
+          14,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf16_n84_r7_d6",
+      "file": "codes/gf16_n84_r7_d6.txt",
+      "q": 4,
+      "q2": 16,
+      "n": 84,
+      "k": 70,
+      "r": 7,
+      "d": 6,
+      "live_lb": 5,
+      "live_ub": 6,
+      "delta_lb": 1,
+      "permanent_ub_closure": true,
+      "parent_family": "gf16_n241_r7",
+      "dm1_subsets": 30872016,
+      "pure_dual_witness": [
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          8,
+          14
+        ],
+        [
+          14,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf16_n85_r7_d6",
+      "file": "codes/gf16_n85_r7_d6.txt",
+      "q": 4,
+      "q2": 16,
+      "n": 85,
+      "k": 71,
+      "r": 7,
+      "d": 6,
+      "live_lb": 5,
+      "live_ub": 6,
+      "delta_lb": 1,
+      "permanent_ub_closure": true,
+      "parent_family": "gf16_n241_r7",
+      "dm1_subsets": 32801517,
+      "pure_dual_witness": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          13
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          8,
+          14
+        ],
+        [
+          14,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf16_n86_r7_d6",
+      "file": "codes/gf16_n86_r7_d6.txt",
+      "q": 4,
+      "q2": 16,
+      "n": 86,
+      "k": 72,
+      "r": 7,
+      "d": 6,
+      "live_lb": 5,
+      "live_ub": 6,
+      "delta_lb": 1,
+      "permanent_ub_closure": true,
+      "parent_family": "gf16_n241_r7",
+      "dm1_subsets": 34826302,
+      "pure_dual_witness": [
+        [
+          0,
+          15
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          14
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          14,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf16_n87_r7_d6",
+      "file": "codes/gf16_n87_r7_d6.txt",
+      "q": 4,
+      "q2": 16,
+      "n": 87,
+      "k": 73,
+      "r": 7,
+      "d": 6,
+      "live_lb": 5,
+      "live_ub": 6,
+      "delta_lb": 1,
+      "permanent_ub_closure": true,
+      "parent_family": "gf16_n241_r7",
+      "dm1_subsets": 36949857,
+      "pure_dual_witness": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          14
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          14,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf16_n88_r7_d6",
+      "file": "codes/gf16_n88_r7_d6.txt",
+      "q": 4,
+      "q2": 16,
+      "n": 88,
+      "k": 74,
+      "r": 7,
+      "d": 6,
+      "live_lb": 5,
+      "live_ub": 6,
+      "delta_lb": 1,
+      "permanent_ub_closure": true,
+      "parent_family": "gf16_n241_r7",
+      "dm1_subsets": 39175752,
+      "pure_dual_witness": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          13
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          14,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf16_n89_r7_d6",
+      "file": "codes/gf16_n89_r7_d6.txt",
+      "q": 4,
+      "q2": 16,
+      "n": 89,
+      "k": 75,
+      "r": 7,
+      "d": 6,
+      "live_lb": 5,
+      "live_ub": 6,
+      "delta_lb": 1,
+      "permanent_ub_closure": true,
+      "parent_family": "gf16_n241_r7",
+      "dm1_subsets": 41507642,
+      "pure_dual_witness": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          15
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          14,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf16_n90_r7_d6",
+      "file": "codes/gf16_n90_r7_d6.txt",
+      "q": 4,
+      "q2": 16,
+      "n": 90,
+      "k": 76,
+      "r": 7,
+      "d": 6,
+      "live_lb": 5,
+      "live_ub": 6,
+      "delta_lb": 1,
+      "permanent_ub_closure": true,
+      "parent_family": "gf16_n241_r7",
+      "dm1_subsets": 43949268,
+      "pure_dual_witness": [
+        [
+          0,
+          15
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          14,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf16_n91_r7_d6",
+      "file": "codes/gf16_n91_r7_d6.txt",
+      "q": 4,
+      "q2": 16,
+      "n": 91,
+      "k": 77,
+      "r": 7,
+      "d": 6,
+      "live_lb": 5,
+      "live_ub": 6,
+      "delta_lb": 1,
+      "permanent_ub_closure": true,
+      "parent_family": "gf16_n241_r7",
+      "dm1_subsets": 46504458,
+      "pure_dual_witness": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          14,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf16_n92_r7_d6",
+      "file": "codes/gf16_n92_r7_d6.txt",
+      "q": 4,
+      "q2": 16,
+      "n": 92,
+      "k": 78,
+      "r": 7,
+      "d": 6,
+      "live_lb": 5,
+      "live_ub": 6,
+      "delta_lb": 1,
+      "permanent_ub_closure": true,
+      "parent_family": "gf16_n241_r7",
+      "dm1_subsets": 49177128,
+      "pure_dual_witness": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          13
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          8,
+          14
+        ],
+        [
+          14,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf16_n93_r7_d6",
+      "file": "codes/gf16_n93_r7_d6.txt",
+      "q": 4,
+      "q2": 16,
+      "n": 93,
+      "k": 79,
+      "r": 7,
+      "d": 6,
+      "live_lb": 5,
+      "live_ub": 6,
+      "delta_lb": 1,
+      "permanent_ub_closure": true,
+      "parent_family": "gf16_n241_r7",
+      "dm1_subsets": 51971283,
+      "pure_dual_witness": [
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          13
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          14
+        ],
+        [
+          8,
+          14
+        ],
+        [
+          14,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf16_n94_r7_d6",
+      "file": "codes/gf16_n94_r7_d6.txt",
+      "q": 4,
+      "q2": 16,
+      "n": 94,
+      "k": 80,
+      "r": 7,
+      "d": 6,
+      "live_lb": 5,
+      "live_ub": 6,
+      "delta_lb": 1,
+      "permanent_ub_closure": true,
+      "parent_family": "gf16_n241_r7",
+      "dm1_subsets": 54891018,
+      "pure_dual_witness": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          13
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          8,
+          14
+        ],
+        [
+          14,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf16_n95_r7_d6",
+      "file": "codes/gf16_n95_r7_d6.txt",
+      "q": 4,
+      "q2": 16,
+      "n": 95,
+      "k": 81,
+      "r": 7,
+      "d": 6,
+      "live_lb": 5,
+      "live_ub": 6,
+      "delta_lb": 1,
+      "permanent_ub_closure": true,
+      "parent_family": "gf16_n241_r7",
+      "dm1_subsets": 57940519,
+      "pure_dual_witness": [
+        [
+          0,
+          10
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          14,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf16_n96_r7_d6",
+      "file": "codes/gf16_n96_r7_d6.txt",
+      "q": 4,
+      "q2": 16,
+      "n": 96,
+      "k": 82,
+      "r": 7,
+      "d": 6,
+      "live_lb": 5,
+      "live_ub": 6,
+      "delta_lb": 1,
+      "permanent_ub_closure": true,
+      "parent_family": "gf16_n241_r7",
+      "dm1_subsets": 61124064,
+      "pure_dual_witness": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          13
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          8,
+          14
+        ],
+        [
+          14,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf16_n97_r7_d6",
+      "file": "codes/gf16_n97_r7_d6.txt",
+      "q": 4,
+      "q2": 16,
+      "n": 97,
+      "k": 83,
+      "r": 7,
+      "d": 6,
+      "live_lb": 5,
+      "live_ub": 6,
+      "delta_lb": 1,
+      "permanent_ub_closure": true,
+      "parent_family": "gf16_n241_r7",
+      "dm1_subsets": 64446024,
+      "pure_dual_witness": [
+        [
+          0,
+          15
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          14
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          14,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf16_n98_r7_d6",
+      "file": "codes/gf16_n98_r7_d6.txt",
+      "q": 4,
+      "q2": 16,
+      "n": 98,
+      "k": 84,
+      "r": 7,
+      "d": 6,
+      "live_lb": 5,
+      "live_ub": 6,
+      "delta_lb": 1,
+      "permanent_ub_closure": true,
+      "parent_family": "gf16_n241_r7",
+      "dm1_subsets": 67910864,
+      "pure_dual_witness": [
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          14,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf16_n99_r7_d6",
+      "file": "codes/gf16_n99_r7_d6.txt",
+      "q": 4,
+      "q2": 16,
+      "n": 99,
+      "k": 85,
+      "r": 7,
+      "d": 6,
+      "live_lb": 5,
+      "live_ub": 6,
+      "delta_lb": 1,
+      "permanent_ub_closure": true,
+      "parent_family": "gf16_n241_r7",
+      "dm1_subsets": 71523144,
+      "pure_dual_witness": [
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          14,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf16_n100_r7_d6",
+      "file": "codes/gf16_n100_r7_d6.txt",
+      "q": 4,
+      "q2": 16,
+      "n": 100,
+      "k": 86,
+      "r": 7,
+      "d": 6,
+      "live_lb": 5,
+      "live_ub": 6,
+      "delta_lb": 1,
+      "permanent_ub_closure": true,
+      "parent_family": "gf16_n241_r7",
+      "dm1_subsets": 75287520,
+      "pure_dual_witness": [
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          13
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          8,
+          14
+        ],
+        [
+          14,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf16_n66_r6_d5",
+      "file": "codes/gf16_n66_r6_d5.txt",
+      "q": 4,
+      "q2": 16,
+      "n": 66,
+      "k": 54,
+      "r": 6,
+      "d": 5,
+      "live_lb": 4,
+      "live_ub": 6,
+      "delta_lb": 1,
+      "permanent_ub_closure": false,
+      "parent_family": "gf16_n240_r6",
+      "dm1_subsets": 720720,
+      "pure_dual_witness": [
+        [
+          0,
+          13
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          7,
+          14
+        ],
+        [
+          13,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf16_n68_r6_d5",
+      "file": "codes/gf16_n68_r6_d5.txt",
+      "q": 4,
+      "q2": 16,
+      "n": 68,
+      "k": 56,
+      "r": 6,
+      "d": 5,
+      "live_lb": 4,
+      "live_ub": 6,
+      "delta_lb": 1,
+      "permanent_ub_closure": false,
+      "parent_family": "gf16_n240_r6",
+      "dm1_subsets": 814385,
+      "pure_dual_witness": [
+        [
+          0,
+          12
+        ],
+        [
+          1,
+          15
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          13,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf16_n69_r6_d5",
+      "file": "codes/gf16_n69_r6_d5.txt",
+      "q": 4,
+      "q2": 16,
+      "n": 69,
+      "k": 57,
+      "r": 6,
+      "d": 5,
+      "live_lb": 4,
+      "live_ub": 6,
+      "delta_lb": 1,
+      "permanent_ub_closure": false,
+      "parent_family": "gf16_n240_r6",
+      "dm1_subsets": 864501,
+      "pure_dual_witness": [
+        [
+          0,
+          10
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          13,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf16_n70_r6_d5",
+      "file": "codes/gf16_n70_r6_d5.txt",
+      "q": 4,
+      "q2": 16,
+      "n": 70,
+      "k": 58,
+      "r": 6,
+      "d": 5,
+      "live_lb": 4,
+      "live_ub": 6,
+      "delta_lb": 1,
+      "permanent_ub_closure": false,
+      "parent_family": "gf16_n240_r6",
+      "dm1_subsets": 916895,
+      "pure_dual_witness": [
+        [
+          0,
+          12
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          13,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf16_n71_r6_d5",
+      "file": "codes/gf16_n71_r6_d5.txt",
+      "q": 4,
+      "q2": 16,
+      "n": 71,
+      "k": 59,
+      "r": 6,
+      "d": 5,
+      "live_lb": 4,
+      "live_ub": 6,
+      "delta_lb": 1,
+      "permanent_ub_closure": false,
+      "parent_family": "gf16_n240_r6",
+      "dm1_subsets": 971635,
+      "pure_dual_witness": [
+        [
+          0,
+          10
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          7,
+          14
+        ],
+        [
+          13,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf16_n72_r6_d5",
+      "file": "codes/gf16_n72_r6_d5.txt",
+      "q": 4,
+      "q2": 16,
+      "n": 72,
+      "k": 60,
+      "r": 6,
+      "d": 5,
+      "live_lb": 4,
+      "live_ub": 6,
+      "delta_lb": 1,
+      "permanent_ub_closure": false,
+      "parent_family": "gf16_n240_r6",
+      "dm1_subsets": 1028790,
+      "pure_dual_witness": [
+        [
+          0,
+          12
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          7,
+          14
+        ],
+        [
+          13,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf16_n73_r6_d5",
+      "file": "codes/gf16_n73_r6_d5.txt",
+      "q": 4,
+      "q2": 16,
+      "n": 73,
+      "k": 61,
+      "r": 6,
+      "d": 5,
+      "live_lb": 4,
+      "live_ub": 6,
+      "delta_lb": 1,
+      "permanent_ub_closure": false,
+      "parent_family": "gf16_n240_r6",
+      "dm1_subsets": 1088430,
+      "pure_dual_witness": [
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          13,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf16_n74_r6_d5",
+      "file": "codes/gf16_n74_r6_d5.txt",
+      "q": 4,
+      "q2": 16,
+      "n": 74,
+      "k": 62,
+      "r": 6,
+      "d": 5,
+      "live_lb": 4,
+      "live_ub": 6,
+      "delta_lb": 1,
+      "permanent_ub_closure": false,
+      "parent_family": "gf16_n240_r6",
+      "dm1_subsets": 1150626,
+      "pure_dual_witness": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          7,
+          14
+        ],
+        [
+          13,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf16_n75_r6_d5",
+      "file": "codes/gf16_n75_r6_d5.txt",
+      "q": 4,
+      "q2": 16,
+      "n": 75,
+      "k": 63,
+      "r": 6,
+      "d": 5,
+      "live_lb": 4,
+      "live_ub": 6,
+      "delta_lb": 1,
+      "permanent_ub_closure": false,
+      "parent_family": "gf16_n240_r6",
+      "dm1_subsets": 1215450,
+      "pure_dual_witness": [
+        [
+          0,
+          10
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          13,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf16_n76_r6_d5",
+      "file": "codes/gf16_n76_r6_d5.txt",
+      "q": 4,
+      "q2": 16,
+      "n": 76,
+      "k": 64,
+      "r": 6,
+      "d": 5,
+      "live_lb": 4,
+      "live_ub": 6,
+      "delta_lb": 1,
+      "permanent_ub_closure": false,
+      "parent_family": "gf16_n240_r6",
+      "dm1_subsets": 1282975,
+      "pure_dual_witness": [
+        [
+          0,
+          13
+        ],
+        [
+          1,
+          15
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          13,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf16_n77_r6_d5",
+      "file": "codes/gf16_n77_r6_d5.txt",
+      "q": 4,
+      "q2": 16,
+      "n": 77,
+      "k": 65,
+      "r": 6,
+      "d": 5,
+      "live_lb": 4,
+      "live_ub": 6,
+      "delta_lb": 1,
+      "permanent_ub_closure": false,
+      "parent_family": "gf16_n240_r6",
+      "dm1_subsets": 1353275,
+      "pure_dual_witness": [
+        [
+          0,
+          13
+        ],
+        [
+          1,
+          15
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          13,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf16_n78_r6_d5",
+      "file": "codes/gf16_n78_r6_d5.txt",
+      "q": 4,
+      "q2": 16,
+      "n": 78,
+      "k": 66,
+      "r": 6,
+      "d": 5,
+      "live_lb": 4,
+      "live_ub": 6,
+      "delta_lb": 1,
+      "permanent_ub_closure": false,
+      "parent_family": "gf16_n240_r6",
+      "dm1_subsets": 1426425,
+      "pure_dual_witness": [
+        [
+          0,
+          13
+        ],
+        [
+          1,
+          15
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          13,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf16_n79_r6_d5",
+      "file": "codes/gf16_n79_r6_d5.txt",
+      "q": 4,
+      "q2": 16,
+      "n": 79,
+      "k": 67,
+      "r": 6,
+      "d": 5,
+      "live_lb": 4,
+      "live_ub": 6,
+      "delta_lb": 1,
+      "permanent_ub_closure": false,
+      "parent_family": "gf16_n240_r6",
+      "dm1_subsets": 1502501,
+      "pure_dual_witness": [
+        [
+          0,
+          13
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          13,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf16_n80_r6_d5",
+      "file": "codes/gf16_n80_r6_d5.txt",
+      "q": 4,
+      "q2": 16,
+      "n": 80,
+      "k": 68,
+      "r": 6,
+      "d": 5,
+      "live_lb": 4,
+      "live_ub": 6,
+      "delta_lb": 1,
+      "permanent_ub_closure": false,
+      "parent_family": "gf16_n240_r6",
+      "dm1_subsets": 1581580,
+      "pure_dual_witness": [
+        [
+          0,
+          12
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          7,
+          14
+        ],
+        [
+          13,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf16_n81_r6_d5",
+      "file": "codes/gf16_n81_r6_d5.txt",
+      "q": 4,
+      "q2": 16,
+      "n": 81,
+      "k": 69,
+      "r": 6,
+      "d": 5,
+      "live_lb": 4,
+      "live_ub": 6,
+      "delta_lb": 1,
+      "permanent_ub_closure": false,
+      "parent_family": "gf16_n240_r6",
+      "dm1_subsets": 1663740,
+      "pure_dual_witness": [
+        [
+          0,
+          10
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          13,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf16_n82_r6_d5",
+      "file": "codes/gf16_n82_r6_d5.txt",
+      "q": 4,
+      "q2": 16,
+      "n": 82,
+      "k": 70,
+      "r": 6,
+      "d": 5,
+      "live_lb": 4,
+      "live_ub": 6,
+      "delta_lb": 1,
+      "permanent_ub_closure": false,
+      "parent_family": "gf16_n240_r6",
+      "dm1_subsets": 1749060,
+      "pure_dual_witness": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          7,
+          14
+        ],
+        [
+          13,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf16_n83_r6_d5",
+      "file": "codes/gf16_n83_r6_d5.txt",
+      "q": 4,
+      "q2": 16,
+      "n": 83,
+      "k": 71,
+      "r": 6,
+      "d": 5,
+      "live_lb": 4,
+      "live_ub": 6,
+      "delta_lb": 1,
+      "permanent_ub_closure": false,
+      "parent_family": "gf16_n240_r6",
+      "dm1_subsets": 1837620,
+      "pure_dual_witness": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          13,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf16_n84_r6_d5",
+      "file": "codes/gf16_n84_r6_d5.txt",
+      "q": 4,
+      "q2": 16,
+      "n": 84,
+      "k": 72,
+      "r": 6,
+      "d": 5,
+      "live_lb": 4,
+      "live_ub": 6,
+      "delta_lb": 1,
+      "permanent_ub_closure": false,
+      "parent_family": "gf16_n240_r6",
+      "dm1_subsets": 1929501,
+      "pure_dual_witness": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          13,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf16_n85_r6_d5",
+      "file": "codes/gf16_n85_r6_d5.txt",
+      "q": 4,
+      "q2": 16,
+      "n": 85,
+      "k": 73,
+      "r": 6,
+      "d": 5,
+      "live_lb": 4,
+      "live_ub": 6,
+      "delta_lb": 1,
+      "permanent_ub_closure": false,
+      "parent_family": "gf16_n240_r6",
+      "dm1_subsets": 2024785,
+      "pure_dual_witness": [
+        [
+          0,
+          13
+        ],
+        [
+          1,
+          15
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          13,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf16_n86_r6_d5",
+      "file": "codes/gf16_n86_r6_d5.txt",
+      "q": 4,
+      "q2": 16,
+      "n": 86,
+      "k": 74,
+      "r": 6,
+      "d": 5,
+      "live_lb": 4,
+      "live_ub": 6,
+      "delta_lb": 1,
+      "permanent_ub_closure": false,
+      "parent_family": "gf16_n240_r6",
+      "dm1_subsets": 2123555,
+      "pure_dual_witness": [
+        [
+          0,
+          13
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          13,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf16_n87_r6_d5",
+      "file": "codes/gf16_n87_r6_d5.txt",
+      "q": 4,
+      "q2": 16,
+      "n": 87,
+      "k": 75,
+      "r": 6,
+      "d": 5,
+      "live_lb": 4,
+      "live_ub": 6,
+      "delta_lb": 1,
+      "permanent_ub_closure": false,
+      "parent_family": "gf16_n240_r6",
+      "dm1_subsets": 2225895,
+      "pure_dual_witness": [
+        [
+          0,
+          12
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          7,
+          14
+        ],
+        [
+          13,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf16_n88_r6_d5",
+      "file": "codes/gf16_n88_r6_d5.txt",
+      "q": 4,
+      "q2": 16,
+      "n": 88,
+      "k": 76,
+      "r": 6,
+      "d": 5,
+      "live_lb": 4,
+      "live_ub": 6,
+      "delta_lb": 1,
+      "permanent_ub_closure": false,
+      "parent_family": "gf16_n240_r6",
+      "dm1_subsets": 2331890,
+      "pure_dual_witness": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          13,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf16_n89_r6_d5",
+      "file": "codes/gf16_n89_r6_d5.txt",
+      "q": 4,
+      "q2": 16,
+      "n": 89,
+      "k": 77,
+      "r": 6,
+      "d": 5,
+      "live_lb": 4,
+      "live_ub": 6,
+      "delta_lb": 1,
+      "permanent_ub_closure": false,
+      "parent_family": "gf16_n240_r6",
+      "dm1_subsets": 2441626,
+      "pure_dual_witness": [
+        [
+          0,
+          13
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          13,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf16_n90_r6_d5",
+      "file": "codes/gf16_n90_r6_d5.txt",
+      "q": 4,
+      "q2": 16,
+      "n": 90,
+      "k": 78,
+      "r": 6,
+      "d": 5,
+      "live_lb": 4,
+      "live_ub": 6,
+      "delta_lb": 1,
+      "permanent_ub_closure": false,
+      "parent_family": "gf16_n240_r6",
+      "dm1_subsets": 2555190,
+      "pure_dual_witness": [
+        [
+          0,
+          13
+        ],
+        [
+          1,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          7,
+          14
+        ],
+        [
+          13,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf16_n92_r6_d5",
+      "file": "codes/gf16_n92_r6_d5.txt",
+      "q": 4,
+      "q2": 16,
+      "n": 92,
+      "k": 80,
+      "r": 6,
+      "d": 5,
+      "live_lb": 4,
+      "live_ub": 6,
+      "delta_lb": 1,
+      "permanent_ub_closure": false,
+      "parent_family": "gf16_n240_r6",
+      "dm1_subsets": 2794155,
+      "pure_dual_witness": [
+        [
+          0,
+          12
+        ],
+        [
+          1,
+          15
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          7,
+          14
+        ],
+        [
+          13,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf16_n93_r6_d5",
+      "file": "codes/gf16_n93_r6_d5.txt",
+      "q": 4,
+      "q2": 16,
+      "n": 93,
+      "k": 81,
+      "r": 6,
+      "d": 5,
+      "live_lb": 4,
+      "live_ub": 6,
+      "delta_lb": 1,
+      "permanent_ub_closure": false,
+      "parent_family": "gf16_n240_r6",
+      "dm1_subsets": 2919735,
+      "pure_dual_witness": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          13,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf16_n94_r6_d5",
+      "file": "codes/gf16_n94_r6_d5.txt",
+      "q": 4,
+      "q2": 16,
+      "n": 94,
+      "k": 82,
+      "r": 6,
+      "d": 5,
+      "live_lb": 4,
+      "live_ub": 6,
+      "delta_lb": 1,
+      "permanent_ub_closure": false,
+      "parent_family": "gf16_n240_r6",
+      "dm1_subsets": 3049501,
+      "pure_dual_witness": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          7,
+          14
+        ],
+        [
+          13,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf16_n95_r6_d5",
+      "file": "codes/gf16_n95_r6_d5.txt",
+      "q": 4,
+      "q2": 16,
+      "n": 95,
+      "k": 83,
+      "r": 6,
+      "d": 5,
+      "live_lb": 4,
+      "live_ub": 5,
+      "delta_lb": 1,
+      "permanent_ub_closure": true,
+      "parent_family": "gf16_n240_r6",
+      "dm1_subsets": 3183545,
+      "pure_dual_witness": [
+        [
+          0,
+          12
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          13,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf16_n96_r6_d5",
+      "file": "codes/gf16_n96_r6_d5.txt",
+      "q": 4,
+      "q2": 16,
+      "n": 96,
+      "k": 84,
+      "r": 6,
+      "d": 5,
+      "live_lb": 4,
+      "live_ub": 5,
+      "delta_lb": 1,
+      "permanent_ub_closure": true,
+      "parent_family": "gf16_n240_r6",
+      "dm1_subsets": 3321960,
+      "pure_dual_witness": [
+        [
+          0,
+          13
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          13,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf16_n97_r6_d5",
+      "file": "codes/gf16_n97_r6_d5.txt",
+      "q": 4,
+      "q2": 16,
+      "n": 97,
+      "k": 85,
+      "r": 6,
+      "d": 5,
+      "live_lb": 4,
+      "live_ub": 5,
+      "delta_lb": 1,
+      "permanent_ub_closure": true,
+      "parent_family": "gf16_n240_r6",
+      "dm1_subsets": 3464840,
+      "pure_dual_witness": [
+        [
+          0,
+          13
+        ],
+        [
+          1,
+          14
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          7,
+          14
+        ],
+        [
+          13,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf16_n98_r6_d5",
+      "file": "codes/gf16_n98_r6_d5.txt",
+      "q": 4,
+      "q2": 16,
+      "n": 98,
+      "k": 86,
+      "r": 6,
+      "d": 5,
+      "live_lb": 4,
+      "live_ub": 5,
+      "delta_lb": 1,
+      "permanent_ub_closure": true,
+      "parent_family": "gf16_n240_r6",
+      "dm1_subsets": 3612280,
+      "pure_dual_witness": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          7,
+          14
+        ],
+        [
+          13,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf16_n99_r6_d5",
+      "file": "codes/gf16_n99_r6_d5.txt",
+      "q": 4,
+      "q2": 16,
+      "n": 99,
+      "k": 87,
+      "r": 6,
+      "d": 5,
+      "live_lb": 4,
+      "live_ub": 5,
+      "delta_lb": 1,
+      "permanent_ub_closure": true,
+      "parent_family": "gf16_n240_r6",
+      "dm1_subsets": 3764376,
+      "pure_dual_witness": [
+        [
+          0,
+          13
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          13,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gf16_n100_r6_d5",
+      "file": "codes/gf16_n100_r6_d5.txt",
+      "q": 4,
+      "q2": 16,
+      "n": 100,
+      "k": 88,
+      "r": 6,
+      "d": 5,
+      "live_lb": 4,
+      "live_ub": 5,
+      "delta_lb": 1,
+      "permanent_ub_closure": true,
+      "parent_family": "gf16_n240_r6",
+      "dm1_subsets": 3921225,
+      "pure_dual_witness": [
+        [
+          0,
+          13
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          13,
+          1
+        ]
+      ]
+    }
+  ],
+  "ketkar_corollaries": [
+    {
+      "q": 3,
+      "q2": 9,
+      "n": 70,
+      "k": 57,
+      "d_lower": 5,
+      "live_lb": 4,
+      "live_ub": 6,
+      "permanent_ub_closure": false,
+      "rule": "Ketkar et al. (2006) Lemma 69 (pure lengthening [[n,k,d]]_q -> [[n+1,k,>=d]]_q)",
+      "parent_id": "gf9_n69_r6_d5",
+      "parent_params": "[[69,57,5]]_3"
+    },
+    {
+      "q": 3,
+      "q2": 9,
+      "n": 71,
+      "k": 58,
+      "d_lower": 5,
+      "live_lb": 4,
+      "live_ub": 6,
+      "permanent_ub_closure": false,
+      "rule": "Ketkar et al. (2006) Lemma 69 (pure lengthening [[n,k,d]]_q -> [[n+1,k,>=d]]_q)",
+      "parent_id": "gf9_n70_r6_d5",
+      "parent_params": "[[70,58,5]]_3"
+    },
+    {
+      "q": 3,
+      "q2": 9,
+      "n": 72,
+      "k": 59,
+      "d_lower": 5,
+      "live_lb": 4,
+      "live_ub": 6,
+      "permanent_ub_closure": false,
+      "rule": "Ketkar et al. (2006) Lemma 69 (pure lengthening [[n,k,d]]_q -> [[n+1,k,>=d]]_q)",
+      "parent_id": "gf9_n71_r6_d5",
+      "parent_params": "[[71,59,5]]_3"
+    },
+    {
+      "q": 3,
+      "q2": 9,
+      "n": 73,
+      "k": 60,
+      "d_lower": 5,
+      "live_lb": 4,
+      "live_ub": 6,
+      "permanent_ub_closure": false,
+      "rule": "Ketkar et al. (2006) Lemma 69 (pure lengthening [[n,k,d]]_q -> [[n+1,k,>=d]]_q)",
+      "parent_id": "gf9_n72_r6_d5",
+      "parent_params": "[[72,60,5]]_3"
+    },
+    {
+      "q": 4,
+      "q2": 16,
+      "n": 66,
+      "k": 51,
+      "d_lower": 6,
+      "live_lb": 5,
+      "live_ub": 7,
+      "permanent_ub_closure": false,
+      "rule": "Ketkar et al. (2006) Lemma 69 (pure lengthening [[n,k,d]]_q -> [[n+1,k,>=d]]_q)",
+      "parent_id": "gf16_n65_r7_d6",
+      "parent_params": "[[65,51,6]]_4"
+    },
+    {
+      "q": 4,
+      "q2": 16,
+      "n": 67,
+      "k": 52,
+      "d_lower": 6,
+      "live_lb": 5,
+      "live_ub": 7,
+      "permanent_ub_closure": false,
+      "rule": "Ketkar et al. (2006) Lemma 69 (pure lengthening [[n,k,d]]_q -> [[n+1,k,>=d]]_q)",
+      "parent_id": "gf16_n66_r7_d6",
+      "parent_params": "[[66,52,6]]_4"
+    },
+    {
+      "q": 4,
+      "q2": 16,
+      "n": 68,
+      "k": 53,
+      "d_lower": 6,
+      "live_lb": 5,
+      "live_ub": 7,
+      "permanent_ub_closure": false,
+      "rule": "Ketkar et al. (2006) Lemma 69 (pure lengthening [[n,k,d]]_q -> [[n+1,k,>=d]]_q)",
+      "parent_id": "gf16_n67_r7_d6",
+      "parent_params": "[[67,53,6]]_4"
+    },
+    {
+      "q": 4,
+      "q2": 16,
+      "n": 69,
+      "k": 54,
+      "d_lower": 6,
+      "live_lb": 5,
+      "live_ub": 7,
+      "permanent_ub_closure": false,
+      "rule": "Ketkar et al. (2006) Lemma 69 (pure lengthening [[n,k,d]]_q -> [[n+1,k,>=d]]_q)",
+      "parent_id": "gf16_n68_r7_d6",
+      "parent_params": "[[68,54,6]]_4"
+    },
+    {
+      "q": 4,
+      "q2": 16,
+      "n": 70,
+      "k": 55,
+      "d_lower": 6,
+      "live_lb": 5,
+      "live_ub": 7,
+      "permanent_ub_closure": false,
+      "rule": "Ketkar et al. (2006) Lemma 69 (pure lengthening [[n,k,d]]_q -> [[n+1,k,>=d]]_q)",
+      "parent_id": "gf16_n69_r7_d6",
+      "parent_params": "[[69,55,6]]_4"
+    },
+    {
+      "q": 4,
+      "q2": 16,
+      "n": 71,
+      "k": 56,
+      "d_lower": 6,
+      "live_lb": 5,
+      "live_ub": 7,
+      "permanent_ub_closure": false,
+      "rule": "Ketkar et al. (2006) Lemma 69 (pure lengthening [[n,k,d]]_q -> [[n+1,k,>=d]]_q)",
+      "parent_id": "gf16_n70_r7_d6",
+      "parent_params": "[[70,56,6]]_4"
+    },
+    {
+      "q": 4,
+      "q2": 16,
+      "n": 72,
+      "k": 57,
+      "d_lower": 6,
+      "live_lb": 5,
+      "live_ub": 7,
+      "permanent_ub_closure": false,
+      "rule": "Ketkar et al. (2006) Lemma 69 (pure lengthening [[n,k,d]]_q -> [[n+1,k,>=d]]_q)",
+      "parent_id": "gf16_n71_r7_d6",
+      "parent_params": "[[71,57,6]]_4"
+    },
+    {
+      "q": 4,
+      "q2": 16,
+      "n": 73,
+      "k": 58,
+      "d_lower": 6,
+      "live_lb": 5,
+      "live_ub": 7,
+      "permanent_ub_closure": false,
+      "rule": "Ketkar et al. (2006) Lemma 69 (pure lengthening [[n,k,d]]_q -> [[n+1,k,>=d]]_q)",
+      "parent_id": "gf16_n72_r7_d6",
+      "parent_params": "[[72,58,6]]_4"
+    },
+    {
+      "q": 4,
+      "q2": 16,
+      "n": 74,
+      "k": 59,
+      "d_lower": 6,
+      "live_lb": 5,
+      "live_ub": 7,
+      "permanent_ub_closure": false,
+      "rule": "Ketkar et al. (2006) Lemma 69 (pure lengthening [[n,k,d]]_q -> [[n+1,k,>=d]]_q)",
+      "parent_id": "gf16_n73_r7_d6",
+      "parent_params": "[[73,59,6]]_4"
+    },
+    {
+      "q": 4,
+      "q2": 16,
+      "n": 75,
+      "k": 60,
+      "d_lower": 6,
+      "live_lb": 5,
+      "live_ub": 7,
+      "permanent_ub_closure": false,
+      "rule": "Ketkar et al. (2006) Lemma 69 (pure lengthening [[n,k,d]]_q -> [[n+1,k,>=d]]_q)",
+      "parent_id": "gf16_n74_r7_d6",
+      "parent_params": "[[74,60,6]]_4"
+    },
+    {
+      "q": 4,
+      "q2": 16,
+      "n": 76,
+      "k": 61,
+      "d_lower": 6,
+      "live_lb": 5,
+      "live_ub": 7,
+      "permanent_ub_closure": false,
+      "rule": "Ketkar et al. (2006) Lemma 69 (pure lengthening [[n,k,d]]_q -> [[n+1,k,>=d]]_q)",
+      "parent_id": "gf16_n75_r7_d6",
+      "parent_params": "[[75,61,6]]_4"
+    },
+    {
+      "q": 4,
+      "q2": 16,
+      "n": 77,
+      "k": 62,
+      "d_lower": 6,
+      "live_lb": 5,
+      "live_ub": 7,
+      "permanent_ub_closure": false,
+      "rule": "Ketkar et al. (2006) Lemma 69 (pure lengthening [[n,k,d]]_q -> [[n+1,k,>=d]]_q)",
+      "parent_id": "gf16_n76_r7_d6",
+      "parent_params": "[[76,62,6]]_4"
+    },
+    {
+      "q": 4,
+      "q2": 16,
+      "n": 78,
+      "k": 63,
+      "d_lower": 6,
+      "live_lb": 5,
+      "live_ub": 7,
+      "permanent_ub_closure": false,
+      "rule": "Ketkar et al. (2006) Lemma 69 (pure lengthening [[n,k,d]]_q -> [[n+1,k,>=d]]_q)",
+      "parent_id": "gf16_n77_r7_d6",
+      "parent_params": "[[77,63,6]]_4"
+    },
+    {
+      "q": 4,
+      "q2": 16,
+      "n": 79,
+      "k": 64,
+      "d_lower": 6,
+      "live_lb": 5,
+      "live_ub": 7,
+      "permanent_ub_closure": false,
+      "rule": "Ketkar et al. (2006) Lemma 69 (pure lengthening [[n,k,d]]_q -> [[n+1,k,>=d]]_q)",
+      "parent_id": "gf16_n78_r7_d6",
+      "parent_params": "[[78,64,6]]_4"
+    },
+    {
+      "q": 4,
+      "q2": 16,
+      "n": 80,
+      "k": 65,
+      "d_lower": 6,
+      "live_lb": 5,
+      "live_ub": 7,
+      "permanent_ub_closure": false,
+      "rule": "Ketkar et al. (2006) Lemma 69 (pure lengthening [[n,k,d]]_q -> [[n+1,k,>=d]]_q)",
+      "parent_id": "gf16_n79_r7_d6",
+      "parent_params": "[[79,65,6]]_4"
+    },
+    {
+      "q": 4,
+      "q2": 16,
+      "n": 81,
+      "k": 66,
+      "d_lower": 6,
+      "live_lb": 5,
+      "live_ub": 7,
+      "permanent_ub_closure": false,
+      "rule": "Ketkar et al. (2006) Lemma 69 (pure lengthening [[n,k,d]]_q -> [[n+1,k,>=d]]_q)",
+      "parent_id": "gf16_n80_r7_d6",
+      "parent_params": "[[80,66,6]]_4"
+    },
+    {
+      "q": 4,
+      "q2": 16,
+      "n": 82,
+      "k": 67,
+      "d_lower": 6,
+      "live_lb": 5,
+      "live_ub": 7,
+      "permanent_ub_closure": false,
+      "rule": "Ketkar et al. (2006) Lemma 69 (pure lengthening [[n,k,d]]_q -> [[n+1,k,>=d]]_q)",
+      "parent_id": "gf16_n81_r7_d6",
+      "parent_params": "[[81,67,6]]_4"
+    },
+    {
+      "q": 4,
+      "q2": 16,
+      "n": 83,
+      "k": 68,
+      "d_lower": 6,
+      "live_lb": 5,
+      "live_ub": 7,
+      "permanent_ub_closure": false,
+      "rule": "Ketkar et al. (2006) Lemma 69 (pure lengthening [[n,k,d]]_q -> [[n+1,k,>=d]]_q)",
+      "parent_id": "gf16_n82_r7_d6",
+      "parent_params": "[[82,68,6]]_4"
+    },
+    {
+      "q": 4,
+      "q2": 16,
+      "n": 84,
+      "k": 69,
+      "d_lower": 6,
+      "live_lb": 5,
+      "live_ub": 7,
+      "permanent_ub_closure": false,
+      "rule": "Ketkar et al. (2006) Lemma 69 (pure lengthening [[n,k,d]]_q -> [[n+1,k,>=d]]_q)",
+      "parent_id": "gf16_n83_r7_d6",
+      "parent_params": "[[83,69,6]]_4"
+    },
+    {
+      "q": 4,
+      "q2": 16,
+      "n": 85,
+      "k": 70,
+      "d_lower": 6,
+      "live_lb": 5,
+      "live_ub": 7,
+      "permanent_ub_closure": false,
+      "rule": "Ketkar et al. (2006) Lemma 69 (pure lengthening [[n,k,d]]_q -> [[n+1,k,>=d]]_q)",
+      "parent_id": "gf16_n84_r7_d6",
+      "parent_params": "[[84,70,6]]_4"
+    },
+    {
+      "q": 4,
+      "q2": 16,
+      "n": 86,
+      "k": 71,
+      "d_lower": 6,
+      "live_lb": 5,
+      "live_ub": 7,
+      "permanent_ub_closure": false,
+      "rule": "Ketkar et al. (2006) Lemma 69 (pure lengthening [[n,k,d]]_q -> [[n+1,k,>=d]]_q)",
+      "parent_id": "gf16_n85_r7_d6",
+      "parent_params": "[[85,71,6]]_4"
+    },
+    {
+      "q": 4,
+      "q2": 16,
+      "n": 87,
+      "k": 72,
+      "d_lower": 6,
+      "live_lb": 5,
+      "live_ub": 7,
+      "permanent_ub_closure": false,
+      "rule": "Ketkar et al. (2006) Lemma 69 (pure lengthening [[n,k,d]]_q -> [[n+1,k,>=d]]_q)",
+      "parent_id": "gf16_n86_r7_d6",
+      "parent_params": "[[86,72,6]]_4"
+    },
+    {
+      "q": 4,
+      "q2": 16,
+      "n": 88,
+      "k": 73,
+      "d_lower": 6,
+      "live_lb": 5,
+      "live_ub": 7,
+      "permanent_ub_closure": false,
+      "rule": "Ketkar et al. (2006) Lemma 69 (pure lengthening [[n,k,d]]_q -> [[n+1,k,>=d]]_q)",
+      "parent_id": "gf16_n87_r7_d6",
+      "parent_params": "[[87,73,6]]_4"
+    },
+    {
+      "q": 4,
+      "q2": 16,
+      "n": 89,
+      "k": 74,
+      "d_lower": 6,
+      "live_lb": 5,
+      "live_ub": 7,
+      "permanent_ub_closure": false,
+      "rule": "Ketkar et al. (2006) Lemma 69 (pure lengthening [[n,k,d]]_q -> [[n+1,k,>=d]]_q)",
+      "parent_id": "gf16_n88_r7_d6",
+      "parent_params": "[[88,74,6]]_4"
+    },
+    {
+      "q": 4,
+      "q2": 16,
+      "n": 90,
+      "k": 75,
+      "d_lower": 6,
+      "live_lb": 5,
+      "live_ub": 7,
+      "permanent_ub_closure": false,
+      "rule": "Ketkar et al. (2006) Lemma 69 (pure lengthening [[n,k,d]]_q -> [[n+1,k,>=d]]_q)",
+      "parent_id": "gf16_n89_r7_d6",
+      "parent_params": "[[89,75,6]]_4"
+    },
+    {
+      "q": 4,
+      "q2": 16,
+      "n": 91,
+      "k": 76,
+      "d_lower": 6,
+      "live_lb": 5,
+      "live_ub": 7,
+      "permanent_ub_closure": false,
+      "rule": "Ketkar et al. (2006) Lemma 69 (pure lengthening [[n,k,d]]_q -> [[n+1,k,>=d]]_q)",
+      "parent_id": "gf16_n90_r7_d6",
+      "parent_params": "[[90,76,6]]_4"
+    },
+    {
+      "q": 4,
+      "q2": 16,
+      "n": 92,
+      "k": 77,
+      "d_lower": 6,
+      "live_lb": 5,
+      "live_ub": 7,
+      "permanent_ub_closure": false,
+      "rule": "Ketkar et al. (2006) Lemma 69 (pure lengthening [[n,k,d]]_q -> [[n+1,k,>=d]]_q)",
+      "parent_id": "gf16_n91_r7_d6",
+      "parent_params": "[[91,77,6]]_4"
+    },
+    {
+      "q": 4,
+      "q2": 16,
+      "n": 93,
+      "k": 78,
+      "d_lower": 6,
+      "live_lb": 5,
+      "live_ub": 7,
+      "permanent_ub_closure": false,
+      "rule": "Ketkar et al. (2006) Lemma 69 (pure lengthening [[n,k,d]]_q -> [[n+1,k,>=d]]_q)",
+      "parent_id": "gf16_n92_r7_d6",
+      "parent_params": "[[92,78,6]]_4"
+    },
+    {
+      "q": 4,
+      "q2": 16,
+      "n": 94,
+      "k": 79,
+      "d_lower": 6,
+      "live_lb": 5,
+      "live_ub": 7,
+      "permanent_ub_closure": false,
+      "rule": "Ketkar et al. (2006) Lemma 69 (pure lengthening [[n,k,d]]_q -> [[n+1,k,>=d]]_q)",
+      "parent_id": "gf16_n93_r7_d6",
+      "parent_params": "[[93,79,6]]_4"
+    },
+    {
+      "q": 4,
+      "q2": 16,
+      "n": 95,
+      "k": 80,
+      "d_lower": 6,
+      "live_lb": 5,
+      "live_ub": 7,
+      "permanent_ub_closure": false,
+      "rule": "Ketkar et al. (2006) Lemma 69 (pure lengthening [[n,k,d]]_q -> [[n+1,k,>=d]]_q)",
+      "parent_id": "gf16_n94_r7_d6",
+      "parent_params": "[[94,80,6]]_4"
+    },
+    {
+      "q": 4,
+      "q2": 16,
+      "n": 96,
+      "k": 81,
+      "d_lower": 6,
+      "live_lb": 5,
+      "live_ub": 7,
+      "permanent_ub_closure": false,
+      "rule": "Ketkar et al. (2006) Lemma 69 (pure lengthening [[n,k,d]]_q -> [[n+1,k,>=d]]_q)",
+      "parent_id": "gf16_n95_r7_d6",
+      "parent_params": "[[95,81,6]]_4"
+    },
+    {
+      "q": 4,
+      "q2": 16,
+      "n": 97,
+      "k": 82,
+      "d_lower": 6,
+      "live_lb": 5,
+      "live_ub": 7,
+      "permanent_ub_closure": false,
+      "rule": "Ketkar et al. (2006) Lemma 69 (pure lengthening [[n,k,d]]_q -> [[n+1,k,>=d]]_q)",
+      "parent_id": "gf16_n96_r7_d6",
+      "parent_params": "[[96,82,6]]_4"
+    },
+    {
+      "q": 4,
+      "q2": 16,
+      "n": 98,
+      "k": 83,
+      "d_lower": 6,
+      "live_lb": 5,
+      "live_ub": 7,
+      "permanent_ub_closure": false,
+      "rule": "Ketkar et al. (2006) Lemma 69 (pure lengthening [[n,k,d]]_q -> [[n+1,k,>=d]]_q)",
+      "parent_id": "gf16_n97_r7_d6",
+      "parent_params": "[[97,83,6]]_4"
+    },
+    {
+      "q": 4,
+      "q2": 16,
+      "n": 99,
+      "k": 84,
+      "d_lower": 6,
+      "live_lb": 5,
+      "live_ub": 7,
+      "permanent_ub_closure": false,
+      "rule": "Ketkar et al. (2006) Lemma 69 (pure lengthening [[n,k,d]]_q -> [[n+1,k,>=d]]_q)",
+      "parent_id": "gf16_n98_r7_d6",
+      "parent_params": "[[98,84,6]]_4"
+    },
+    {
+      "q": 4,
+      "q2": 16,
+      "n": 100,
+      "k": 85,
+      "d_lower": 6,
+      "live_lb": 5,
+      "live_ub": 7,
+      "permanent_ub_closure": false,
+      "rule": "Ketkar et al. (2006) Lemma 69 (pure lengthening [[n,k,d]]_q -> [[n+1,k,>=d]]_q)",
+      "parent_id": "gf16_n99_r7_d6",
+      "parent_params": "[[99,85,6]]_4"
+    },
+    {
+      "q": 4,
+      "q2": 16,
+      "n": 69,
+      "k": 56,
+      "d_lower": 5,
+      "live_lb": 4,
+      "live_ub": 6,
+      "permanent_ub_closure": false,
+      "rule": "Ketkar et al. (2006) Lemma 69 (pure lengthening [[n,k,d]]_q -> [[n+1,k,>=d]]_q)",
+      "parent_id": "gf16_n68_r6_d5",
+      "parent_params": "[[68,56,5]]_4"
+    },
+    {
+      "q": 4,
+      "q2": 16,
+      "n": 70,
+      "k": 57,
+      "d_lower": 5,
+      "live_lb": 4,
+      "live_ub": 6,
+      "permanent_ub_closure": false,
+      "rule": "Ketkar et al. (2006) Lemma 69 (pure lengthening [[n,k,d]]_q -> [[n+1,k,>=d]]_q)",
+      "parent_id": "gf16_n69_r6_d5",
+      "parent_params": "[[69,57,5]]_4"
+    },
+    {
+      "q": 4,
+      "q2": 16,
+      "n": 71,
+      "k": 58,
+      "d_lower": 5,
+      "live_lb": 4,
+      "live_ub": 6,
+      "permanent_ub_closure": false,
+      "rule": "Ketkar et al. (2006) Lemma 69 (pure lengthening [[n,k,d]]_q -> [[n+1,k,>=d]]_q)",
+      "parent_id": "gf16_n70_r6_d5",
+      "parent_params": "[[70,58,5]]_4"
+    },
+    {
+      "q": 4,
+      "q2": 16,
+      "n": 72,
+      "k": 59,
+      "d_lower": 5,
+      "live_lb": 4,
+      "live_ub": 6,
+      "permanent_ub_closure": false,
+      "rule": "Ketkar et al. (2006) Lemma 69 (pure lengthening [[n,k,d]]_q -> [[n+1,k,>=d]]_q)",
+      "parent_id": "gf16_n71_r6_d5",
+      "parent_params": "[[71,59,5]]_4"
+    },
+    {
+      "q": 4,
+      "q2": 16,
+      "n": 73,
+      "k": 60,
+      "d_lower": 5,
+      "live_lb": 4,
+      "live_ub": 6,
+      "permanent_ub_closure": false,
+      "rule": "Ketkar et al. (2006) Lemma 69 (pure lengthening [[n,k,d]]_q -> [[n+1,k,>=d]]_q)",
+      "parent_id": "gf16_n72_r6_d5",
+      "parent_params": "[[72,60,5]]_4"
+    },
+    {
+      "q": 4,
+      "q2": 16,
+      "n": 74,
+      "k": 61,
+      "d_lower": 5,
+      "live_lb": 4,
+      "live_ub": 6,
+      "permanent_ub_closure": false,
+      "rule": "Ketkar et al. (2006) Lemma 69 (pure lengthening [[n,k,d]]_q -> [[n+1,k,>=d]]_q)",
+      "parent_id": "gf16_n73_r6_d5",
+      "parent_params": "[[73,61,5]]_4"
+    },
+    {
+      "q": 4,
+      "q2": 16,
+      "n": 75,
+      "k": 62,
+      "d_lower": 5,
+      "live_lb": 4,
+      "live_ub": 6,
+      "permanent_ub_closure": false,
+      "rule": "Ketkar et al. (2006) Lemma 69 (pure lengthening [[n,k,d]]_q -> [[n+1,k,>=d]]_q)",
+      "parent_id": "gf16_n74_r6_d5",
+      "parent_params": "[[74,62,5]]_4"
+    },
+    {
+      "q": 4,
+      "q2": 16,
+      "n": 76,
+      "k": 63,
+      "d_lower": 5,
+      "live_lb": 4,
+      "live_ub": 6,
+      "permanent_ub_closure": false,
+      "rule": "Ketkar et al. (2006) Lemma 69 (pure lengthening [[n,k,d]]_q -> [[n+1,k,>=d]]_q)",
+      "parent_id": "gf16_n75_r6_d5",
+      "parent_params": "[[75,63,5]]_4"
+    },
+    {
+      "q": 4,
+      "q2": 16,
+      "n": 77,
+      "k": 64,
+      "d_lower": 5,
+      "live_lb": 4,
+      "live_ub": 6,
+      "permanent_ub_closure": false,
+      "rule": "Ketkar et al. (2006) Lemma 69 (pure lengthening [[n,k,d]]_q -> [[n+1,k,>=d]]_q)",
+      "parent_id": "gf16_n76_r6_d5",
+      "parent_params": "[[76,64,5]]_4"
+    },
+    {
+      "q": 4,
+      "q2": 16,
+      "n": 78,
+      "k": 65,
+      "d_lower": 5,
+      "live_lb": 4,
+      "live_ub": 6,
+      "permanent_ub_closure": false,
+      "rule": "Ketkar et al. (2006) Lemma 69 (pure lengthening [[n,k,d]]_q -> [[n+1,k,>=d]]_q)",
+      "parent_id": "gf16_n77_r6_d5",
+      "parent_params": "[[77,65,5]]_4"
+    },
+    {
+      "q": 4,
+      "q2": 16,
+      "n": 79,
+      "k": 66,
+      "d_lower": 5,
+      "live_lb": 4,
+      "live_ub": 6,
+      "permanent_ub_closure": false,
+      "rule": "Ketkar et al. (2006) Lemma 69 (pure lengthening [[n,k,d]]_q -> [[n+1,k,>=d]]_q)",
+      "parent_id": "gf16_n78_r6_d5",
+      "parent_params": "[[78,66,5]]_4"
+    },
+    {
+      "q": 4,
+      "q2": 16,
+      "n": 80,
+      "k": 67,
+      "d_lower": 5,
+      "live_lb": 4,
+      "live_ub": 6,
+      "permanent_ub_closure": false,
+      "rule": "Ketkar et al. (2006) Lemma 69 (pure lengthening [[n,k,d]]_q -> [[n+1,k,>=d]]_q)",
+      "parent_id": "gf16_n79_r6_d5",
+      "parent_params": "[[79,67,5]]_4"
+    },
+    {
+      "q": 4,
+      "q2": 16,
+      "n": 81,
+      "k": 68,
+      "d_lower": 5,
+      "live_lb": 4,
+      "live_ub": 6,
+      "permanent_ub_closure": false,
+      "rule": "Ketkar et al. (2006) Lemma 69 (pure lengthening [[n,k,d]]_q -> [[n+1,k,>=d]]_q)",
+      "parent_id": "gf16_n80_r6_d5",
+      "parent_params": "[[80,68,5]]_4"
+    },
+    {
+      "q": 4,
+      "q2": 16,
+      "n": 82,
+      "k": 69,
+      "d_lower": 5,
+      "live_lb": 4,
+      "live_ub": 6,
+      "permanent_ub_closure": false,
+      "rule": "Ketkar et al. (2006) Lemma 69 (pure lengthening [[n,k,d]]_q -> [[n+1,k,>=d]]_q)",
+      "parent_id": "gf16_n81_r6_d5",
+      "parent_params": "[[81,69,5]]_4"
+    },
+    {
+      "q": 4,
+      "q2": 16,
+      "n": 83,
+      "k": 70,
+      "d_lower": 5,
+      "live_lb": 4,
+      "live_ub": 6,
+      "permanent_ub_closure": false,
+      "rule": "Ketkar et al. (2006) Lemma 69 (pure lengthening [[n,k,d]]_q -> [[n+1,k,>=d]]_q)",
+      "parent_id": "gf16_n82_r6_d5",
+      "parent_params": "[[82,70,5]]_4"
+    },
+    {
+      "q": 4,
+      "q2": 16,
+      "n": 84,
+      "k": 71,
+      "d_lower": 5,
+      "live_lb": 4,
+      "live_ub": 6,
+      "permanent_ub_closure": false,
+      "rule": "Ketkar et al. (2006) Lemma 69 (pure lengthening [[n,k,d]]_q -> [[n+1,k,>=d]]_q)",
+      "parent_id": "gf16_n83_r6_d5",
+      "parent_params": "[[83,71,5]]_4"
+    },
+    {
+      "q": 4,
+      "q2": 16,
+      "n": 85,
+      "k": 72,
+      "d_lower": 5,
+      "live_lb": 4,
+      "live_ub": 6,
+      "permanent_ub_closure": false,
+      "rule": "Ketkar et al. (2006) Lemma 69 (pure lengthening [[n,k,d]]_q -> [[n+1,k,>=d]]_q)",
+      "parent_id": "gf16_n84_r6_d5",
+      "parent_params": "[[84,72,5]]_4"
+    },
+    {
+      "q": 4,
+      "q2": 16,
+      "n": 86,
+      "k": 73,
+      "d_lower": 5,
+      "live_lb": 4,
+      "live_ub": 6,
+      "permanent_ub_closure": false,
+      "rule": "Ketkar et al. (2006) Lemma 69 (pure lengthening [[n,k,d]]_q -> [[n+1,k,>=d]]_q)",
+      "parent_id": "gf16_n85_r6_d5",
+      "parent_params": "[[85,73,5]]_4"
+    },
+    {
+      "q": 4,
+      "q2": 16,
+      "n": 87,
+      "k": 74,
+      "d_lower": 5,
+      "live_lb": 4,
+      "live_ub": 6,
+      "permanent_ub_closure": false,
+      "rule": "Ketkar et al. (2006) Lemma 69 (pure lengthening [[n,k,d]]_q -> [[n+1,k,>=d]]_q)",
+      "parent_id": "gf16_n86_r6_d5",
+      "parent_params": "[[86,74,5]]_4"
+    },
+    {
+      "q": 4,
+      "q2": 16,
+      "n": 88,
+      "k": 75,
+      "d_lower": 5,
+      "live_lb": 4,
+      "live_ub": 6,
+      "permanent_ub_closure": false,
+      "rule": "Ketkar et al. (2006) Lemma 69 (pure lengthening [[n,k,d]]_q -> [[n+1,k,>=d]]_q)",
+      "parent_id": "gf16_n87_r6_d5",
+      "parent_params": "[[87,75,5]]_4"
+    },
+    {
+      "q": 4,
+      "q2": 16,
+      "n": 89,
+      "k": 76,
+      "d_lower": 5,
+      "live_lb": 4,
+      "live_ub": 6,
+      "permanent_ub_closure": false,
+      "rule": "Ketkar et al. (2006) Lemma 69 (pure lengthening [[n,k,d]]_q -> [[n+1,k,>=d]]_q)",
+      "parent_id": "gf16_n88_r6_d5",
+      "parent_params": "[[88,76,5]]_4"
+    },
+    {
+      "q": 4,
+      "q2": 16,
+      "n": 90,
+      "k": 77,
+      "d_lower": 5,
+      "live_lb": 4,
+      "live_ub": 6,
+      "permanent_ub_closure": false,
+      "rule": "Ketkar et al. (2006) Lemma 69 (pure lengthening [[n,k,d]]_q -> [[n+1,k,>=d]]_q)",
+      "parent_id": "gf16_n89_r6_d5",
+      "parent_params": "[[89,77,5]]_4"
+    },
+    {
+      "q": 4,
+      "q2": 16,
+      "n": 93,
+      "k": 80,
+      "d_lower": 5,
+      "live_lb": 4,
+      "live_ub": 6,
+      "permanent_ub_closure": false,
+      "rule": "Ketkar et al. (2006) Lemma 69 (pure lengthening [[n,k,d]]_q -> [[n+1,k,>=d]]_q)",
+      "parent_id": "gf16_n92_r6_d5",
+      "parent_params": "[[92,80,5]]_4"
+    },
+    {
+      "q": 4,
+      "q2": 16,
+      "n": 94,
+      "k": 81,
+      "d_lower": 5,
+      "live_lb": 4,
+      "live_ub": 6,
+      "permanent_ub_closure": false,
+      "rule": "Ketkar et al. (2006) Lemma 69 (pure lengthening [[n,k,d]]_q -> [[n+1,k,>=d]]_q)",
+      "parent_id": "gf16_n93_r6_d5",
+      "parent_params": "[[93,81,5]]_4"
+    },
+    {
+      "q": 4,
+      "q2": 16,
+      "n": 95,
+      "k": 82,
+      "d_lower": 5,
+      "live_lb": 4,
+      "live_ub": 6,
+      "permanent_ub_closure": false,
+      "rule": "Ketkar et al. (2006) Lemma 69 (pure lengthening [[n,k,d]]_q -> [[n+1,k,>=d]]_q)",
+      "parent_id": "gf16_n94_r6_d5",
+      "parent_params": "[[94,82,5]]_4"
+    },
+    {
+      "q": 4,
+      "q2": 16,
+      "n": 96,
+      "k": 83,
+      "d_lower": 5,
+      "live_lb": 4,
+      "live_ub": 6,
+      "permanent_ub_closure": false,
+      "rule": "Ketkar et al. (2006) Lemma 69 (pure lengthening [[n,k,d]]_q -> [[n+1,k,>=d]]_q)",
+      "parent_id": "gf16_n95_r6_d5",
+      "parent_params": "[[95,83,5]]_4"
+    },
+    {
+      "q": 4,
+      "q2": 16,
+      "n": 97,
+      "k": 84,
+      "d_lower": 5,
+      "live_lb": 4,
+      "live_ub": 6,
+      "permanent_ub_closure": false,
+      "rule": "Ketkar et al. (2006) Lemma 69 (pure lengthening [[n,k,d]]_q -> [[n+1,k,>=d]]_q)",
+      "parent_id": "gf16_n96_r6_d5",
+      "parent_params": "[[96,84,5]]_4"
+    },
+    {
+      "q": 4,
+      "q2": 16,
+      "n": 98,
+      "k": 85,
+      "d_lower": 5,
+      "live_lb": 4,
+      "live_ub": 6,
+      "permanent_ub_closure": false,
+      "rule": "Ketkar et al. (2006) Lemma 69 (pure lengthening [[n,k,d]]_q -> [[n+1,k,>=d]]_q)",
+      "parent_id": "gf16_n97_r6_d5",
+      "parent_params": "[[97,85,5]]_4"
+    },
+    {
+      "q": 4,
+      "q2": 16,
+      "n": 99,
+      "k": 86,
+      "d_lower": 5,
+      "live_lb": 4,
+      "live_ub": 6,
+      "permanent_ub_closure": false,
+      "rule": "Ketkar et al. (2006) Lemma 69 (pure lengthening [[n,k,d]]_q -> [[n+1,k,>=d]]_q)",
+      "parent_id": "gf16_n98_r6_d5",
+      "parent_params": "[[98,86,5]]_4"
+    },
+    {
+      "q": 4,
+      "q2": 16,
+      "n": 100,
+      "k": 87,
+      "d_lower": 5,
+      "live_lb": 4,
+      "live_ub": 6,
+      "permanent_ub_closure": false,
+      "rule": "Ketkar et al. (2006) Lemma 69 (pure lengthening [[n,k,d]]_q -> [[n+1,k,>=d]]_q)",
+      "parent_id": "gf16_n99_r6_d5",
+      "parent_params": "[[99,87,5]]_4"
+    }
+  ]
+}
