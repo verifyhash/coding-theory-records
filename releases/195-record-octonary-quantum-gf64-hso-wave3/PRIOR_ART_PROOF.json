@@ -1,0 +1,18 @@
+{
+  "verified_at_utc": "2026-12-14T00:41:11Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "Markus Grassl's live tables (https://www.codetables.de/QECC.php?q=64), fetched during this audit, give these best known lower–upper distance bounds: [[23,7]]_8 7–9, [[24,7]]_8 7–9, [[27,1]]_8 11–14, [[28,1]]_8 11–14, [[30,9]]_8 8–11, [[30,10]]_8 8–11, [[31,10]]_8 8–11, [[33,12]]_8 8–11, [[33,13]]_8 8–11, [[34,13]]_8 8–11, [[35,11]]_8 9–13. Every one of the 11 claimed codes exceeds the listed lower bound by exactly 1. No paper, preprint or repository found ties or beats any of the 11 parameter sets.",
+  "sources_checked": [
+    "https://www.codetables.de/QECC.php?q=64&n=23&k=7 (and the other 10 (n,k) pages: 27/1, 30/10, 33/13, 35/11, 24/7, 28/1, 30/9, 31/10, 33/12, 34/13) — all 11 fetched live; lower/upper bounds match the README exactly",
+    "https://arxiv.org/abs/quant-ph/0508070 (Ketkar, Klappenecker, Kumar, Sarvepalli, IEEE TIT 2006) — Corollary 19, Lemma 69 and Lemma 71 read from the PDF text; statements match the README's use",
+    "https://arxiv.org/abs/2405.15057 (Ezerman, Grassl, Ling, Özbudak, Özkaya) — Table II has [[21,4,8]]_8 as the only q=8 code with 20<=n<=36 that was readable; the Hermitian-case tables VI–VIII were truncated and not read",
+    "https://arxiv.org/abs/2412.13613 (Bag, Dinh, Panario) — tables cover q=3,5,7 only in the part read; no q=8 codes found (appendix tables 11–14 not read)",
+    "https://arxiv.org/abs/2512.16482 (Campion, Hernando, McGuire) — q=8 codes at long lengths only, per search result",
+    "https://arxiv.org/abs/2503.13069 (homothetic-BCH codes) — [[91,55,>=11]]_8 and [[92,55,>=11]]_8, outside the length range",
+    "https://arxiv.org/abs/2108.03567 (A Database of Quantum Codes, F_{q^2} for q<=29) — surfaced in search; no overlapping parameters seen in the result snippets, database itself not queried",
+    "https://arxiv.org/abs/1912.05142 (Constructions of quasi-twisted quantum codes) — binary/ternary/quaternary cases only",
+    "https://arxiv.org/abs/2110.00769 (Sok, Hermitian self-orthogonal AG codes) — family constructions, no overlapping parameters seen",
+    "site:eprint.iacr.org search for GF(64) Hermitian self-orthogonal / q=8 stabilizer codes — no relevant results",
+    "GitHub / public-repo search for q=8 GF(64) quantum code tables at n=30–35 — no comparable results"
+  ]
+}

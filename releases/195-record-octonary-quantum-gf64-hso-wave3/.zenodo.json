@@ -1,0 +1,22 @@
+{
+  "title": "New Record Octonary Quantum Stabilizer Codes over GF(64) (Lengths 23-35)",
+  "upload_type": "dataset",
+  "description": "5 explicit GF(64)-linear Hermitian self-orthogonal codes yielding 5 pure octonary (q=8) quantum stabilizer codes ([[23,7,8]]_8, [[27,1,12]]_8, [[30,10,9]]_8, [[33,13,9]]_8, [[35,11,10]]_8) together with 6 immediate single-step Ketkar propagation corollaries, strictly improving 11 open lower bounds in Markus Grassl's live quantum code tables (codetables.de, q=8). Includes standalone Python 3, C++20 zero-symmetry exhaustive (103,627,593 subsets), and Magma verifiers.",
+  "creators": [
+    {
+      "name": "VerifyHash Research"
+    }
+  ],
+  "license": "mit",
+  "keywords": [
+    "quantum error-correcting codes",
+    "quantum stabilizer codes",
+    "Hermitian self-orthogonal codes",
+    "quasi-cyclic codes",
+    "octonary quantum codes",
+    "GF(64)",
+    "codetables.de"
+  ],
+  "access_right": "open",
+  "version": "1.11.0"
+}

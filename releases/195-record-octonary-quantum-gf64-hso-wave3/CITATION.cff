@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use these explicit octonary quantum stabilizer codes, please cite this dataset."
+title: "New Record Octonary Quantum Stabilizer Codes over GF(64) (Lengths 23-35)"
+authors:
+  - name: "VerifyHash Research"
+license: MIT
+date-released: "2026-12-14"
+keywords:
+  - quantum-error-correction
+  - stabilizer-codes
+  - hermitian-self-orthogonal
+  - quasi-cyclic-codes
+  - gf64
+repository-code: "https://github.com/verifyhash/coding-theory-records"
+version: "1.11.0"
+doi: "10.5281/zenodo.25170759"

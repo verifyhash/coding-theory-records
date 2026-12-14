@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.11.0` | `2026-12-14T00:41:11Z` | **New Record Octonary Quantum Stabilizer Codes over GF(64) (Lengths 23-35)** | [`10.5281/zenodo.25170759`](https://doi.org/10.5281/zenodo.25170759) | [`releases/195-record-octonary-quantum-gf64-hso-wave3/`](releases/195-record-octonary-quantum-gf64-hso-wave3/) |
 | `v1.10.0` | `2026-12-14T00:17:15Z` | **New Record Septenary Quantum Stabilizer Codes over GF(49) (Lengths 19-34)** | [`10.5281/zenodo.25169891`](https://doi.org/10.5281/zenodo.25169891) | [`releases/194-record-septenary-quantum-gf49-hso-wave3/`](releases/194-record-septenary-quantum-gf49-hso-wave3/) |
 | `v1.9.0` | `2026-12-13T23:51:58Z` | **New Record Quinary Quantum Stabilizer Codes over GF(25) (Lengths 19-37, Wave 2)** | [`10.5281/zenodo.25169467`](https://doi.org/10.5281/zenodo.25169467) | [`releases/193-record-quinary-quantum-gf25-hso-wave2/`](releases/193-record-quinary-quantum-gf25-hso-wave2/) |
 | `v1.8.0` | `2026-12-13T23:21:40Z` | **New Record Octonary Quantum Stabilizer Codes over GF(64) (Lengths 20-31)** | [`10.5281/zenodo.25169007`](https://doi.org/10.5281/zenodo.25169007) | [`releases/192-record-octonary-quantum-gf64-hso-wave2/`](releases/192-record-octonary-quantum-gf64-hso-wave2/) |
