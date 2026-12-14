@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these verified mathematical artifacts, please cite this release."
+title: "Record Small-c Qubit (q=2) and Qutrit (q=3) Entanglement-Assisted Quantum Error-Correcting Codes ([[n, k, d; c]]_q)"
+type: software
+authors:
+  - name: "VerifyHash"
+version: "1.21.0"
+date-released: "2026-12-14"
+license: MIT
+repository-code: "https://github.com/verifyhash/coding-theory-records"
+doi: "10.5281/zenodo.25213147"

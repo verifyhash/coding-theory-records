@@ -1,0 +1,32 @@
+{
+  "title": "Record Small-c Qubit (q=2) and Qutrit (q=3) Entanglement-Assisted Quantum Error-Correcting Codes ([[n, k, d; c]]_q)",
+  "upload_type": "software",
+  "description": "10 strictly Pareto-independent machine-verified stabilizer parity-check matrices over GF(4) and GF(9) (8 qubit q=2 codes and 2 qutrit q=3 codes) in the small-entanglement, high-Hermitian-hull regime (1 <= c <= 3, c < k, h >= 3), strictly improving Markus Grassl live eaqecc.codetables.de tables AND the full non-catalytic propagation closure of arXiv:2607.02170 (Li-Ezerman-Li-Ling-Sun, Jul 2026) and arXiv:2304.08121 (Gimenez-Ruano-San-Jose, 2023) across [[35,26,4;1]]_2, [[16,7,5;3]]_2, [[18,8,5;2]]_2, [[22,9,5;1]]_2, [[31,18,5;1]]_2, [[36,23,5;3]]_2, [[16,4,6;2]]_2, [[24,10,6;2]]_2, [[19,10,5;1]]_3, and [[20,11,5;1]]_3, implying 240 propagated improvements over live eaqecc.codetables.de (170 over the combined closure with arXiv:2607.02170 and arXiv:2304.08121), exhaustively certified with explicit minimum-weight witnesses and fail-closed mutation controls.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.21.0",
+  "keywords": [
+    "quantum-error-correction",
+    "eaqecc",
+    "entanglement-assisted-quantum-codes",
+    "hermitian-hull",
+    "finite-fields",
+    "gf4",
+    "gf9",
+    "codetables",
+    "quasi-twisted-codes"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/record-qubit-qutrit-small-c-eaqecc-codes/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

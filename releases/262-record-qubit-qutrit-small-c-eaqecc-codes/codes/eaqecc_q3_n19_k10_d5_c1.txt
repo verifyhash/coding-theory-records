@@ -1,0 +1,10 @@
+# Entanglement-Assisted Quantum Error-Correcting Code [[19, 10, 5; 1]]_3
+# Stabilizer parity-check matrix H (5 x 19) over GF(9): rank(H)=5, rank(H*H^dagger)=1, hull_dim=4
+# Exact dual minimum distance d(D^perp_H) = d(D^perp_H \ Hull_H(D)) = 5 (pure / non-degenerate)
+# Field: GF(9) = F_3[w]/(w^2+1), encoding: a+3*b for a,b in {0,1,2}; conjugation (a+b*w) -> (a-b*w)
+5 19
+1 0 0 0 0 4 1 1 1 1 4 4 1 1 4 0 4 1 1
+0 1 0 0 0 4 4 5 6 4 4 2 6 4 6 4 5 6 3
+0 0 1 0 0 4 1 6 1 3 5 2 2 4 3 2 1 7 4
+0 0 0 1 0 4 5 8 8 8 1 0 1 3 0 1 4 5 6
+0 0 0 0 4 4 3 6 8 0 3 1 7 2 4 5 7 4 8

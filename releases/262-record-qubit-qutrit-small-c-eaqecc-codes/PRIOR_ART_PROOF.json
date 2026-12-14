@@ -1,0 +1,15 @@
+{
+  "verified_at_utc": "2026-12-14T21:50:06Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "Grassl's live EAQECC tables (https://eaqecc.codetables.de/, last change 2025-07-10) list only threshold c values per (n,k). At the claimed c, the best prior d is one less than ours in all 10 cases. Qubit [[16,7]]: d=4 at c=0, d=5 only from c=5. [[18,8]]: d=5 from c=4. [[22,9]]: d=5 from c=2. [[31,18]]: d=5 from c=3. [[35,26]]: d=3 at c=0, d=4 from c=3. [[36,23]]: d=5 from c=4. [[16,4]]: d=5 at c=0, d=6 from c=4. [[24,10]]: d=6 from c=4. Qutrit [[19,10]] and [[20,11]]: d=4 at c=0, d=5 from c=2. In arXiv:2607.02170 (Li et al. 2026), Table IV rows 1-46 contain no code with c<=3 and d>=4; their small-c codes there have d=3, e.g. [[17,12,3;1]], which the README excludes and attributes.",
+  "sources_checked": [
+    "https://eaqecc.codetables.de/ (qubit.php and qutrit.php; last change 2025-07-10)",
+    "https://arxiv.org/abs/2607.02170 (Li, Ezerman, Li, Ling, Sun 2026; Table IV rows 1-46 read verbatim)",
+    "https://arxiv.org/abs/2304.08121 (Gimenez, Ruano, San-José 2023)",
+    "https://arxiv.org/pdf/2207.05647 (Luo, Ezerman, Grassl, Ling, QIP 2024)",
+    "https://arxiv.org/pdf/2211.11147 (Optimal quaternary linear codes with one-dimensional Hermitian hull and related EAQECCs)",
+    "https://arxiv.org/pdf/2512.17128 (Sok, MDS EAQECCs from Hermitian hulls)",
+    "https://arxiv.org/pdf/2611.35348 (asymptotically good EAQECC with controlled entanglement)",
+    "https://quantum-journal.org/papers/q-2026-07-31-2181/ (EA quasi-cyclic QLDPC over qubits)"
+  ]
+}

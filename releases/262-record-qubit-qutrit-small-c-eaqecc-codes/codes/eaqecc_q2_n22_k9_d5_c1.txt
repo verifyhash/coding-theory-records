@@ -1,0 +1,12 @@
+# Entanglement-Assisted Quantum Error-Correcting Code [[22, 9, 5; 1]]_2
+# Stabilizer parity-check matrix H (7 x 22) over GF(4): rank(H)=7, rank(H*H^dagger)=1, hull_dim=6
+# Exact dual minimum distance d(D^perp_H) = d(D^perp_H \ Hull_H(D)) = 5 (pure / non-degenerate)
+# Field: GF(4) = F_2[w]/(w^2+w+1), encoding: 0=0, 1=1, 2=w, 3=w^2; conjugation x -> x^2 (2<->3)
+7 22
+3 0 0 1 2 2 3 3 2 0 0 1 3 2 0 3 0 0 1 2 2 3
+2 3 0 0 1 2 2 1 3 2 0 0 1 3 1 0 3 0 0 1 2 1
+1 2 3 0 0 1 2 2 1 3 2 0 0 1 1 1 0 3 0 0 1 1
+1 1 2 3 0 0 1 3 2 1 3 2 0 0 3 1 1 0 3 0 0 2
+3 1 1 2 3 0 0 0 3 2 1 3 2 0 0 3 1 1 0 3 0 0
+0 3 1 1 2 3 0 0 0 3 2 1 3 2 0 0 3 1 1 0 3 3
+0 0 3 1 1 2 3 1 0 0 3 2 1 3 2 0 0 3 1 1 0 3
