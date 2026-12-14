@@ -1,0 +1,33 @@
+{
+  "title": "18 New Record Binary Linear Codes over GF(2) (k in {15, 16, 17, 18})",
+  "upload_type": "software",
+  "description": "Explicit non-degenerate binary linear codes over GF(2) strictly improving 18 open minimum-distance lower bounds on Markus Grassl's live codetables.de across k in {15, 16, 17, 18} and n in [180, 244], including two 8-divisible record codes ([233, 15, 104]_2 and [234, 16, 104]_2) and four bounds unchanged since 2001, via Construction B, odd-weight dual-codeword puncturing, and dual sunflowers on quasi-cyclic, extended BCH, and Construction-X parents.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.13.0",
+  "keywords": [
+    "coding theory",
+    "binary linear codes",
+    "minimum distance",
+    "codetables",
+    "quasi-cyclic codes",
+    "BCH codes",
+    "Construction B",
+    "Construction X",
+    "dual codewords",
+    "divisible codes"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/record-binary-linear-codes-gf2-wave4/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

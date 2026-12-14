@@ -1,0 +1,16 @@
+{
+  "verified_at_utc": "2026-12-14T04:21:40Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "The strongest comparable prior art is Grassl's live codetables.de. I checked 5 of the 18 entries live, and each matches the README's prior lower bound and date exactly: [244,18] LB 105 (2001-01-30), [234,16] LB 103 (2019-04-09, GG construction), [180,17] LB 72 (Chen QC, 2001-01-30), [233,15] LB 103 (2019-04-09), [184,17] LB 75 (2004-11-02, from QC [186,18,76]). Recent record-code preprints work in other parameter ranges: arXiv:2609.37056 covers k≈20–22 and n≈171–201, and arXiv:2010.07278 covers k=21. Searches found no prior [n,k,d] that ties or beats any of the 18 claimed codes.",
+  "sources_checked": [
+    "https://www.codetables.de/BKLC/BKLC.php?q=2&n=244&k=18 (live: 105–112, last modified 2001-01-30)",
+    "https://www.codetables.de/BKLC/BKLC.php?q=2&n=234&k=16 (live: 103–108, 2019-04-09)",
+    "https://www.codetables.de/BKLC/BKLC.php?q=2&n=180&k=17 (live: 72–80, Chen QC, 2001-01-30)",
+    "https://www.codetables.de/BKLC/BKLC.php?q=2&n=233&k=15 (live: 103–108, 2019-04-09)",
+    "https://www.codetables.de/BKLC/BKLC.php?q=2&n=184&k=17 (live: 75–82, 2004-11-02)",
+    "https://arxiv.org/abs/2609.37056 (LLM-guided search for high-distance binary linear codes, 2026; records at k in roughly 20–22, n 171–201)",
+    "https://arxiv.org/abs/2412.15551 (record-breaking binary linear codes from group codes)",
+    "https://arxiv.org/abs/2010.07278 (binary Goppa codes, k=21, e.g. [239,21,103])",
+    "https://arxiv.org/abs/2108.06752 (new binary/ternary QC codes, Akre et al.)"
+  ]
+}

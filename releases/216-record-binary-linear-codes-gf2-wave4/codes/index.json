@@ -1,0 +1,862 @@
+{
+  "release_id": "216",
+  "slug": "record-binary-linear-codes-gf2-wave4",
+  "field": "GF(2)",
+  "verified_date_utc": "2026-12-14",
+  "num_codes": 18,
+  "dimensions": [
+    15,
+    16,
+    17,
+    18
+  ],
+  "parents": {
+    "QC_238_19_104": {
+      "parameters": [
+        238,
+        19,
+        104
+      ],
+      "structure": "8-divisible 7-quasi-cyclic code of height 4 over GF(2)[x]/(x^34+1) (codetables.de, last modified 2019-04-09)",
+      "circulant_size": 34,
+      "num_blocks": 7,
+      "height": 4,
+      "generating_polynomials": [
+        "x^18 + x^12 + x^10 + x^8 + x^6 + 1",
+        "x^28 + x^25 + x^23 + x^20 + x^14 + x^13 + x^10 + x^9 + x^8 + x^6 + x^5 + x^4 + x + 1",
+        "x^30 + x^27 + x^25 + x^24 + x^23 + x^21 + x^19 + x^17 + x^16 + x^15 + x^13 + x^10 + x^6 + x^5 + x^4 + x^2 + x + 1",
+        "x^30 + x^28 + x^27 + x^26 + x^24 + x^22 + x^19 + x^17 + x^16 + x^14 + x^13 + x^11 + x^8 + x^6 + x^4 + x^3 + x^2 + 1",
+        "x^24 + x^23 + x^21 + x^19 + x^17 + x^16 + x^14 + x^13 + x^11 + x^10 + x^8 + x^7 + x^5 + x^3 + x + 1",
+        "x^26 + x^24 + x^23 + x^22 + x^21 + x^18 + x^17 + x^16 + x^10 + x^9 + x^8 + x^5 + x^4 + x^3 + x^2 + 1",
+        "x^30 + x^29 + x^27 + x^26 + x^23 + x^21 + x^19 + x^16 + x^14 + x^11 + x^9 + x^7 + x^4 + x^3 + x + 1",
+        "x^33 + x^32 + x^31 + x^30 + x^29 + x^28 + x^27 + x^26 + x^25 + x^24 + x^23 + x^22 + x^21 + x^20 + x^19 + x^18 + x^17 + x^16 + x^15 + x^14 + x^13 + x^12 + x^11 + x^10 + x^9 + x^8 + x^7 + x^6 + x^5 + x^4 + x^3 + x^2 + x + 1",
+        "0",
+        "0",
+        "x^33 + x^32 + x^31 + x^30 + x^29 + x^28 + x^27 + x^26 + x^25 + x^24 + x^23 + x^22 + x^21 + x^20 + x^19 + x^18 + x^17 + x^16 + x^15 + x^14 + x^13 + x^12 + x^11 + x^10 + x^9 + x^8 + x^7 + x^6 + x^5 + x^4 + x^3 + x^2 + x + 1",
+        "x^33 + x^32 + x^31 + x^30 + x^29 + x^28 + x^27 + x^26 + x^25 + x^24 + x^23 + x^22 + x^21 + x^20 + x^19 + x^18 + x^17 + x^16 + x^15 + x^14 + x^13 + x^12 + x^11 + x^10 + x^9 + x^8 + x^7 + x^6 + x^5 + x^4 + x^3 + x^2 + x + 1",
+        "0",
+        "x^33 + x^32 + x^31 + x^30 + x^29 + x^28 + x^27 + x^26 + x^25 + x^24 + x^23 + x^22 + x^21 + x^20 + x^19 + x^18 + x^17 + x^16 + x^15 + x^14 + x^13 + x^12 + x^11 + x^10 + x^9 + x^8 + x^7 + x^6 + x^5 + x^4 + x^3 + x^2 + x + 1",
+        "0",
+        "0",
+        "x^33 + x^32 + x^31 + x^30 + x^29 + x^28 + x^27 + x^26 + x^25 + x^24 + x^23 + x^22 + x^21 + x^20 + x^19 + x^18 + x^17 + x^16 + x^15 + x^14 + x^13 + x^12 + x^11 + x^10 + x^9 + x^8 + x^7 + x^6 + x^5 + x^4 + x^3 + x^2 + x + 1",
+        "x^33 + x^32 + x^31 + x^30 + x^29 + x^28 + x^27 + x^26 + x^25 + x^24 + x^23 + x^22 + x^21 + x^20 + x^19 + x^18 + x^17 + x^16 + x^15 + x^14 + x^13 + x^12 + x^11 + x^10 + x^9 + x^8 + x^7 + x^6 + x^5 + x^4 + x^3 + x^2 + x + 1",
+        "0",
+        "x^33 + x^32 + x^31 + x^30 + x^29 + x^28 + x^27 + x^26 + x^25 + x^24 + x^23 + x^22 + x^21 + x^20 + x^19 + x^18 + x^17 + x^16 + x^15 + x^14 + x^13 + x^12 + x^11 + x^10 + x^9 + x^8 + x^7 + x^6 + x^5 + x^4 + x^3 + x^2 + x + 1",
+        "x^33 + x^32 + x^31 + x^30 + x^29 + x^28 + x^27 + x^26 + x^25 + x^24 + x^23 + x^22 + x^21 + x^20 + x^19 + x^18 + x^17 + x^16 + x^15 + x^14 + x^13 + x^12 + x^11 + x^10 + x^9 + x^8 + x^7 + x^6 + x^5 + x^4 + x^3 + x^2 + x + 1",
+        "0",
+        "x^33 + x^32 + x^31 + x^30 + x^29 + x^28 + x^27 + x^26 + x^25 + x^24 + x^23 + x^22 + x^21 + x^20 + x^19 + x^18 + x^17 + x^16 + x^15 + x^14 + x^13 + x^12 + x^11 + x^10 + x^9 + x^8 + x^7 + x^6 + x^5 + x^4 + x^3 + x^2 + x + 1",
+        "x^33 + x^32 + x^31 + x^30 + x^29 + x^28 + x^27 + x^26 + x^25 + x^24 + x^23 + x^22 + x^21 + x^20 + x^19 + x^18 + x^17 + x^16 + x^15 + x^14 + x^13 + x^12 + x^11 + x^10 + x^9 + x^8 + x^7 + x^6 + x^5 + x^4 + x^3 + x^2 + x + 1",
+        "0",
+        "x^33 + x^32 + x^31 + x^30 + x^29 + x^28 + x^27 + x^26 + x^25 + x^24 + x^23 + x^22 + x^21 + x^20 + x^19 + x^18 + x^17 + x^16 + x^15 + x^14 + x^13 + x^12 + x^11 + x^10 + x^9 + x^8 + x^7 + x^6 + x^5 + x^4 + x^3 + x^2 + x + 1",
+        "0",
+        "x^33 + x^32 + x^31 + x^30 + x^29 + x^28 + x^27 + x^26 + x^25 + x^24 + x^23 + x^22 + x^21 + x^20 + x^19 + x^18 + x^17 + x^16 + x^15 + x^14 + x^13 + x^12 + x^11 + x^10 + x^9 + x^8 + x^7 + x^6 + x^5 + x^4 + x^3 + x^2 + x + 1"
+      ],
+      "dual_words_used": {
+        "h1": [
+          0,
+          49,
+          96,
+          108
+        ],
+        "h2": [
+          1,
+          50,
+          97,
+          109
+        ],
+        "h3": [
+          0,
+          79,
+          156,
+          191
+        ]
+      }
+    },
+    "EBCH_256_21_112": {
+      "parameters": [
+        256,
+        21,
+        112
+      ],
+      "structure": "Extended binary BCH(255, 111) code over GF(2^8) = GF(2)[x]/(x^8 + x^4 + x^3 + x^2 + 1) (codetables.de, last modified 2001-01-30)",
+      "primitive_poly": "0x11D (x^8 + x^4 + x^3 + x^2 + 1)",
+      "designed_distance": 111,
+      "shortened_to_253_18_112": [
+        253,
+        254,
+        255
+      ],
+      "disjoint_weight3_dual_words": [
+        [
+          54,
+          182,
+          234
+        ],
+        [
+          103,
+          141,
+          143
+        ],
+        [
+          146,
+          176,
+          242
+        ]
+      ]
+    },
+    "CX_189_17_80": {
+      "parameters": [
+        189,
+        17,
+        80
+      ],
+      "structure": "Construction X on 2-quasi-cyclic [186, 16, 80]_2 subset [186, 17, 77]_2 over GF(2)[x]/(x^93+1) with [3, 1, 3]_2 repetition tail (codetables.de, last modified 2014-03-28)",
+      "circulant_size": 93,
+      "num_blocks": 2,
+      "subcode_generating_polynomials": [
+        "x^92 + x^90 + x^86 + x^85 + x^84 + x^82 + x^81 + x^80 + x^79 + x^78 + x^76 + x^71 + x^69 + x^66 + x^62 + x^60 + x^58 + x^55 + x^52 + x^51 + x^49 + x^48 + x^46 + x^44 + x^41 + x^40 + x^38 + x^37 + x^33 + x^32 + x^31 + x^29 + x^25 + x^23 + x^19 + x^16 + 1",
+        "x^92 + x^90 + x^88 + x^84 + x^80 + x^79 + x^78 + x^77 + x^74 + x^70 + x^69 + x^68 + x^66 + x^64 + x^62 + x^58 + x^57 + x^55 + x^53 + x^52 + x^49 + x^48 + x^47 + x^44 + x^41 + x^39 + x^38 + x^37 + x^34 + x^33 + x^29 + x^28 + x^27 + x^26 + x^24 + x^22 + x^21 + x^20 + x^18 + x^17 + x^16 + x^7 + x^6 + x^4 + x^3"
+      ],
+      "coset_vector": "1^93 | 0^93 | 1^3",
+      "weight5_dual_word": [
+        61,
+        102,
+        106,
+        147,
+        188
+      ]
+    }
+  },
+  "codes": [
+    {
+      "file": "gf2_n232_k15_d103.txt",
+      "n": 232,
+      "k": 15,
+      "d": 103,
+      "prev_lb": 102,
+      "ub": 108,
+      "gain": 1,
+      "prev_last_modified": "2001-01-30",
+      "A_d": 2236,
+      "max_w": 136,
+      "all_even": false,
+      "mod4": false,
+      "mod8": false,
+      "zero_cols": 0,
+      "family": "QC238_Dual",
+      "construction": "Puncture coord 0 of [233,15,104]_2",
+      "recipe": {
+        "parent": "QC_238_19_104",
+        "shorten": [
+          1,
+          49,
+          96,
+          108
+        ],
+        "puncture_after_shorten": [
+          0,
+          1
+        ],
+        "dual_words": [
+          [
+            0,
+            49,
+            96,
+            108
+          ]
+        ]
+      }
+    },
+    {
+      "file": "gf2_n233_k15_d104.txt",
+      "n": 233,
+      "k": 15,
+      "d": 104,
+      "prev_lb": 103,
+      "ub": 108,
+      "gain": 1,
+      "prev_last_modified": "2019-04-09",
+      "A_d": 5056,
+      "max_w": 136,
+      "all_even": true,
+      "mod4": true,
+      "mod8": true,
+      "zero_cols": 0,
+      "family": "QC238_Dual",
+      "construction": "Shorten coord 0 of [234,16,104]_2 (equivalently shorten {1,49,96,108} of [238,19,104]_2 and drop zero coord 0)",
+      "recipe": {
+        "parent": "QC_238_19_104",
+        "shorten": [
+          1,
+          49,
+          96,
+          108
+        ],
+        "puncture_after_shorten": [
+          0
+        ],
+        "dual_words": [
+          [
+            0,
+            49,
+            96,
+            108
+          ]
+        ]
+      }
+    },
+    {
+      "file": "gf2_n233_k16_d103.txt",
+      "n": 233,
+      "k": 16,
+      "d": 103,
+      "prev_lb": 102,
+      "ub": 108,
+      "gain": 1,
+      "prev_last_modified": "2001-01-30",
+      "A_d": 4016,
+      "max_w": 136,
+      "all_even": false,
+      "mod4": false,
+      "mod8": false,
+      "zero_cols": 0,
+      "family": "QC238_Dual",
+      "construction": "Puncture coord 0 of [234,16,104]_2",
+      "recipe": {
+        "parent": "QC_238_19_104",
+        "shorten": [
+          49,
+          96,
+          108
+        ],
+        "puncture_after_shorten": [
+          0,
+          1
+        ],
+        "dual_words": [
+          [
+            0,
+            49,
+            96,
+            108
+          ]
+        ]
+      }
+    },
+    {
+      "file": "gf2_n234_k16_d104.txt",
+      "n": 234,
+      "k": 16,
+      "d": 104,
+      "prev_lb": 103,
+      "ub": 108,
+      "gain": 1,
+      "prev_last_modified": "2019-04-09",
+      "A_d": 9072,
+      "max_w": 136,
+      "all_even": true,
+      "mod4": true,
+      "mod8": true,
+      "zero_cols": 0,
+      "family": "QC238_Dual",
+      "construction": "Construction B on [238,19,104]_2 via weight-4 dual word h1={0,49,96,108} (shorten {49,96,108}, drop zero coord 0)",
+      "recipe": {
+        "parent": "QC_238_19_104",
+        "shorten": [
+          49,
+          96,
+          108
+        ],
+        "puncture_after_shorten": [
+          0
+        ],
+        "dual_words": [
+          [
+            0,
+            49,
+            96,
+            108
+          ]
+        ]
+      }
+    },
+    {
+      "file": "gf2_n180_k17_d73.txt",
+      "n": 180,
+      "k": 17,
+      "d": 73,
+      "prev_lb": 72,
+      "ub": 80,
+      "gain": 1,
+      "prev_last_modified": "2001-01-30",
+      "A_d": 153,
+      "max_w": 177,
+      "all_even": false,
+      "mod4": false,
+      "mod8": false,
+      "zero_cols": 0,
+      "family": "CX189_Punc",
+      "construction": "Puncture 9 body coordinates {29,65,105,113,133,141,168,169,182} of Construction-X [189,17,80]_2",
+      "recipe": {
+        "parent": "CX_189_17_80",
+        "puncture": [
+          29,
+          65,
+          105,
+          113,
+          133,
+          141,
+          168,
+          169,
+          182
+        ]
+      }
+    },
+    {
+      "file": "gf2_n181_k17_d74.txt",
+      "n": 181,
+      "k": 17,
+      "d": 74,
+      "prev_lb": 73,
+      "ub": 81,
+      "gain": 1,
+      "prev_last_modified": "2010-11-13",
+      "A_d": 348,
+      "max_w": 178,
+      "all_even": false,
+      "mod4": false,
+      "mod8": false,
+      "zero_cols": 0,
+      "family": "CX189_Punc",
+      "construction": "Puncture 8 body coordinates {0,74,86,97,104,162,169,176} of Construction-X [189,17,80]_2",
+      "recipe": {
+        "parent": "CX_189_17_80",
+        "puncture": [
+          0,
+          74,
+          86,
+          97,
+          104,
+          162,
+          169,
+          176
+        ]
+      }
+    },
+    {
+      "file": "gf2_n183_k17_d75.txt",
+      "n": 183,
+      "k": 17,
+      "d": 75,
+      "prev_lb": 74,
+      "ub": 82,
+      "gain": 1,
+      "prev_last_modified": "2004-11-02",
+      "A_d": 239,
+      "max_w": 180,
+      "all_even": false,
+      "mod4": false,
+      "mod8": false,
+      "zero_cols": 0,
+      "family": "CX189_Punc",
+      "construction": "Puncture 6 body coordinates {23,41,90,117,145,173} of Construction-X [189,17,80]_2",
+      "recipe": {
+        "parent": "CX_189_17_80",
+        "puncture": [
+          23,
+          41,
+          90,
+          117,
+          145,
+          173
+        ]
+      }
+    },
+    {
+      "file": "gf2_n184_k17_d76.txt",
+      "n": 184,
+      "k": 17,
+      "d": 76,
+      "prev_lb": 75,
+      "ub": 82,
+      "gain": 1,
+      "prev_last_modified": "2004-11-02",
+      "A_d": 867,
+      "max_w": 182,
+      "all_even": true,
+      "mod4": false,
+      "mod8": false,
+      "zero_cols": 0,
+      "family": "CX189_Punc",
+      "construction": "Puncture odd weight-5 dual word {61,102,106,147,188} of Construction-X [189,17,80]_2 (even-weight)",
+      "recipe": {
+        "parent": "CX_189_17_80",
+        "puncture": [
+          61,
+          102,
+          106,
+          147,
+          188
+        ],
+        "dual_words": [
+          [
+            61,
+            102,
+            106,
+            147,
+            188
+          ]
+        ]
+      }
+    },
+    {
+      "file": "gf2_n229_k17_d99.txt",
+      "n": 229,
+      "k": 17,
+      "d": 99,
+      "prev_lb": 98,
+      "ub": 105,
+      "gain": 1,
+      "prev_last_modified": "2019-04-09",
+      "A_d": 2710,
+      "max_w": 136,
+      "all_even": false,
+      "mod4": false,
+      "mod8": false,
+      "zero_cols": 0,
+      "family": "QC238_Dual",
+      "construction": "Puncture coord 0 of [230,17,100]_2 (orig coord 2)",
+      "recipe": {
+        "parent": "QC_238_19_104",
+        "shorten": [
+          0,
+          1
+        ],
+        "puncture_orig": [
+          2,
+          49,
+          50,
+          96,
+          97,
+          108,
+          109
+        ],
+        "dual_words": [
+          [
+            0,
+            49,
+            96,
+            108
+          ],
+          [
+            1,
+            50,
+            97,
+            109
+          ]
+        ]
+      }
+    },
+    {
+      "file": "gf2_n230_k17_d100.txt",
+      "n": 230,
+      "k": 17,
+      "d": 100,
+      "prev_lb": 99,
+      "ub": 106,
+      "gain": 1,
+      "prev_last_modified": "2014-03-29",
+      "A_d": 6178,
+      "max_w": 136,
+      "all_even": true,
+      "mod4": false,
+      "mod8": false,
+      "zero_cols": 0,
+      "family": "QC238_Dual",
+      "construction": "Shorten {0,1} of [238,19,104]_2, puncture two disjoint weight-3 dual words {49,96,108} U {50,97,109}",
+      "recipe": {
+        "parent": "QC_238_19_104",
+        "shorten": [
+          0,
+          1
+        ],
+        "puncture_orig": [
+          49,
+          50,
+          96,
+          97,
+          108,
+          109
+        ],
+        "dual_words": [
+          [
+            0,
+            49,
+            96,
+            108
+          ],
+          [
+            1,
+            50,
+            97,
+            109
+          ]
+        ]
+      }
+    },
+    {
+      "file": "gf2_n232_k17_d101.txt",
+      "n": 232,
+      "k": 17,
+      "d": 101,
+      "prev_lb": 100,
+      "ub": 106,
+      "gain": 1,
+      "prev_last_modified": "2014-03-28",
+      "A_d": 4176,
+      "max_w": 136,
+      "all_even": false,
+      "mod4": false,
+      "mod8": false,
+      "zero_cols": 0,
+      "family": "QC238_Dual",
+      "construction": "Puncture coord 0 of [233,17,102]_2 (orig coord 2)",
+      "recipe": {
+        "parent": "QC_238_19_104",
+        "shorten": [
+          0,
+          1
+        ],
+        "puncture_orig": [
+          2,
+          49,
+          96,
+          108
+        ],
+        "dual_words": [
+          [
+            0,
+            49,
+            96,
+            108
+          ]
+        ]
+      }
+    },
+    {
+      "file": "gf2_n233_k17_d102.txt",
+      "n": 233,
+      "k": 17,
+      "d": 102,
+      "prev_lb": 101,
+      "ub": 107,
+      "gain": 1,
+      "prev_last_modified": "2014-03-28",
+      "A_d": 9540,
+      "max_w": 136,
+      "all_even": true,
+      "mod4": false,
+      "mod8": false,
+      "zero_cols": 0,
+      "family": "QC238_Dual",
+      "construction": "Shorten {0,1} of [238,19,104]_2, puncture odd weight-3 dual word {49,96,108} (from h1)",
+      "recipe": {
+        "parent": "QC_238_19_104",
+        "shorten": [
+          0,
+          1
+        ],
+        "puncture_orig": [
+          49,
+          96,
+          108
+        ],
+        "dual_words": [
+          [
+            0,
+            49,
+            96,
+            108
+          ]
+        ]
+      }
+    },
+    {
+      "file": "gf2_n230_k18_d99.txt",
+      "n": 230,
+      "k": 18,
+      "d": 99,
+      "prev_lb": 98,
+      "ub": 104,
+      "gain": 1,
+      "prev_last_modified": "2014-03-29",
+      "A_d": 4729,
+      "max_w": 136,
+      "all_even": false,
+      "mod4": false,
+      "mod8": false,
+      "zero_cols": 0,
+      "family": "QC238_Dual",
+      "construction": "Puncture coord 0 of [231,18,100]_2 (orig coord 1)",
+      "recipe": {
+        "parent": "QC_238_19_104",
+        "shorten": [
+          0
+        ],
+        "puncture_orig": [
+          1,
+          49,
+          79,
+          96,
+          108,
+          156,
+          191
+        ],
+        "dual_words": [
+          [
+            0,
+            49,
+            96,
+            108
+          ],
+          [
+            0,
+            79,
+            156,
+            191
+          ]
+        ]
+      }
+    },
+    {
+      "file": "gf2_n231_k18_d100.txt",
+      "n": 231,
+      "k": 18,
+      "d": 100,
+      "prev_lb": 99,
+      "ub": 104,
+      "gain": 1,
+      "prev_last_modified": "2014-03-29",
+      "A_d": 10956,
+      "max_w": 136,
+      "all_even": true,
+      "mod4": false,
+      "mod8": false,
+      "zero_cols": 0,
+      "family": "QC238_Dual",
+      "construction": "Shorten sunflower center 0 of [238,19,104]_2, puncture two disjoint weight-3 dual petals {49,96,108} U {79,156,191}",
+      "recipe": {
+        "parent": "QC_238_19_104",
+        "shorten": [
+          0
+        ],
+        "puncture_orig": [
+          49,
+          79,
+          96,
+          108,
+          156,
+          191
+        ],
+        "dual_words": [
+          [
+            0,
+            49,
+            96,
+            108
+          ],
+          [
+            0,
+            79,
+            156,
+            191
+          ]
+        ]
+      }
+    },
+    {
+      "file": "gf2_n233_k18_d101.txt",
+      "n": 233,
+      "k": 18,
+      "d": 101,
+      "prev_lb": 100,
+      "ub": 106,
+      "gain": 1,
+      "prev_last_modified": "2014-03-28",
+      "A_d": 7328,
+      "max_w": 136,
+      "all_even": false,
+      "mod4": false,
+      "mod8": false,
+      "zero_cols": 0,
+      "family": "QC238_Dual",
+      "construction": "Puncture coord 0 of [234,18,102]_2 (orig coord 1)",
+      "recipe": {
+        "parent": "QC_238_19_104",
+        "shorten": [
+          0
+        ],
+        "puncture_orig": [
+          1,
+          49,
+          96,
+          108
+        ],
+        "dual_words": [
+          [
+            0,
+            49,
+            96,
+            108
+          ]
+        ]
+      }
+    },
+    {
+      "file": "gf2_n234_k18_d102.txt",
+      "n": 234,
+      "k": 18,
+      "d": 102,
+      "prev_lb": 101,
+      "ub": 106,
+      "gain": 1,
+      "prev_last_modified": "2019-04-09",
+      "A_d": 16868,
+      "max_w": 136,
+      "all_even": true,
+      "mod4": false,
+      "mod8": false,
+      "zero_cols": 0,
+      "family": "QC238_Dual",
+      "construction": "Shorten coord 0 of [238,19,104]_2, puncture odd weight-3 dual word {49,96,108} (from h1)",
+      "recipe": {
+        "parent": "QC_238_19_104",
+        "shorten": [
+          0
+        ],
+        "puncture_orig": [
+          49,
+          96,
+          108
+        ],
+        "dual_words": [
+          [
+            0,
+            49,
+            96,
+            108
+          ]
+        ]
+      }
+    },
+    {
+      "file": "gf2_n243_k18_d105.txt",
+      "n": 243,
+      "k": 18,
+      "d": 105,
+      "prev_lb": 104,
+      "ub": 112,
+      "gain": 1,
+      "prev_last_modified": "2014-03-29",
+      "A_d": 3506,
+      "max_w": 144,
+      "all_even": false,
+      "mod4": false,
+      "mod8": false,
+      "zero_cols": 0,
+      "family": "EBCH256_Dual",
+      "construction": "Puncture coord 0 of [244,18,106]_2",
+      "recipe": {
+        "parent": "EBCH_256_21_112",
+        "shorten": [
+          253,
+          254,
+          255
+        ],
+        "puncture_after_shorten": [
+          0,
+          54,
+          103,
+          141,
+          143,
+          146,
+          176,
+          182,
+          234,
+          242
+        ],
+        "dual_words": [
+          [
+            54,
+            182,
+            234
+          ],
+          [
+            103,
+            141,
+            143
+          ],
+          [
+            146,
+            176,
+            242
+          ]
+        ]
+      }
+    },
+    {
+      "file": "gf2_n244_k18_d106.txt",
+      "n": 244,
+      "k": 18,
+      "d": 106,
+      "prev_lb": 105,
+      "ub": 112,
+      "gain": 1,
+      "prev_last_modified": "2001-01-30",
+      "A_d": 8102,
+      "max_w": 144,
+      "all_even": true,
+      "mod4": false,
+      "mod8": false,
+      "zero_cols": 0,
+      "family": "EBCH256_Dual",
+      "construction": "Shorten ExtBCH(255,111) [256,21,112]_2 at {253,254,255}, puncture union of 3 disjoint weight-3 dual words",
+      "recipe": {
+        "parent": "EBCH_256_21_112",
+        "shorten": [
+          253,
+          254,
+          255
+        ],
+        "puncture_after_shorten": [
+          54,
+          103,
+          141,
+          143,
+          146,
+          176,
+          182,
+          234,
+          242
+        ],
+        "dual_words": [
+          [
+            54,
+            182,
+            234
+          ],
+          [
+            103,
+            141,
+            143
+          ],
+          [
+            146,
+            176,
+            242
+          ]
+        ]
+      }
+    }
+  ]
+}
