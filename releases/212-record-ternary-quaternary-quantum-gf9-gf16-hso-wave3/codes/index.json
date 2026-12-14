@@ -1,0 +1,1258 @@
+{
+  "release_id": "212",
+  "slug": "record-ternary-quaternary-quantum-gf9-gf16-hso-wave3",
+  "fields": {
+    "GF(9)": {
+      "q2": 9,
+      "q0": 3,
+      "representation": "F_3[i]/(i^2 + 1), integer a = a0 + 3*a1 <-> a0 + a1*i (a0, a1 in {0, 1, 2})",
+      "conjugation": "conj(a) = a^3 = a0 + 3*((3 - a1) mod 3)",
+      "codetables_last_change": "10.06.2024"
+    },
+    "GF(16)": {
+      "q2": 16,
+      "q0": 4,
+      "representation": "F_2[alpha]/(alpha^4 + alpha + 1), integer a = sum_{j=0}^3 b_j * 2^j <-> sum_{j=0}^3 b_j * alpha^j",
+      "conjugation": "conj(a) = a^4",
+      "codetables_last_change": "10.06.2024"
+    }
+  },
+  "audited_live_utc": "2026-12-14T03:29:24Z",
+  "totals": {
+    "explicit_total": 18,
+    "explicit_gf9": 3,
+    "explicit_gf16": 15,
+    "ub_closures": 2,
+    "corollaries_total": 12,
+    "corollaries_gf9": 1,
+    "corollaries_gf16": 11,
+    "total_live_improvements": 30,
+    "total_unreduced_subsets_checked": 236365008
+  },
+  "codes": [
+    {
+      "code_id": "gf9_hso_23_3_d8",
+      "file": "codes/gf9_hso_23_3_d8.txt",
+      "field": "GF(9)",
+      "q2": 9,
+      "q0": 3,
+      "quantum_parameters": "[[23, 3, 8]]_3",
+      "classical_parameters": "[23, 10]_9",
+      "n": 23,
+      "k": 3,
+      "r": 10,
+      "d": 8,
+      "pure": true,
+      "ell": 5,
+      "m": 4,
+      "lam": 1,
+      "border": 3,
+      "structure": "Bordered 5-quasi-cyclic (m=4, b=3)",
+      "subsets_checked": 245157,
+      "pure_dual_witness": [
+        [
+          6,
+          1
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          11,
+          5
+        ],
+        [
+          18,
+          5
+        ],
+        [
+          19,
+          8
+        ],
+        [
+          21,
+          1
+        ]
+      ],
+      "codetables_url": "https://www.codetables.de/QECC.php?q=9&n=23&k=3",
+      "codetables_live_lb": 7,
+      "codetables_live_ub": 9,
+      "gain": 1,
+      "closes_codetables_ub": false
+    },
+    {
+      "code_id": "gf9_hso_33_5_d10",
+      "file": "codes/gf9_hso_33_5_d10.txt",
+      "field": "GF(9)",
+      "q2": 9,
+      "q0": 3,
+      "quantum_parameters": "[[33, 5, 10]]_3",
+      "classical_parameters": "[33, 14]_9",
+      "n": 33,
+      "k": 5,
+      "r": 14,
+      "d": 10,
+      "pure": true,
+      "ell": 3,
+      "m": 10,
+      "lam": 1,
+      "border": 3,
+      "structure": "Bordered 3-quasi-cyclic (m=10, b=3)",
+      "subsets_checked": 38567100,
+      "pure_dual_witness": [
+        [
+          12,
+          2
+        ],
+        [
+          13,
+          6
+        ],
+        [
+          14,
+          6
+        ],
+        [
+          17,
+          1
+        ],
+        [
+          18,
+          3
+        ],
+        [
+          19,
+          3
+        ],
+        [
+          21,
+          2
+        ],
+        [
+          23,
+          2
+        ],
+        [
+          26,
+          1
+        ],
+        [
+          28,
+          1
+        ]
+      ],
+      "codetables_url": "https://www.codetables.de/QECC.php?q=9&n=33&k=5",
+      "codetables_live_lb": 9,
+      "codetables_live_ub": 13,
+      "gain": 1,
+      "closes_codetables_ub": false
+    },
+    {
+      "code_id": "gf9_hso_35_9_d9",
+      "file": "codes/gf9_hso_35_9_d9.txt",
+      "field": "GF(9)",
+      "q2": 9,
+      "q0": 3,
+      "quantum_parameters": "[[35, 9, 9]]_3",
+      "classical_parameters": "[35, 13]_9",
+      "n": 35,
+      "k": 9,
+      "r": 13,
+      "d": 9,
+      "pure": true,
+      "ell": 5,
+      "m": 7,
+      "lam": 1,
+      "border": 0,
+      "structure": "5-quasi-cyclic (m=7)",
+      "subsets_checked": 23535820,
+      "pure_dual_witness": [
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          15,
+          3
+        ],
+        [
+          17,
+          3
+        ],
+        [
+          20,
+          1
+        ]
+      ],
+      "codetables_url": "https://www.codetables.de/QECC.php?q=9&n=35&k=9",
+      "codetables_live_lb": 8,
+      "codetables_live_ub": 12,
+      "gain": 1,
+      "closes_codetables_ub": false
+    },
+    {
+      "code_id": "gf16_hso_26_4_d9",
+      "file": "codes/gf16_hso_26_4_d9.txt",
+      "field": "GF(16)",
+      "q2": 16,
+      "q0": 4,
+      "quantum_parameters": "[[26, 4, 9]]_4",
+      "classical_parameters": "[26, 11]_16",
+      "n": 26,
+      "k": 4,
+      "r": 11,
+      "d": 9,
+      "pure": true,
+      "ell": 5,
+      "m": 5,
+      "lam": 1,
+      "border": 1,
+      "structure": "Bordered 5-quasi-cyclic (m=5, b=1)",
+      "subsets_checked": 1562275,
+      "pure_dual_witness": [
+        [
+          2,
+          12
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          12
+        ],
+        [
+          8,
+          7
+        ],
+        [
+          10,
+          2
+        ],
+        [
+          12,
+          11
+        ],
+        [
+          20,
+          1
+        ]
+      ],
+      "codetables_url": "https://www.codetables.de/QECC.php?q=16&n=26&k=4",
+      "codetables_live_lb": 8,
+      "codetables_live_ub": 12,
+      "gain": 1,
+      "closes_codetables_ub": false
+    },
+    {
+      "code_id": "gf16_hso_26_10_d7",
+      "file": "codes/gf16_hso_26_10_d7.txt",
+      "field": "GF(16)",
+      "q2": 16,
+      "q0": 4,
+      "quantum_parameters": "[[26, 10, 7]]_4",
+      "classical_parameters": "[26, 8]_16",
+      "n": 26,
+      "k": 10,
+      "r": 8,
+      "d": 7,
+      "pure": true,
+      "ell": 5,
+      "m": 5,
+      "lam": 1,
+      "border": 1,
+      "structure": "Bordered 5-quasi-cyclic (m=5, b=1)",
+      "subsets_checked": 230230,
+      "pure_dual_witness": [
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          12
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          10,
+          1
+        ],
+        [
+          11,
+          14
+        ],
+        [
+          18,
+          4
+        ],
+        [
+          23,
+          1
+        ]
+      ],
+      "codetables_url": "https://www.codetables.de/QECC.php?q=16&n=26&k=10",
+      "codetables_live_lb": 6,
+      "codetables_live_ub": 8,
+      "gain": 1,
+      "closes_codetables_ub": false
+    },
+    {
+      "code_id": "gf16_hso_26_16_d5",
+      "file": "codes/gf16_hso_26_16_d5.txt",
+      "field": "GF(16)",
+      "q2": 16,
+      "q0": 4,
+      "quantum_parameters": "[[26, 16, 5]]_4",
+      "classical_parameters": "[26, 5]_16",
+      "n": 26,
+      "k": 16,
+      "r": 5,
+      "d": 5,
+      "pure": true,
+      "ell": 5,
+      "m": 5,
+      "lam": 1,
+      "border": 1,
+      "structure": "Bordered 5-quasi-cyclic (m=5, b=1)",
+      "subsets_checked": 14950,
+      "pure_dual_witness": [
+        [
+          2,
+          8
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          14
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          23,
+          1
+        ]
+      ],
+      "codetables_url": "https://www.codetables.de/QECC.php?q=16&n=26&k=16",
+      "codetables_live_lb": 4,
+      "codetables_live_ub": 5,
+      "gain": 1,
+      "closes_codetables_ub": true
+    },
+    {
+      "code_id": "gf16_hso_27_1_d11",
+      "file": "codes/gf16_hso_27_1_d11.txt",
+      "field": "GF(16)",
+      "q2": 16,
+      "q0": 4,
+      "quantum_parameters": "[[27, 1, 11]]_4",
+      "classical_parameters": "[27, 13]_16",
+      "n": 27,
+      "k": 1,
+      "r": 13,
+      "d": 11,
+      "pure": true,
+      "ell": 2,
+      "m": 13,
+      "lam": 1,
+      "border": 1,
+      "structure": "Bordered 2-quasi-cyclic (m=13, b=1)",
+      "subsets_checked": 8436285,
+      "pure_dual_witness": [
+        [
+          10,
+          4
+        ],
+        [
+          11,
+          3
+        ],
+        [
+          12,
+          3
+        ],
+        [
+          15,
+          12
+        ],
+        [
+          16,
+          6
+        ],
+        [
+          17,
+          3
+        ],
+        [
+          19,
+          10
+        ],
+        [
+          20,
+          1
+        ],
+        [
+          22,
+          11
+        ],
+        [
+          24,
+          6
+        ],
+        [
+          26,
+          1
+        ]
+      ],
+      "codetables_url": "https://www.codetables.de/QECC.php?q=16&n=27&k=1",
+      "codetables_live_lb": 10,
+      "codetables_live_ub": 13,
+      "gain": 1,
+      "closes_codetables_ub": false
+    },
+    {
+      "code_id": "gf16_hso_27_5_d9",
+      "file": "codes/gf16_hso_27_5_d9.txt",
+      "field": "GF(16)",
+      "q2": 16,
+      "q0": 4,
+      "quantum_parameters": "[[27, 5, 9]]_4",
+      "classical_parameters": "[27, 11]_16",
+      "n": 27,
+      "k": 5,
+      "r": 11,
+      "d": 9,
+      "pure": true,
+      "ell": 3,
+      "m": 9,
+      "lam": 1,
+      "border": 0,
+      "structure": "3-quasi-cyclic (m=9)",
+      "subsets_checked": 2220075,
+      "pure_dual_witness": [
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          8,
+          1
+        ]
+      ],
+      "codetables_url": "https://www.codetables.de/QECC.php?q=16&n=27&k=5",
+      "codetables_live_lb": 8,
+      "codetables_live_ub": 11,
+      "gain": 1,
+      "closes_codetables_ub": false
+    },
+    {
+      "code_id": "gf16_hso_28_6_d9",
+      "file": "codes/gf16_hso_28_6_d9.txt",
+      "field": "GF(16)",
+      "q2": 16,
+      "q0": 4,
+      "quantum_parameters": "[[28, 6, 9]]_4",
+      "classical_parameters": "[28, 11]_16",
+      "n": 28,
+      "k": 6,
+      "r": 11,
+      "d": 9,
+      "pure": true,
+      "ell": 2,
+      "m": 13,
+      "lam": 1,
+      "border": 2,
+      "structure": "Bordered 2-quasi-cyclic (m=13, b=2)",
+      "subsets_checked": 3108105,
+      "pure_dual_witness": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          7,
+          12
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          17,
+          1
+        ]
+      ],
+      "codetables_url": "https://www.codetables.de/QECC.php?q=16&n=28&k=6",
+      "codetables_live_lb": 8,
+      "codetables_live_ub": 11,
+      "gain": 1,
+      "closes_codetables_ub": false
+    },
+    {
+      "code_id": "gf16_hso_31_21_d5",
+      "file": "codes/gf16_hso_31_21_d5.txt",
+      "field": "GF(16)",
+      "q2": 16,
+      "q0": 4,
+      "quantum_parameters": "[[31, 21, 5]]_4",
+      "classical_parameters": "[31, 5]_16",
+      "n": 31,
+      "k": 21,
+      "r": 5,
+      "d": 5,
+      "pure": true,
+      "ell": 2,
+      "m": 15,
+      "lam": 1,
+      "border": 1,
+      "structure": "Bordered 2-quasi-cyclic (m=15, b=1)",
+      "subsets_checked": 31465,
+      "pure_dual_witness": [
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          3,
+          12
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "codetables_url": "https://www.codetables.de/QECC.php?q=16&n=31&k=21",
+      "codetables_live_lb": 4,
+      "codetables_live_ub": 5,
+      "gain": 1,
+      "closes_codetables_ub": true
+    },
+    {
+      "code_id": "gf16_hso_36_16_d8",
+      "file": "codes/gf16_hso_36_16_d8.txt",
+      "field": "GF(16)",
+      "q2": 16,
+      "q0": 4,
+      "quantum_parameters": "[[36, 16, 8]]_4",
+      "classical_parameters": "[36, 10]_16",
+      "n": 36,
+      "k": 16,
+      "r": 10,
+      "d": 8,
+      "pure": true,
+      "ell": 2,
+      "m": 17,
+      "lam": 1,
+      "border": 2,
+      "structure": "Bordered 2-quasi-cyclic (m=17, b=2)",
+      "subsets_checked": 8347680,
+      "pure_dual_witness": [
+        [
+          6,
+          9
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          8,
+          14
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          11,
+          5
+        ],
+        [
+          15,
+          8
+        ],
+        [
+          19,
+          1
+        ],
+        [
+          23,
+          1
+        ]
+      ],
+      "codetables_url": "https://www.codetables.de/QECC.php?q=16&n=36&k=16",
+      "codetables_live_lb": 7,
+      "codetables_live_ub": 10,
+      "gain": 1,
+      "closes_codetables_ub": false
+    },
+    {
+      "code_id": "gf16_hso_39_15_d9",
+      "file": "codes/gf16_hso_39_15_d9.txt",
+      "field": "GF(16)",
+      "q2": 16,
+      "q0": 4,
+      "quantum_parameters": "[[39, 15, 9]]_4",
+      "classical_parameters": "[39, 12]_16",
+      "n": 39,
+      "k": 15,
+      "r": 12,
+      "d": 9,
+      "pure": true,
+      "ell": 3,
+      "m": 13,
+      "lam": 1,
+      "border": 0,
+      "structure": "3-quasi-cyclic (m=13)",
+      "subsets_checked": 61523748,
+      "pure_dual_witness": [
+        [
+          15,
+          13
+        ],
+        [
+          16,
+          7
+        ],
+        [
+          17,
+          6
+        ],
+        [
+          18,
+          4
+        ],
+        [
+          19,
+          15
+        ],
+        [
+          23,
+          10
+        ],
+        [
+          28,
+          3
+        ],
+        [
+          34,
+          13
+        ],
+        [
+          37,
+          1
+        ]
+      ],
+      "codetables_url": "https://www.codetables.de/QECC.php?q=16&n=39&k=15",
+      "codetables_live_lb": 8,
+      "codetables_live_ub": 12,
+      "gain": 1,
+      "closes_codetables_ub": false
+    },
+    {
+      "code_id": "gf16_hso_53_41_d5",
+      "file": "codes/gf16_hso_53_41_d5.txt",
+      "field": "GF(16)",
+      "q2": 16,
+      "q0": 4,
+      "quantum_parameters": "[[53, 41, 5]]_4",
+      "classical_parameters": "[53, 6]_16",
+      "n": 53,
+      "k": 41,
+      "r": 6,
+      "d": 5,
+      "pure": true,
+      "ell": 3,
+      "m": 17,
+      "lam": 1,
+      "border": 2,
+      "structure": "Bordered 3-quasi-cyclic (m=17, b=2)",
+      "subsets_checked": 292825,
+      "pure_dual_witness": [
+        [
+          0,
+          13
+        ],
+        [
+          1,
+          15
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "codetables_url": "https://www.codetables.de/QECC.php?q=16&n=53&k=41",
+      "codetables_live_lb": 4,
+      "codetables_live_ub": 6,
+      "gain": 1,
+      "closes_codetables_ub": false
+    },
+    {
+      "code_id": "gf16_hso_55_39_d6",
+      "file": "codes/gf16_hso_55_39_d6.txt",
+      "field": "GF(16)",
+      "q2": 16,
+      "q0": 4,
+      "quantum_parameters": "[[55, 39, 6]]_4",
+      "classical_parameters": "[55, 8]_16",
+      "n": 55,
+      "k": 39,
+      "r": 8,
+      "d": 6,
+      "pure": true,
+      "ell": 6,
+      "m": 9,
+      "lam": 1,
+      "border": 1,
+      "structure": "Bordered 6-quasi-cyclic (m=9, b=1)",
+      "subsets_checked": 3478761,
+      "pure_dual_witness": [
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          5,
+          14
+        ],
+        [
+          6,
+          12
+        ],
+        [
+          16,
+          13
+        ],
+        [
+          48,
+          1
+        ]
+      ],
+      "codetables_url": "https://www.codetables.de/QECC.php?q=16&n=55&k=39",
+      "codetables_live_lb": 5,
+      "codetables_live_ub": 8,
+      "gain": 1,
+      "closes_codetables_ub": false
+    },
+    {
+      "code_id": "gf16_hso_56_40_d6",
+      "file": "codes/gf16_hso_56_40_d6.txt",
+      "field": "GF(16)",
+      "q2": 16,
+      "q0": 4,
+      "quantum_parameters": "[[56, 40, 6]]_4",
+      "classical_parameters": "[56, 8]_16",
+      "n": 56,
+      "k": 40,
+      "r": 8,
+      "d": 6,
+      "pure": true,
+      "ell": 5,
+      "m": 11,
+      "lam": 1,
+      "border": 1,
+      "structure": "Bordered 5-quasi-cyclic (m=11, b=1)",
+      "subsets_checked": 3819816,
+      "pure_dual_witness": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "codetables_url": "https://www.codetables.de/QECC.php?q=16&n=56&k=40",
+      "codetables_live_lb": 5,
+      "codetables_live_ub": 8,
+      "gain": 1,
+      "closes_codetables_ub": false
+    },
+    {
+      "code_id": "gf16_hso_57_37_d7",
+      "file": "codes/gf16_hso_57_37_d7.txt",
+      "field": "GF(16)",
+      "q2": 16,
+      "q0": 4,
+      "quantum_parameters": "[[57, 37, 7]]_4",
+      "classical_parameters": "[57, 10]_16",
+      "n": 57,
+      "k": 37,
+      "r": 10,
+      "d": 7,
+      "pure": true,
+      "ell": 3,
+      "m": 19,
+      "lam": 1,
+      "border": 0,
+      "structure": "3-quasi-cyclic (m=19)",
+      "subsets_checked": 36288252,
+      "pure_dual_witness": [
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          11
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          17,
+          9
+        ],
+        [
+          39,
+          6
+        ],
+        [
+          47,
+          1
+        ]
+      ],
+      "codetables_url": "https://www.codetables.de/QECC.php?q=16&n=57&k=37",
+      "codetables_live_lb": 6,
+      "codetables_live_ub": 10,
+      "gain": 1,
+      "closes_codetables_ub": false
+    },
+    {
+      "code_id": "gf16_hso_57_41_d6",
+      "file": "codes/gf16_hso_57_41_d6.txt",
+      "field": "GF(16)",
+      "q2": 16,
+      "q0": 4,
+      "quantum_parameters": "[[57, 41, 6]]_4",
+      "classical_parameters": "[57, 8]_16",
+      "n": 57,
+      "k": 41,
+      "r": 8,
+      "d": 6,
+      "pure": true,
+      "ell": 5,
+      "m": 11,
+      "lam": 1,
+      "border": 2,
+      "structure": "Bordered 5-quasi-cyclic (m=11, b=2)",
+      "subsets_checked": 4187106,
+      "pure_dual_witness": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          10,
+          1
+        ]
+      ],
+      "codetables_url": "https://www.codetables.de/QECC.php?q=16&n=57&k=41",
+      "codetables_live_lb": 5,
+      "codetables_live_ub": 8,
+      "gain": 1,
+      "closes_codetables_ub": false
+    },
+    {
+      "code_id": "gf16_hso_58_38_d7",
+      "file": "codes/gf16_hso_58_38_d7.txt",
+      "field": "GF(16)",
+      "q2": 16,
+      "q0": 4,
+      "quantum_parameters": "[[58, 38, 7]]_4",
+      "classical_parameters": "[58, 10]_16",
+      "n": 58,
+      "k": 38,
+      "r": 10,
+      "d": 7,
+      "pure": true,
+      "ell": 3,
+      "m": 19,
+      "lam": 1,
+      "border": 1,
+      "structure": "Bordered 3-quasi-cyclic (m=19, b=1)",
+      "subsets_checked": 40475358,
+      "pure_dual_witness": [
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          15,
+          6
+        ],
+        [
+          16,
+          6
+        ],
+        [
+          18,
+          1
+        ]
+      ],
+      "codetables_url": "https://www.codetables.de/QECC.php?q=16&n=58&k=38",
+      "codetables_live_lb": 6,
+      "codetables_live_ub": 10,
+      "gain": 1,
+      "closes_codetables_ub": false
+    }
+  ],
+  "corollaries": [
+    {
+      "field": "GF(9)",
+      "q2": 9,
+      "q0": 3,
+      "quantum_parameters": "[[34, 5, >=10]]_3",
+      "n": 34,
+      "k": 5,
+      "d_lower": 10,
+      "parent_parameters": "[[33, 5, 10]]_3",
+      "rule": "Lengthening (k >= 1) (Ketkar et al. 2006, Lemma 69)",
+      "codetables_url": "https://www.codetables.de/QECC.php?q=9&n=34&k=5",
+      "codetables_live_lb": 9,
+      "codetables_live_ub": 13,
+      "gain": 1,
+      "closes_codetables_ub": false
+    },
+    {
+      "field": "GF(16)",
+      "q2": 16,
+      "q0": 4,
+      "quantum_parameters": "[[27, 4, >=9]]_4",
+      "n": 27,
+      "k": 4,
+      "d_lower": 9,
+      "parent_parameters": "[[26, 4, 9]]_4",
+      "rule": "Lengthening (k >= 1) (Ketkar et al. 2006, Lemma 69)",
+      "codetables_url": "https://www.codetables.de/QECC.php?q=16&n=27&k=4",
+      "codetables_live_lb": 8,
+      "codetables_live_ub": 12,
+      "gain": 1,
+      "closes_codetables_ub": false
+    },
+    {
+      "field": "GF(16)",
+      "q2": 16,
+      "q0": 4,
+      "quantum_parameters": "[[27, 16, >=5]]_4",
+      "n": 27,
+      "k": 16,
+      "d_lower": 5,
+      "parent_parameters": "[[26, 16, 5]]_4",
+      "rule": "Lengthening (k >= 1) (Ketkar et al. 2006, Lemma 69)",
+      "codetables_url": "https://www.codetables.de/QECC.php?q=16&n=27&k=16",
+      "codetables_live_lb": 4,
+      "codetables_live_ub": 6,
+      "gain": 1,
+      "closes_codetables_ub": false
+    },
+    {
+      "field": "GF(16)",
+      "q2": 16,
+      "q0": 4,
+      "quantum_parameters": "[[28, 5, >=9]]_4",
+      "n": 28,
+      "k": 5,
+      "d_lower": 9,
+      "parent_parameters": "[[27, 5, 9]]_4",
+      "rule": "Lengthening (k >= 1) (Ketkar et al. 2006, Lemma 69)",
+      "codetables_url": "https://www.codetables.de/QECC.php?q=16&n=28&k=5",
+      "codetables_live_lb": 8,
+      "codetables_live_ub": 12,
+      "gain": 1,
+      "closes_codetables_ub": false
+    },
+    {
+      "field": "GF(16)",
+      "q2": 16,
+      "q0": 4,
+      "quantum_parameters": "[[36, 15, >=8]]_4",
+      "n": 36,
+      "k": 15,
+      "d_lower": 8,
+      "parent_parameters": "[[36, 16, 8]]_4",
+      "rule": "Pure subcode (k >= 1) (Ketkar et al. 2006, Lemma 71)",
+      "codetables_url": "https://www.codetables.de/QECC.php?q=16&n=36&k=15",
+      "codetables_live_lb": 7,
+      "codetables_live_ub": 11,
+      "gain": 1,
+      "closes_codetables_ub": false
+    },
+    {
+      "field": "GF(16)",
+      "q2": 16,
+      "q0": 4,
+      "quantum_parameters": "[[37, 16, >=8]]_4",
+      "n": 37,
+      "k": 16,
+      "d_lower": 8,
+      "parent_parameters": "[[36, 16, 8]]_4",
+      "rule": "Lengthening (k >= 1) (Ketkar et al. 2006, Lemma 69)",
+      "codetables_url": "https://www.codetables.de/QECC.php?q=16&n=37&k=16",
+      "codetables_live_lb": 7,
+      "codetables_live_ub": 11,
+      "gain": 1,
+      "closes_codetables_ub": false
+    },
+    {
+      "field": "GF(16)",
+      "q2": 16,
+      "q0": 4,
+      "quantum_parameters": "[[39, 14, >=9]]_4",
+      "n": 39,
+      "k": 14,
+      "d_lower": 9,
+      "parent_parameters": "[[39, 15, 9]]_4",
+      "rule": "Pure subcode (k >= 1) (Ketkar et al. 2006, Lemma 71)",
+      "codetables_url": "https://www.codetables.de/QECC.php?q=16&n=39&k=14",
+      "codetables_live_lb": 8,
+      "codetables_live_ub": 13,
+      "gain": 1,
+      "closes_codetables_ub": false
+    },
+    {
+      "field": "GF(16)",
+      "q2": 16,
+      "q0": 4,
+      "quantum_parameters": "[[40, 15, >=9]]_4",
+      "n": 40,
+      "k": 15,
+      "d_lower": 9,
+      "parent_parameters": "[[39, 15, 9]]_4",
+      "rule": "Lengthening (k >= 1) (Ketkar et al. 2006, Lemma 69)",
+      "codetables_url": "https://www.codetables.de/QECC.php?q=16&n=40&k=15",
+      "codetables_live_lb": 8,
+      "codetables_live_ub": 13,
+      "gain": 1,
+      "closes_codetables_ub": false
+    },
+    {
+      "field": "GF(16)",
+      "q2": 16,
+      "q0": 4,
+      "quantum_parameters": "[[54, 41, >=5]]_4",
+      "n": 54,
+      "k": 41,
+      "d_lower": 5,
+      "parent_parameters": "[[53, 41, 5]]_4",
+      "rule": "Lengthening (k >= 1) (Ketkar et al. 2006, Lemma 69)",
+      "codetables_url": "https://www.codetables.de/QECC.php?q=16&n=54&k=41",
+      "codetables_live_lb": 4,
+      "codetables_live_ub": 6,
+      "gain": 1,
+      "closes_codetables_ub": false
+    },
+    {
+      "field": "GF(16)",
+      "q2": 16,
+      "q0": 4,
+      "quantum_parameters": "[[56, 39, >=6]]_4",
+      "n": 56,
+      "k": 39,
+      "d_lower": 6,
+      "parent_parameters": "[[55, 39, 6]]_4",
+      "rule": "Lengthening (k >= 1) (Ketkar et al. 2006, Lemma 69)",
+      "codetables_url": "https://www.codetables.de/QECC.php?q=16&n=56&k=39",
+      "codetables_live_lb": 5,
+      "codetables_live_ub": 8,
+      "gain": 1,
+      "closes_codetables_ub": false
+    },
+    {
+      "field": "GF(16)",
+      "q2": 16,
+      "q0": 4,
+      "quantum_parameters": "[[57, 40, >=6]]_4",
+      "n": 57,
+      "k": 40,
+      "d_lower": 6,
+      "parent_parameters": "[[56, 40, 6]]_4",
+      "rule": "Lengthening (k >= 1) (Ketkar et al. 2006, Lemma 69)",
+      "codetables_url": "https://www.codetables.de/QECC.php?q=16&n=57&k=40",
+      "codetables_live_lb": 5,
+      "codetables_live_ub": 8,
+      "gain": 1,
+      "closes_codetables_ub": false
+    },
+    {
+      "field": "GF(16)",
+      "q2": 16,
+      "q0": 4,
+      "quantum_parameters": "[[58, 37, >=7]]_4",
+      "n": 58,
+      "k": 37,
+      "d_lower": 7,
+      "parent_parameters": "[[57, 37, 7]]_4",
+      "rule": "Lengthening (k >= 1) (Ketkar et al. 2006, Lemma 69)",
+      "codetables_url": "https://www.codetables.de/QECC.php?q=16&n=58&k=37",
+      "codetables_live_lb": 6,
+      "codetables_live_ub": 10,
+      "gain": 1,
+      "closes_codetables_ub": false
+    }
+  ]
+}

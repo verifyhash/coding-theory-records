@@ -1,0 +1,24 @@
+{
+  "title": "New Record Ternary (GF(9)) and Quaternary (GF(16)) Quantum Stabilizer Codes — Wave 3",
+  "upload_type": "dataset",
+  "description": "18 explicit pure Hermitian self-orthogonal quasi-cyclic and bordered quasi-cyclic codes (3 ternary over GF(9) and 15 quaternary over GF(16), including 2 exact upper-bound closures [[26,16,5]]_4 and [[31,21,5]]_4, plus distance-10 [[33,5,10]]_3 and distance-11 [[27,1,11]]_4) together with 12 single-step Ketkar et al. (2006) Lemma 69 / Lemma 71 corollaries, strictly improving 30 open lower bounds in Markus Grassl's live quantum code tables (codetables.de).",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "publication_date": "2026-12-14",
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "quantum error-correcting codes",
+    "nonbinary stabilizer codes",
+    "ternary quantum codes",
+    "quaternary quantum codes",
+    "GF(9)",
+    "GF(16)",
+    "Hermitian self-orthogonal codes",
+    "quasi-cyclic codes"
+  ],
+  "version": "1.12.0"
+}

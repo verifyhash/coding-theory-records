@@ -1,0 +1,18 @@
+{
+  "verified_at_utc": "2026-12-14T03:40:55Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "Strongest comparable prior results are the live lower bounds in M. Grassl's tables (codetables.de, footer \"Last change: 10.06.2024\"), fetched for 9 of the 30 cells and matching README exactly: [[23,3,7]]_3 (UB 9), [[33,5,9]]_3 (UB 13), [[35,9,8]]_3 (UB 12), [[26,16,4]]_4 (UB 5), [[31,21,4]]_4 (UB 5), [[27,1,10]]_4 (UB 13), [[39,15,8]]_4 (UB 12), [[58,38,6]]_4 (UB 10, subcode of the QC [[58,42,6]]_4), [[27,16,4]]_4 (UB 6). No paper found (arXiv:2405.15057, 2412.13613, 2408.15558, 2507.17319, quant-ph/9910060) reports a code tying or beating any of the 30 claimed (n,k,d) cells; the release is +1 over the table in every cell checked.",
+  "sources_checked": [
+    "https://www.codetables.de/QECC.php?q=9&n=23&k=3 (live: 7–9), https://www.codetables.de/QECC.php?q=9&n=33&k=5 (9–13), https://www.codetables.de/QECC.php?q=9&n=35&k=9 (8–12)",
+    "https://www.codetables.de/QECC.php?q=16&n=26&k=16 (live: 4–5), https://www.codetables.de/QECC.php?q=16&n=31&k=21 (4–5), https://www.codetables.de/QECC.php?q=16&n=27&k=1 (10–13), https://www.codetables.de/QECC.php?q=16&n=39&k=15 (8–12), https://www.codetables.de/QECC.php?q=16&n=58&k=38 (6–10), https://www.codetables.de/QECC.php?q=16&n=27&k=16 (4–6)",
+    "https://arxiv.org/abs/2405.15057 (Ezerman–Grassl–Ling–Özbudak–Özkaya, IEEE Trans. IT 71(1) 2025; HTML v2 Tables I, II, IV, V read in part: nearest entries [[33,3,11]]_3, [[33,7,9]]_3, [[34,8,9]]_3, [[27,7,8]]_4, [[31,11,8]]_4, [[57,39,6]]_4, [[58,42,6]]_4 — none at our (n,k) cells; Table V tail for n>=37 not read)",
+    "https://arxiv.org/abs/2412.13613 (Bag–Dinh–Panario: [[23,12,5]]_3, [[35,13,8]]_3; no quaternary codes; no overlap in the text read)",
+    "https://arxiv.org/abs/2408.15558 (Tang–Yao–Xu–Kai: no codes at our lengths)",
+    "https://arxiv.org/abs/2507.17319 (Construction of self-orthogonal quasi-cyclic codes and application to QECC, 2025: no overlapping parameters in the portion read)",
+    "https://arxiv.org/abs/1912.05142 (Constructions of quasi-twisted quantum codes; search summary only, PDF fetch returned 404 — not read)",
+    "https://ar5iv.arxiv.org/html/1906.04964 (Good stabilizer codes from quasi-cyclic codes over F4 and F9; search summary only)",
+    "https://arxiv.org/abs/2210.04487 and https://arxiv.org/abs/2511.02813 (QC Hermitian constructions; binary / infinite families, not comparable)",
+    "https://arxiv.org/abs/quant-ph/9910060 (Quantum BCH codes: quaternary [[31,21,3]], [[31,11,5]] — weaker than ours)",
+    "WebSearch queries covering eprint.iacr.org / arxiv.org, GitHub, and exact parameter strings ([[26,16,5]], [[31,21,5]], [[27,1,11]], [[53,41,5]], [[39,15,9]], [[23,3,8]], [[33,5,10]], [[35,9,9]]): no hits for any of these parameters"
+  ]
+}

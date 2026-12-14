@@ -1,0 +1,8 @@
+# VerifyHash Release #212 — Explicit GF(16) Hermitian Self-Orthogonal Generator Matrix
+# Quantum parameters: [[31, 21, 5]]_4 (pure) | Classical HSO parameters: [31, 5]_16, d(C^perp_H) = 5
+# Algebraic structure: Bordered 2-quasi-cyclic (m=15, b=1) | Field: GF(16) = F_2[a]/(a^4 + a + 1), bit-encoded
+14 14 14 14 14 14 14 14 14 14 14 14 14 14 14 15 15 15 15 15 15 15 15 15 15 15 15 15 15 15 3
+9 4 6 5 14 9 4 6 5 14 9 4 6 5 14 14 9 4 6 5 14 9 4 6 5 14 9 4 6 5 0
+3 1 14 11 8 9 7 12 4 13 10 6 2 15 5 8 9 7 12 4 13 10 6 2 15 5 3 1 14 11 0
+12 3 4 1 13 14 10 11 6 8 2 9 15 7 5 2 9 15 7 5 12 3 4 1 13 14 10 11 6 8 0
+7 4 10 2 5 1 11 9 12 13 6 15 3 14 8 9 12 13 6 15 3 14 8 7 4 10 2 5 1 11 0
