@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these verified mathematical artifacts, please cite this release."
+title: "New Record Octonary Quantum Stabilizer Codes over GF(64) from the Maximal Elliptic Curve y^2 + y = x^3 — Wave 4"
+type: software
+authors:
+  - name: "VerifyHash"
+version: "1.15.0"
+date-released: "2026-12-14"
+license: MIT
+repository-code: "https://github.com/verifyhash/coding-theory-records"
+doi: "10.5281/zenodo.25182160"

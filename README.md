@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.15.0` | `2026-12-14T08:00:51Z` | **New Record Octonary Quantum Stabilizer Codes over GF(64) from the Maximal Elliptic Curve y^2 + y = x^3 — Wave 4** | [`10.5281/zenodo.25182160`](https://doi.org/10.5281/zenodo.25182160) | [`releases/231-record-octonary-quantum-gf64-elliptic-wave4/`](releases/231-record-octonary-quantum-gf64-elliptic-wave4/) |
 | `v1.14.0` | `2026-12-14T06:56:40Z` | **New Record Quinary Quantum Stabilizer Codes over GF(25) — Wave 3** | [`10.5281/zenodo.25180332`](https://doi.org/10.5281/zenodo.25180332) | [`releases/226-record-quinary-quantum-gf25-hso-wave3/`](releases/226-record-quinary-quantum-gf25-hso-wave3/) |
 | `v1.13.0` | `2026-12-14T04:21:40Z` | **18 New Record Binary Linear Codes over GF(2) (k in {15, 16, 17, 18})** | [`10.5281/zenodo.25176158`](https://doi.org/10.5281/zenodo.25176158) | [`releases/216-record-binary-linear-codes-gf2-wave4/`](releases/216-record-binary-linear-codes-gf2-wave4/) |
 | `v1.12.0` | `2026-12-14T03:40:55Z` | **New Record Ternary (GF(9)) and Quaternary (GF(16)) Quantum Stabilizer Codes — Wave 3** | [`10.5281/zenodo.25175167`](https://doi.org/10.5281/zenodo.25175167) | [`releases/212-record-ternary-quaternary-quantum-gf9-gf16-hso-wave3/`](releases/212-record-ternary-quaternary-quantum-gf9-gf16-hso-wave3/) |

@@ -1,0 +1,31 @@
+{
+  "title": "New Record Octonary Quantum Stabilizer Codes over GF(64) from the Maximal Elliptic Curve y^2 + y = x^3 — Wave 4",
+  "upload_type": "software",
+  "description": "47 explicit pure Hermitian self-orthogonal elliptic algebraic-geometry linear codes [n, r]_64 (68 <= n <= 81, 5 <= r <= 9) on the maximal supersingular elliptic curve E: y^2 + y = x^3 over GF(64), yielding 47 pure octonary quantum stabilizer codes [[n, n - 2r, d]]_8 and 35 single-step propagation corollaries (82 strictly improved open lower bounds in codetables.de q=64, including 37 permanent exact upper-bound closures led by the +3 exact UB closure [[81, 63, 9]]_8 and nine +2 exact UB closures at r = 8).",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.15.0",
+  "keywords": [
+    "quantum error-correcting codes",
+    "stabilizer codes",
+    "Hermitian self-orthogonal codes",
+    "algebraic geometry codes",
+    "elliptic curves",
+    "GF(64)",
+    "octonary quantum codes",
+    "codetables.de"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/record-octonary-quantum-gf64-elliptic-wave4/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

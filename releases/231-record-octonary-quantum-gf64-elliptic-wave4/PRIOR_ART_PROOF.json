@@ -1,0 +1,18 @@
+{
+  "verified_at_utc": "2026-12-14T08:00:51Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "The closest prior result is L. Sok, arXiv:2110.00769 (2021), https://arxiv.org/abs/2110.00769. It gives elliptic-curve HSO codes on the 80 affine points of E: y^2+y=x^3 over GF(64), including the Magma-found [80,8,72]_64, which yields [[80,64,8]]_8. The README explicitly cites and excludes that family and its Ketkar closure. codetables.de q=64 (footer 10.06.2024) gives the live lower bounds: [[81,63]] 6–9, [[76,60]] 6–8, [[69,59]] 4–5. These match the README's prior_lo/prior_hi values. No searched paper (eprint, arXiv 2021–2026, IEEE TIT-indexed work) reports [[81,63,9]]_8 or any of the 82 claimed cells at an equal or higher distance.",
+  "sources_checked": [
+    "https://arxiv.org/abs/2110.00769 (L. Sok, New families of quantum stabilizer codes from HSO AG codes; elliptic [80,8,72]_64 HSO -> [[80,64,8]]_8)",
+    "https://arxiv.org/abs/2105.00513 (L. Sok, Explicit constructions of optimal linear codes with Hermitian hulls; elliptic/hyperelliptic Hermitian-hull codes, EAQECC [[80,8,71;70]]_8)",
+    "https://arxiv.org/abs/2501.16343 (Wang-Luo, Self-orthogonal and self-dual codes from maximal curves; only q=8 quantum example [[176,148,>=8]]_8)",
+    "https://arxiv.org/abs/2506.00994 (Wang-Luo, Generic construction on self-orthogonal AG codes; no elliptic GF(64) HSO codes)",
+    "https://arxiv.org/abs/1308.3575 (Jin-Xing, Euclidean and Hermitian self-orthogonal AG codes)",
+    "https://arxiv.org/abs/1311.2705 (L. Jin, Quantum stabilizer codes from maximal curves)",
+    "https://arxiv.org/abs/2012.11998 (Galindo-Hernando, generalized Hermitian construction)",
+    "https://arxiv.org/abs/2512.17128 (L. Sok 2025, Hermitian hulls of one-point generalized rational AG codes)",
+    "https://www.codetables.de/QECC/QECC.php?q=64&n=81&k=63 (LB 6, UB 9)",
+    "https://www.codetables.de/QECC/QECC.php?q=64&n=76&k=60 (LB 6, UB 8)",
+    "https://www.codetables.de/QECC/QECC.php?q=64&n=69&k=59 (LB 4, UB 5)"
+  ]
+}
