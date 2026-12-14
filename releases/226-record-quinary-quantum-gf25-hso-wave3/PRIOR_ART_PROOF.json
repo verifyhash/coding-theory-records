@@ -1,0 +1,15 @@
+{
+  "verified_at_utc": "2026-12-14T06:56:40Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "The strongest prior results are the live entries in Grassl's codetables.de q=25 (quinary) tables. I fetched two of them: [[39,29,4]]_5 with upper bound 5 (stored generator matrix) and [[32,10,8]]_5 (shortened from [[33,9,9]]_5). The README's claimed baseline intervals give the other 14. The nearest literature table is arXiv:2210.08716, Table 7 (e.g. [[22,10,6]]_5, [[26,12,6]]_5, [[26,16,5]]_5). None of its codes ties or dominates any of the 16 claimed cells, directly or through standard propagation. No published code reaches [[19,7,6]], [[20,6,7]], [[23,11,6]], [[25,13,6]], [[28,10,8]], [[29,10,8]], [[32,10,9]], [[33,17,7]], [[34,12,9]], [[35,12,9]], [[34,14,8]], [[37,17,8]], or [[37..40, 27..30, 5]]_5 in any source I found.",
+  "sources_checked": [
+    "https://www.codetables.de/QECC/QECC.php?q=25&n=39&k=29 (fetched live: [[39,29]]_5 LB 4, UB 5, stored generator matrix; footer Last change 10.06.2024)",
+    "https://www.codetables.de/QECC/QECC.php?q=25&n=32&k=10 (fetched live: [[32,10]]_5 LB 8, UB 12, from [[33,9,9]] by shortening)",
+    "https://arxiv.org/abs/2210.08716 (Hermitian dual-containing QC codes; Table 7 'New QECCs over F5': [[8,2,4]],[[12,6,4]],[[14,0,7]],[[14,2,6]],[[16,0,8]],[[16,2,7]],[[16,4,6]],[[16,6,5]],[[22,10,6]],[[26,12,6]],[[26,16,5]],[[32,26,5]] (the last one is a typo: it violates the quantum Singleton bound); none ties or beats, or yields by propagation, any of the 16 claimed cells)",
+    "https://arxiv.org/abs/2507.17319 (self-orthogonal QC codes; its only q=5 family has length >= 50, so nothing comparable)",
+    "https://arxiv.org/abs/2405.15057 (Ezerman–Grassl–Ling–Özbudak–Özkaya nearly self-orthogonal QT codes; cited in the README)",
+    "https://arxiv.org/abs/2412.13613 (Bag–Dinh–Panario QT scalar/matrix twists; q=5 codes are length ~84+; cited)",
+    "https://arxiv.org/abs/2108.03567 (Aydin–Liu–Yoshino database of quantum codes, q<=29; quantumcodes.info was unreachable: ECONNRESET)",
+    "https://arxiv.org/abs/1804.08213 and https://arxiv.org/pdf/2302.06169 (quantum MDS constructions over F_{q^2}, limited to n <= q^2+1 = 26 for q=5, so nothing comparable at n=37-40)"
+  ]
+}

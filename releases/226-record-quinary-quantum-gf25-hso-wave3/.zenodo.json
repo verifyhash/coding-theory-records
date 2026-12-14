@@ -1,0 +1,22 @@
+{
+  "title": "New Record Quinary Quantum Stabilizer Codes over GF(25) — Wave 3",
+  "upload_type": "dataset",
+  "description": "14 explicit pure Hermitian self-orthogonal quasi-cyclic and bordered quasi-cyclic codes over GF(25) (including 4 consecutive exact upper-bound closures [[37,27,5]]_5, [[38,28,5]]_5, [[39,29,5]]_5, [[40,30,5]]_5, plus distance-9 [[32,10,9]]_5 and [[34,12,9]]_5) together with 2 single-step Ketkar et al. (2006) Lemma 69 lengthening corollaries, strictly improving 16 open lower bounds in Markus Grassl's live quantum code tables (codetables.de).",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "publication_date": "2026-12-14",
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "quantum error-correcting codes",
+    "nonbinary stabilizer codes",
+    "quinary quantum codes",
+    "GF(25)",
+    "Hermitian self-orthogonal codes",
+    "quasi-cyclic codes"
+  ],
+  "version": "1.14.0"
+}

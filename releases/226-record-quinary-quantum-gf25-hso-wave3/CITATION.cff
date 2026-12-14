@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use these quantum stabilizer codes or verifiers, please cite this release."
+type: dataset
+title: "New Record Quinary Quantum Stabilizer Codes over GF(25) — Wave 3"
+authors:
+  - name: "VerifyHash"
+date-released: "2026-12-14"
+license: "MIT"
+repository-code: "https://github.com/verifyhash/coding-theory-records"
+keywords:
+  - quantum error-correcting codes
+  - nonbinary stabilizer codes
+  - quinary quantum codes
+  - GF(25)
+  - Hermitian self-orthogonal codes
+  - quasi-cyclic codes
+  - codetables.de
+version: "1.14.0"
+doi: "10.5281/zenodo.25180332"

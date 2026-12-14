@@ -1,0 +1,9 @@
+# VerifyHash Release #226 — Explicit GF(25) Hermitian Self-Orthogonal Generator Matrix
+# Quantum parameters: [[23, 11, 6]]_5 (pure) | Classical HSO parameters: [23, 6]_25, d(C^perp_H) = 6
+# Algebraic structure: Bordered 2-quasi-cyclic (m=11, b=1) | Field: GF(25) = F_5[w]/(w^2 + 4w + 2), a = a0 + 5*a1, conj(x) = x^5
+23 23 23 23 23 23 23 23 23 23 23 7 7 7 7 7 7 7 7 7 7 7 24
+20 13 3 2 1 16 4 16 3 23 24 1 9 4 9 12 1 11 12 20 5 11 0
+24 20 13 3 2 1 16 4 16 3 23 11 1 9 4 9 12 1 11 12 20 5 0
+23 24 20 13 3 2 1 16 4 16 3 5 11 1 9 4 9 12 1 11 12 20 0
+3 23 24 20 13 3 2 1 16 4 16 20 5 11 1 9 4 9 12 1 11 12 0
+16 3 23 24 20 13 3 2 1 16 4 12 20 5 11 1 9 4 9 12 1 11 0
