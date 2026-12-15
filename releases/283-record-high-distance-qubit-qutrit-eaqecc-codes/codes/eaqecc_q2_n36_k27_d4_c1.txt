@@ -1,0 +1,9 @@
+# EAQECC [[36, 27, 4; 1]]_2
+# Field: GF(4) = F_2[w]/(w^2 + w + 1), encoding 0=0, 1=1, 2=w, 3=w^2
+# Parity-check matrix H (5 x 36), Hermitian Gram rank c = 1, Hermitian hull h = 4
+# Structure: 1-column non-isotropic projective extension of [[35, 25, 4; 0]]_2 cyclic HSO code (Grassl codetables.de)
+1 0 0 0 0 1 3 1 1 2 2 1 1 2 3 3 3 2 0 3 0 2 3 2 0 2 2 0 3 1 0 1 2 3 2 1
+0 1 0 0 0 2 0 1 3 2 1 0 3 2 3 2 2 0 2 1 3 3 3 0 2 3 1 2 1 1 1 2 2 3 0 2
+0 0 1 0 0 0 2 0 1 3 2 1 0 3 2 3 2 2 0 2 1 3 3 3 0 2 3 1 2 1 1 1 2 2 3 1
+0 0 0 1 0 3 2 1 3 0 2 1 2 1 1 0 1 3 2 2 2 0 1 2 3 1 3 3 3 1 1 2 0 0 3 0
+0 0 0 0 1 3 1 1 2 2 1 1 2 3 3 3 2 0 3 0 2 3 2 0 2 2 0 3 1 0 1 2 3 2 1 0

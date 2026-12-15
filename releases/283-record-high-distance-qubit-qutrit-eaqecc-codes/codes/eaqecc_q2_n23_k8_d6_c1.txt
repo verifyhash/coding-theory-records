@@ -1,0 +1,12 @@
+# EAQECC [[23, 8, 6; 1]]_2
+# Field: GF(4) = F_2[w]/(w^2 + w + 1), encoding 0=0, 1=1, 2=w, 3=w^2
+# Parity-check matrix H (8 x 23), Hermitian Gram rank c = 1, Hermitian hull h = 7
+# Structure: 1-column non-isotropic projective extension of [[22, 6, 6; 0]]_2 (Ezerman–Grassl–Ling–Özbudak–Özkaya, IEEE TIT 2025)
+1 0 0 0 0 0 0 0 3 0 1 0 0 1 3 2 2 2 3 1 1 3 1
+0 1 0 0 0 0 0 0 1 2 1 0 1 1 1 3 2 2 2 3 1 2 0
+0 0 1 0 0 0 0 0 1 0 3 0 1 0 1 1 3 2 2 2 3 3 1
+0 0 0 1 0 0 0 0 0 1 0 3 0 1 3 1 1 3 2 2 2 3 1
+0 0 0 0 1 0 0 0 1 1 0 1 2 1 2 3 1 1 3 2 2 2 0
+0 0 0 0 0 1 0 0 1 0 0 1 0 3 2 2 3 1 1 3 2 3 1
+0 0 0 0 0 0 1 0 3 2 3 3 2 3 2 2 2 3 1 1 3 0 2
+0 0 0 0 0 0 0 1 1 1 1 1 1 1 0 0 0 0 0 0 0 1 1

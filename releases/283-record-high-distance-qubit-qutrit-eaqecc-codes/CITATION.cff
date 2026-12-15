@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use these verified EAQECC parity-check matrices or bounds, please cite this release."
+title: "Record High-Distance Small-c Qubit (q=2, up to d=8) and Qutrit (q=3, d=7) Entanglement-Assisted Quantum Error-Correcting Codes ([[n, k, d; c]]_q)"
+version: "1.23.0"
+date-released: "2026-12-15"
+authors:
+  - name: "VerifyHash"
+license: "MIT"
+repository-code: "https://github.com/verifyhash/coding-theory-records"
+doi: "10.5281/zenodo.25218897"

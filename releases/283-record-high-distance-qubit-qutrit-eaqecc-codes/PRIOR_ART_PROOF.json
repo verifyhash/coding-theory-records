@@ -1,0 +1,14 @@
+{
+  "verified_at_utc": "2026-12-15T02:08:30Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "Closest comparable prior work: Grassl's EAQECC tables (https://eaqecc.codetables.de/) and Li–Ezerman–Li–Ling–Sun, arXiv:2607.02170 (2026), which give small-c EA qubit codes for n<=40 and EA qutrit codes for n<=25. Neither search nor the fetched 2026 papers (2610.41183, 2606.02137, 2609.31300) turned up any published [[n,k,d;c]]_q code that matches or dominates any of the 8 bundled parameter sets. All other 2026 EAQECC papers found work at large c (c>=4, mostly c>=13).",
+  "sources_checked": [
+    "https://arxiv.org/abs/2607.02170 (Li–Ezerman–Li–Ling–Sun, 2026: 267 new EA qubit codes for n<=40 and 14 new EA qutrit codes for n<=25; cited in the README)",
+    "https://arxiv.org/abs/2610.41183 (Baek–Won–Kim, Oct/Nov 2026, evolutionary EAQECC families: only c>=4 and n<=15, or c=n-3 families; disjoint)",
+    "https://arxiv.org/abs/2606.02137 (Zengin–Köroğlu, 2026: EAQECCs with c in 24–30; no match)",
+    "https://arxiv.org/abs/2609.31300 (Abdukhalikov–Ho–Shat, 2026: maximal-entanglement LCD EAQECCs with c>=13, e.g. [[33,10,16;23]]_2; no domination)",
+    "https://arxiv.org/abs/2512.17128 (Sok–Ezerman–Ling, MDS EAQECCs from AG codes; different regime)",
+    "https://arxiv.org/abs/2206.09782 (Luo–Ezerman–Grassl–Ling propagation rules; cited in the README)",
+    "https://eaqecc.codetables.de/ and https://www.codetables.de/QECC/ (Grassl tables; named in the README, but their live entries were not retrieved by search)"
+  ]
+}

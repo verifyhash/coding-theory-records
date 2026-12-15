@@ -1,0 +1,33 @@
+{
+  "title": "Record High-Distance Small-c Qubit (q=2, up to d=8) and Qutrit (q=3, d=7) Entanglement-Assisted Quantum Error-Correcting Codes ([[n, k, d; c]]_q)",
+  "upload_type": "dataset",
+  "description": "Explicit Hermitian parity-check matrices over GF(4) and GF(9) establishing 8 strictly Pareto-independent new small-c (1 <= c <= 3, c < k, h >= 3) EAQECC lower bounds (6 qubit codes up to d=8 including [[33,10,8;1]]_2 and [[49,30,6;1]]_2 saving 4 ebits, plus 2 qutrit codes at d=7: [[21,6,7;1]]_3 and [[22,9,7;3]]_3). Implies 998 table improvements over live eaqecc.codetables.de and 56 improvements over the combined 2026 propagation closure of live eaqecc.codetables.de, live 2026 codetables.de/QECC/, Zenodo 10.5281/zenodo.25213147, arXiv:2607.02170, and arXiv:2304.08121. Exhaustively certified in <1s by a standalone zero-dependency Python verifier, with optional Magma and SageMath scripts.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.23.0",
+  "keywords": [
+    "quantum error correction",
+    "EAQECC",
+    "entanglement-assisted quantum codes",
+    "Hermitian hull",
+    "qubit codes",
+    "qutrit codes",
+    "GF(4)",
+    "GF(9)",
+    "codetables",
+    "projective extension"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/record-high-distance-qubit-qutrit-eaqecc-codes/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
