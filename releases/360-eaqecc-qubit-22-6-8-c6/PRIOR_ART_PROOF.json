@@ -1,0 +1,17 @@
+{
+  "verified_at_utc": "2026-12-16T01:40:22Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "Live Grassl EAQECC qubit table (https://eaqecc.codetables.de/qubit.php, last updated 2025-07-10) lists [[22, 6, 7-12; 6]]_2 (from length reduction of [[28, 6, 7; 0]]_2 on https://codetables.de/QECC/QECC.php?q=4&n=28&k=6) and [[22, 6, 8-15; 9]]_2 (requiring c=9 ebits, from arXiv:2207.05647); in recent 2026 literature, Yang Li et al. (https://arxiv.org/abs/2607.02170) report [[23, 6, 8; 7]]_2, which is strictly beaten in both length and entanglement by [[22, 6, 8; 6]]_2.",
+  "sources_checked": [
+    "https://eaqecc.codetables.de/",
+    "https://eaqecc.codetables.de/qubit.php",
+    "https://eaqecc.codetables.de/qutrit.php",
+    "https://codetables.de/QECC/QECC.php?q=4&n=28&k=6",
+    "https://codetables.de/BKLC/BKLC.php?q=4&n=22&k=11",
+    "https://arxiv.org/abs/2207.05647",
+    "https://arxiv.org/abs/2607.02170",
+    "https://arxiv.org/abs/2609.31300",
+    "https://arxiv.org/abs/2610.41183",
+    "https://arxiv.org/abs/2606.02137"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "field": "GF(4) elements encoded as 2-bit integers 0=0, 1=1, 2=w, 3=w+1 with w^2+w+1=0; addition = XOR",
+  "construction": "H = [circ(a) | circ(b)], circ(v)[i][j] = v[(j-i) mod m]",
+  "prior_best": "7-12",
+  "prior_lower": 7,
+  "codes": [
+    {"q": 2, "n": 22, "k": 6, "c": 6, "d": 8, "m": 11,
+     "a": [0,1,2,2,3,2,3,2,0,3,2],
+     "b": [0,3,1,2,0,2,1,2,3,1,1]}
+  ]
+}

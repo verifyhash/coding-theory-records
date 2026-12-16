@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "A [[22, 6, 8; 6]] entanglement-assisted quantum code over GF(2)"
+authors:
+  - name: "VerifyHash"
+version: "1.24.0"
+date-released: "2026-12-16"
+license: MIT
+doi: "10.5281/zenodo.25263764"
+repository-code: "https://github.com/verifyhash/coding-theory-records"
+url: "https://github.com/verifyhash/eaqecc-qubit-22-6-8-c6"

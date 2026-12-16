@@ -1,0 +1,12 @@
+{
+  "title": "A [[22, 6, 8; 6]] entanglement-assisted quantum code over GF(2)",
+  "version": "1.24.0",
+  "license": "MIT",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "description": "An entanglement-assisted quantum error-correcting code with parameters [[22, 6, 8; 6]] over local dimension q = 2, raising the lower bound on the minimum distance from 7 to 8 relative to the live table at https://eaqecc.codetables.de/ (retrieved 2026-12-16). Includes a zero-dependency exact verifier."
+}
