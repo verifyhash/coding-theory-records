@@ -1,0 +1,10 @@
+# Distance-optimal [18, 12, 6]_9 linear code over GF(9)
+# Field: GF(9) = GF(3)[x]/(x^2 + 1), integer a = a0 + 3*a1 encodes a0 + a1*x
+# Parity-check matrix H (6 x 18); every 5 columns linearly independent
+# codetables.de closure: [5, 6] -> exact 6 (LB == UB)
+0 0 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
+1 0 1 6 2 3 1 6 2 3 2 3 1 6 2 3 1 6
+0 1 1 7 3 4 2 5 6 8 7 3 4 2 5 6 8 1
+0 0 1 8 6 5 2 4 3 7 5 2 4 3 7 1 8 6
+0 0 1 3 2 6 1 3 2 6 4 5 8 7 4 5 8 7
+0 0 1 5 3 8 2 7 6 4 3 8 2 7 6 4 1 5

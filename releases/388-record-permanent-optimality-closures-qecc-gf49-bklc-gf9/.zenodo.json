@@ -1,0 +1,23 @@
+{
+  "title": "Permanent Optimality Closures (LB == UB) in codetables.de: Quantum [[73, 63, 5]]_7 and Classical [18, 12, 6]_9",
+  "upload_type": "software",
+  "description": "Two explicit distance-optimal codes permanently closing open Gap-1 entries (LB == UB) in codetables.de: (1) a pure Hermitian self-orthogonal [73, 5]_49 linear code yielding the quantum stabilizer code [[73, 63, 5]]_7 (closing [4, 5] to exact 5, all 1,088,430 column quadruples verified linearly independent via exact PG(4, 49) collision check), and (2) a classical linear code [18, 12, 6]_9 over GF(9) (closing [5, 6] to exact 6, all 8,568 column quintuples exhaustively verified).",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.25.0",
+  "keywords": [
+    "quantum error-correcting codes",
+    "Hermitian self-orthogonal codes",
+    "linear codes",
+    "optimal codes",
+    "GF(9)",
+    "GF(49)",
+    "codetables.de"
+  ],
+  "access_right": "open"
+}

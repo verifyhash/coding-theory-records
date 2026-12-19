@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these verified mathematical artifacts, please cite this release."
+title: "Permanent Optimality Closures (LB == UB) in codetables.de: Quantum [[73, 63, 5]]_7 and Classical [18, 12, 6]_9"
+type: software
+authors:
+  - name: "VerifyHash"
+version: "1.25.0"
+date-released: "2026-12-19"
+license: MIT
+repository-code: "https://github.com/verifyhash/coding-theory-records"
+doi: "10.5281/zenodo.25412490"
