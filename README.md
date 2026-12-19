@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.27.0` | `2026-12-19T14:27:48Z` | **Improved Pure HSO Quantum Error-Correcting Codes: [[99, 69, 7]]_2, [[52, 28, 8]]_3** | [`10.5281/zenodo.25419878`](https://doi.org/10.5281/zenodo.25419878) | [`releases/405-qecc-hso-q2-q3-d7-d8-20261219/`](releases/405-qecc-hso-q2-q3-d7-d8-20261219/) |
 | `v1.26.0` | `2026-12-19T09:42:27Z` | **Permanent Optimality Closures (LB == UB) in codetables.de: [[36, 24, 6]]_5, [[75, 65, 5]]_7, [[76, 66, 5]]_7** | [`10.5281/zenodo.25413094`](https://doi.org/10.5281/zenodo.25413094) | [`releases/391-record-permanent-optimality-closures-qecc-gf25-gf49-20261219-n3/`](releases/391-record-permanent-optimality-closures-qecc-gf25-gf49-20261219-n3/) |
 | `v1.25.0` | `2026-12-19T09:25:51Z` | **Permanent Optimality Closures (LB == UB) in codetables.de: Quantum [[73, 63, 5]]_7 and Classical [18, 12, 6]_9** | [`10.5281/zenodo.25412490`](https://doi.org/10.5281/zenodo.25412490) | [`releases/388-record-permanent-optimality-closures-qecc-gf49-bklc-gf9/`](releases/388-record-permanent-optimality-closures-qecc-gf49-bklc-gf9/) |
 | `v1.24.0` | `2026-12-16T01:40:22Z` | **A [[22, 6, 8; 6]] entanglement-assisted quantum code over GF(2)** | [`10.5281/zenodo.25263764`](https://doi.org/10.5281/zenodo.25263764) | [`releases/360-eaqecc-qubit-22-6-8-c6/`](releases/360-eaqecc-qubit-22-6-8-c6/) |
