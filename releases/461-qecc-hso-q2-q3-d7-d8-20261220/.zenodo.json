@@ -1,0 +1,19 @@
+{
+  "title": "Improved Pure HSO Quantum Error-Correcting Codes: [[53, 33, 7]]_3",
+  "upload_type": "dataset",
+  "description": "Machine-verified pure Hermitian self-orthogonal quantum error-correcting codes [[53, 33, 7]]_3 strictly improving published lower bounds on codetables.de, with a zero-dependency deterministic standalone verifier.",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "keywords": [
+    "quantum error-correcting codes",
+    "QECC",
+    "stabilizer codes",
+    "Hermitian self-orthogonal",
+    "codetables"
+  ],
+  "version": "1.35.0"
+}
