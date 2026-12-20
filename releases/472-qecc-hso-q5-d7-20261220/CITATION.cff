@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+title: "Improved Pure HSO Quantum Error-Correcting Code over GF(25): [[94, 74, 7]]_5"
+message: "If you use these verified quantum error-correcting codes, please cite this release."
+type: dataset
+authors:
+  - name: "VerifyHash"
+    website: "https://verifyhash.com"
+date-released: "2026-12-20"
+license: "MIT"
+repository-code: "https://github.com/verifyhash/coding-theory-records"
+version: "1.39.0"
+doi: "10.5281/zenodo.25447925"
