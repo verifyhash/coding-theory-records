@@ -1,0 +1,20 @@
+{
+  "title": "Improved Pure HSO Quantum Error-Correcting Code over GF(16): [[68, 52, 6]]_4",
+  "upload_type": "dataset",
+  "description": "Machine-verified pure Hermitian self-orthogonal quantum error-correcting code [[68, 52, 6]]_4 over GF(16) strictly improving published lower bounds on codetables.de, bundled with a zero-dependency exact zero-hash exhaustive distance verifier.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "quantum error-correcting codes",
+    "QECC",
+    "GF(16)",
+    "Hermitian self-orthogonal",
+    "codetables"
+  ],
+  "version": "1.40.0"
+}
