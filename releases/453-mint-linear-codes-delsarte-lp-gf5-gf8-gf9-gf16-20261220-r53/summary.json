@@ -1,0 +1,149 @@
+{
+  "snapshot_date": "2026-12-20",
+  "source": "mint.sbg.ac.at (high-n GF(5,8,9) n=131..160 & GF(16) n=91..140)",
+  "root_non_dominated": 53,
+  "roots_by_q": {
+    "5": 17,
+    "8": 19,
+    "9": 14,
+    "16": 3
+  },
+  "propagated_improved_cells": 609,
+  "propagated_closed_cells": 0,
+  "by_q": {
+    "5": {
+      "improved": 149,
+      "closed": 0,
+      "max_delta": 2,
+      "ub_dist": {
+        "1": 105,
+        "2": 44
+      }
+    },
+    "8": {
+      "improved": 223,
+      "closed": 0,
+      "max_delta": 2,
+      "ub_dist": {
+        "1": 172,
+        "2": 51
+      }
+    },
+    "9": {
+      "improved": 203,
+      "closed": 0,
+      "max_delta": 3,
+      "ub_dist": {
+        "1": 133,
+        "2": 67,
+        "3": 3
+      }
+    },
+    "16": {
+      "improved": 34,
+      "closed": 0,
+      "max_delta": 1,
+      "ub_dist": {
+        "1": 34
+      }
+    }
+  },
+  "spot_checks": [
+    {
+      "q": 5,
+      "n": 152,
+      "k": 7,
+      "mint_live_ub": 118,
+      "new_ub": 116,
+      "beats_mint": true
+    },
+    {
+      "q": 5,
+      "n": 153,
+      "k": 7,
+      "mint_live_ub": 119,
+      "new_ub": 117,
+      "beats_mint": true
+    },
+    {
+      "q": 5,
+      "n": 153,
+      "k": 8,
+      "mint_live_ub": 118,
+      "new_ub": 116,
+      "beats_mint": true
+    },
+    {
+      "q": 8,
+      "n": 148,
+      "k": 8,
+      "mint_live_ub": 124,
+      "new_ub": 122,
+      "beats_mint": true
+    },
+    {
+      "q": 8,
+      "n": 149,
+      "k": 8,
+      "mint_live_ub": 125,
+      "new_ub": 123,
+      "beats_mint": true
+    },
+    {
+      "q": 8,
+      "n": 150,
+      "k": 8,
+      "mint_live_ub": 126,
+      "new_ub": 124,
+      "beats_mint": true
+    },
+    {
+      "q": 9,
+      "n": 159,
+      "k": 11,
+      "mint_live_ub": 133,
+      "new_ub": 130,
+      "beats_mint": true
+    },
+    {
+      "q": 9,
+      "n": 160,
+      "k": 11,
+      "mint_live_ub": 134,
+      "new_ub": 131,
+      "beats_mint": true
+    },
+    {
+      "q": 9,
+      "n": 160,
+      "k": 12,
+      "mint_live_ub": 133,
+      "new_ub": 130,
+      "beats_mint": true
+    },
+    {
+      "q": 16,
+      "n": 134,
+      "k": 4,
+      "mint_live_ub": 124,
+      "new_ub": 123,
+      "beats_mint": true
+    },
+    {
+      "q": 16,
+      "n": 134,
+      "k": 9,
+      "mint_live_ub": 118,
+      "new_ub": 117,
+      "beats_mint": true
+    },
+    {
+      "q": 16,
+      "n": 135,
+      "k": 7,
+      "mint_live_ub": 121,
+      "new_ub": 120,
+      "beats_mint": true
+    }
+  ]
+}
