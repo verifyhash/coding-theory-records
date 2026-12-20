@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these verified mathematical artifacts, please cite this release."
+title: "Improved Pure HSO Quantum Error-Correcting Codes: [[74, 38, 9]]_2"
+type: dataset
+authors:
+  - name: "VerifyHash"
+version: "1.36.0"
+date-released: "2026-12-20"
+license: MIT
+repository-code: "https://github.com/verifyhash/coding-theory-records"
+doi: "10.5281/zenodo.25446327"
