@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these verified mathematical certificates, please cite this release."
+title: "Exact Rational Delsarte LP Upper-Bound Certificates for Linear Codes on codetables.de/BKLC (130 Root Duals, 3,085 Upper-Bound Reductions, 4 Permanent Closures)"
+type: dataset
+authors:
+  - name: "VerifyHash"
+version: "1.29.0"
+date-released: "2026-12-20"
+license: MIT
+repository-code: "https://github.com/verifyhash/coding-theory-records"
+doi: "10.5281/zenodo.25441085"

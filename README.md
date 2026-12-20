@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.29.0` | `2026-12-20T06:18:41Z` | **Exact Rational Delsarte LP Upper-Bound Certificates for Linear Codes on codetables.de/BKLC (130 Root Duals, 3,085 Upper-Bound Reductions, 4 Permanent Closures)** | [`10.5281/zenodo.25441085`](https://doi.org/10.5281/zenodo.25441085) | [`releases/447-codetables-bklc-delsarte-lp-upper-bounds-20261220-r130/`](releases/447-codetables-bklc-delsarte-lp-upper-bounds-20261220-r130/) |
 | `v1.28.0` | `2026-12-19T23:14:32Z` | **Improved Pure HSO Quantum Error-Correcting Codes: [[56, 32, 8]]_3** | [`10.5281/zenodo.25432412`](https://doi.org/10.5281/zenodo.25432412) | [`releases/432-qecc-hso-q2-q3-d7-d8-20261219/`](releases/432-qecc-hso-q2-q3-d7-d8-20261219/) |
 | `v1.27.0` | `2026-12-19T14:27:48Z` | **Improved Pure HSO Quantum Error-Correcting Codes: [[99, 69, 7]]_2, [[52, 28, 8]]_3** | [`10.5281/zenodo.25419878`](https://doi.org/10.5281/zenodo.25419878) | [`releases/405-qecc-hso-q2-q3-d7-d8-20261219/`](releases/405-qecc-hso-q2-q3-d7-d8-20261219/) |
 | `v1.26.0` | `2026-12-19T09:42:27Z` | **Permanent Optimality Closures (LB == UB) in codetables.de: [[36, 24, 6]]_5, [[75, 65, 5]]_7, [[76, 66, 5]]_7** | [`10.5281/zenodo.25413094`](https://doi.org/10.5281/zenodo.25413094) | [`releases/391-record-permanent-optimality-closures-qecc-gf25-gf49-20261219-n3/`](releases/391-record-permanent-optimality-closures-qecc-gf25-gf49-20261219-n3/) |

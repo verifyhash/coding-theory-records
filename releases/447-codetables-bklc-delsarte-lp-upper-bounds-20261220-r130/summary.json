@@ -1,0 +1,42 @@
+{
+  "snapshot_date": "2026-12-20",
+  "source": "codetables.de/BKLC",
+  "root_non_dominated": 130,
+  "roots_by_q": {
+    "5": 45,
+    "7": 8,
+    "8": 38,
+    "9": 39
+  },
+  "propagated_improved_cells": 3085,
+  "propagated_closed_cells": 4,
+  "max_delta_ub": 3,
+  "max_root_k": 22,
+  "max_root_deg": 21,
+  "by_q": {
+    "5": {
+      "improved": 862,
+      "closed": 1,
+      "ub2": 0,
+      "ub3plus": 0
+    },
+    "7": {
+      "improved": 76,
+      "closed": 0,
+      "ub2": 0,
+      "ub3plus": 0
+    },
+    "8": {
+      "improved": 1091,
+      "closed": 0,
+      "ub2": 61,
+      "ub3plus": 0
+    },
+    "9": {
+      "improved": 1056,
+      "closed": 3,
+      "ub2": 21,
+      "ub3plus": 1
+    }
+  }
+}
