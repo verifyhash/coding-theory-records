@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these verified mathematical certificates, please cite this release."
+title: "Exact Rational Delsarte LP Upper-Bound Certificates for GF(2), GF(3), GF(4), GF(8) Linear Codes on MinT (215 Root Duals, 1,787 Upper-Bound Reductions up to -7, 3 Permanent Closures)"
+type: dataset
+authors:
+  - name: "VerifyHash"
+version: "1.33.0"
+date-released: "2026-12-20"
+license: MIT
+repository-code: "https://github.com/verifyhash/coding-theory-records"
+doi: "10.5281/zenodo.25442377"

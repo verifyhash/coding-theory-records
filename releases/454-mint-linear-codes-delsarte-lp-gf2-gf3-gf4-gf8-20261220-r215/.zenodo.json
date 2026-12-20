@@ -1,0 +1,22 @@
+{
+  "title": "Exact Rational Delsarte LP Upper-Bound Certificates for GF(2), GF(3), GF(4), GF(8) Linear Codes on MinT (215 Root Duals, 1,787 Upper-Bound Reductions up to -7, 3 Permanent Closures)",
+  "upload_type": "dataset",
+  "description": "215 exact rational Delsarte LP dual certificates (zero floating-point arithmetic, A_q(n, d) < q^k for linear and nonlinear codes) strictly lowering 1,787 live upper bounds across GF(2), GF(3), GF(4), GF(8) on codetables.de/BKLC (and beating live MinT across all spot-checked parameters, up to -7) as of 2026-12-20, including 3 permanent LB == UB closures, with a standalone Python fractions.Fraction verifier.",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "keywords": [
+    "coding theory",
+    "linear codes",
+    "BKLC",
+    "Delsarte linear programming bound",
+    "Krawtchouk polynomials",
+    "codetables",
+    "MinT",
+    "exact rational certificate"
+  ],
+  "version": "1.33.0"
+}

@@ -1,0 +1,136 @@
+{
+  "snapshot_date": "2026-12-20",
+  "source": "mint.sbg.ac.at exact top tail (GF(8) 161..183, GF(4) 257..270, GF(3) 244..260, GF(2) 257..270)",
+  "root_non_dominated": 215,
+  "roots_by_q": {
+    "2": 47,
+    "3": 86,
+    "4": 55,
+    "8": 27
+  },
+  "propagated_improved_cells": 1787,
+  "propagated_closed_cells": 3,
+  "by_q": {
+    "2": {
+      "improved": 402,
+      "closed": 0,
+      "max_delta": 6
+    },
+    "3": {
+      "improved": 574,
+      "closed": 0,
+      "max_delta": 6
+    },
+    "4": {
+      "improved": 407,
+      "closed": 3,
+      "max_delta": 7
+    },
+    "8": {
+      "improved": 404,
+      "closed": 0,
+      "max_delta": 3
+    }
+  },
+  "spot_checks": [
+    {
+      "q": 4,
+      "n": 258,
+      "k": 7,
+      "mint_live_ub": 190,
+      "new_ub": 189,
+      "closed": true,
+      "beats_mint": true
+    },
+    {
+      "q": 4,
+      "n": 259,
+      "k": 7,
+      "mint_live_ub": 191,
+      "new_ub": 190,
+      "closed": true,
+      "beats_mint": true
+    },
+    {
+      "q": 4,
+      "n": 260,
+      "k": 7,
+      "mint_live_ub": 192,
+      "new_ub": 191,
+      "closed": true,
+      "beats_mint": true
+    },
+    {
+      "q": 2,
+      "n": 262,
+      "k": 54,
+      "mint_live_ub": 100,
+      "new_ub": 94,
+      "closed": false,
+      "beats_mint": true
+    },
+    {
+      "q": 2,
+      "n": 263,
+      "k": 55,
+      "mint_live_ub": 100,
+      "new_ub": 94,
+      "closed": false,
+      "beats_mint": true
+    },
+    {
+      "q": 3,
+      "n": 244,
+      "k": 23,
+      "mint_live_ub": 147,
+      "new_ub": 141,
+      "closed": false,
+      "beats_mint": true
+    },
+    {
+      "q": 3,
+      "n": 244,
+      "k": 24,
+      "mint_live_ub": 146,
+      "new_ub": 140,
+      "closed": false,
+      "beats_mint": true
+    },
+    {
+      "q": 4,
+      "n": 258,
+      "k": 20,
+      "mint_live_ub": 179,
+      "new_ub": 172,
+      "closed": false,
+      "beats_mint": true
+    },
+    {
+      "q": 4,
+      "n": 259,
+      "k": 20,
+      "mint_live_ub": 180,
+      "new_ub": 173,
+      "closed": false,
+      "beats_mint": true
+    },
+    {
+      "q": 8,
+      "n": 166,
+      "k": 12,
+      "mint_live_ub": 136,
+      "new_ub": 133,
+      "closed": false,
+      "beats_mint": true
+    },
+    {
+      "q": 8,
+      "n": 166,
+      "k": 14,
+      "mint_live_ub": 134,
+      "new_ub": 131,
+      "closed": false,
+      "beats_mint": true
+    }
+  ]
+}
