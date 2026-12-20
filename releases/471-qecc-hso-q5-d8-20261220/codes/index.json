@@ -1,0 +1,15 @@
+{
+  "codes": [
+    {
+      "label": "[[93, 69, 8]]_5",
+      "q": 5,
+      "Q": 25,
+      "n": 93,
+      "k": 69,
+      "r": 12,
+      "d": 8,
+      "file": "codes/qecc_q5_93_69_d8.json",
+      "matrix_sha256": "b78faeb8a55454bb3e8079b81f7ff6fa46334a04eb1b0d8af98492f29f55e8af"
+    }
+  ]
+}
