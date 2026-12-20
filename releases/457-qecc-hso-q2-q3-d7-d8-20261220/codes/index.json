@@ -1,0 +1,26 @@
+{
+  "codes": [
+    {
+      "label": "[[51, 27, 7]]_2",
+      "q": 2,
+      "Q": 4,
+      "n": 51,
+      "k": 27,
+      "r": 12,
+      "d": 7,
+      "file": "codes/qecc_q2_51_27_d7.json",
+      "matrix_sha256": "a1cd2e8db76602c3e3a959c703a6af8cb79aa1d14aedc15c2acf25f5714d1f8d"
+    },
+    {
+      "label": "[[48, 28, 7]]_3",
+      "q": 3,
+      "Q": 9,
+      "n": 48,
+      "k": 28,
+      "r": 10,
+      "d": 7,
+      "file": "codes/qecc_q3_48_28_d7.json",
+      "matrix_sha256": "a90bb4322b3dc4b86dc00740dcec22354982e0757097607335d1de9f1eed5656"
+    }
+  ]
+}
