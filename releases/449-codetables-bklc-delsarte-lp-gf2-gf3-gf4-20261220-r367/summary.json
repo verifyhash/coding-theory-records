@@ -1,0 +1,322 @@
+{
+  "snapshot_date": "2026-12-20",
+  "sources": [
+    "codetables.de/BKLC",
+    "mint.sbg.ac.at (spot-checked)"
+  ],
+  "root_non_dominated": 367,
+  "roots_by_q": {
+    "2": 215,
+    "3": 110,
+    "4": 42
+  },
+  "propagated_improved_cells": 7334,
+  "propagated_closed_cells": 2,
+  "max_delta_ub": 6,
+  "by_q": {
+    "2": {
+      "improved": 4946,
+      "closed": 0,
+      "ub_dist": {
+        "1": 1649,
+        "2": 2385,
+        "3": 600,
+        "4": 265,
+        "5": 45,
+        "6": 2
+      }
+    },
+    "3": {
+      "improved": 2244,
+      "closed": 0,
+      "ub_dist": {
+        "1": 2148,
+        "2": 96
+      }
+    },
+    "4": {
+      "improved": 144,
+      "closed": 2,
+      "ub_dist": {
+        "1": 126,
+        "2": 18
+      }
+    }
+  },
+  "spot_checks_count": 18,
+  "spot_checks_beat_codetables": 18,
+  "spot_checks_beat_mint": 18,
+  "spot_checks_beat_both": 18,
+  "spot_checks": [
+    {
+      "q": 2,
+      "n": 255,
+      "k": 48,
+      "lb": 76,
+      "new_ub": 94,
+      "codetables_live": [
+        76,
+        100
+      ],
+      "mint_live_ub": 100,
+      "beats_codetables": true,
+      "beats_mint": true,
+      "beats_both": true
+    },
+    {
+      "q": 2,
+      "n": 256,
+      "k": 49,
+      "lb": 76,
+      "new_ub": 94,
+      "codetables_live": [
+        76,
+        100
+      ],
+      "mint_live_ub": 100,
+      "beats_codetables": true,
+      "beats_mint": true,
+      "beats_both": true
+    },
+    {
+      "q": 2,
+      "n": 246,
+      "k": 48,
+      "lb": 70,
+      "new_ub": 90,
+      "codetables_live": [
+        70,
+        95
+      ],
+      "mint_live_ub": 95,
+      "beats_codetables": true,
+      "beats_mint": true,
+      "beats_both": true
+    },
+    {
+      "q": 2,
+      "n": 247,
+      "k": 42,
+      "lb": 82,
+      "new_ub": 94,
+      "codetables_live": [
+        82,
+        99
+      ],
+      "mint_live_ub": 99,
+      "beats_codetables": true,
+      "beats_mint": true,
+      "beats_both": true
+    },
+    {
+      "q": 2,
+      "n": 247,
+      "k": 48,
+      "lb": 71,
+      "new_ub": 91,
+      "codetables_live": [
+        71,
+        96
+      ],
+      "mint_live_ub": 96,
+      "beats_codetables": true,
+      "beats_mint": true,
+      "beats_both": true
+    },
+    {
+      "q": 2,
+      "n": 247,
+      "k": 49,
+      "lb": 69,
+      "new_ub": 90,
+      "codetables_live": [
+        69,
+        95
+      ],
+      "mint_live_ub": 95,
+      "beats_codetables": true,
+      "beats_mint": true,
+      "beats_both": true
+    },
+    {
+      "q": 3,
+      "n": 206,
+      "k": 25,
+      "lb": 97,
+      "new_ub": 115,
+      "codetables_live": [
+        97,
+        117
+      ],
+      "mint_live_ub": 120,
+      "beats_codetables": true,
+      "beats_mint": true,
+      "beats_both": true
+    },
+    {
+      "q": 3,
+      "n": 206,
+      "k": 26,
+      "lb": 95,
+      "new_ub": 114,
+      "codetables_live": [
+        95,
+        116
+      ],
+      "mint_live_ub": 120,
+      "beats_codetables": true,
+      "beats_mint": true,
+      "beats_both": true
+    },
+    {
+      "q": 3,
+      "n": 207,
+      "k": 26,
+      "lb": 96,
+      "new_ub": 115,
+      "codetables_live": [
+        96,
+        117
+      ],
+      "mint_live_ub": 120,
+      "beats_codetables": true,
+      "beats_mint": true,
+      "beats_both": true
+    },
+    {
+      "q": 3,
+      "n": 207,
+      "k": 27,
+      "lb": 95,
+      "new_ub": 114,
+      "codetables_live": [
+        95,
+        116
+      ],
+      "mint_live_ub": 120,
+      "beats_codetables": true,
+      "beats_mint": true,
+      "beats_both": true
+    },
+    {
+      "q": 3,
+      "n": 208,
+      "k": 27,
+      "lb": 96,
+      "new_ub": 115,
+      "codetables_live": [
+        96,
+        117
+      ],
+      "mint_live_ub": 120,
+      "beats_codetables": true,
+      "beats_mint": true,
+      "beats_both": true
+    },
+    {
+      "q": 3,
+      "n": 208,
+      "k": 28,
+      "lb": 95,
+      "new_ub": 114,
+      "codetables_live": [
+        95,
+        116
+      ],
+      "mint_live_ub": 119,
+      "beats_codetables": true,
+      "beats_mint": true,
+      "beats_both": true
+    },
+    {
+      "q": 4,
+      "n": 254,
+      "k": 7,
+      "lb": 186,
+      "new_ub": 186,
+      "codetables_live": [
+        186,
+        187
+      ],
+      "mint_live_ub": 187,
+      "beats_codetables": true,
+      "beats_mint": true,
+      "beats_both": true
+    },
+    {
+      "q": 4,
+      "n": 255,
+      "k": 7,
+      "lb": 187,
+      "new_ub": 187,
+      "codetables_live": [
+        187,
+        188
+      ],
+      "mint_live_ub": 188,
+      "beats_codetables": true,
+      "beats_mint": true,
+      "beats_both": true
+    },
+    {
+      "q": 4,
+      "n": 217,
+      "k": 7,
+      "lb": 154,
+      "new_ub": 158,
+      "codetables_live": [
+        154,
+        160
+      ],
+      "mint_live_ub": 160,
+      "beats_codetables": true,
+      "beats_mint": true,
+      "beats_both": true
+    },
+    {
+      "q": 4,
+      "n": 254,
+      "k": 20,
+      "lb": 150,
+      "new_ub": 169,
+      "codetables_live": [
+        150,
+        171
+      ],
+      "mint_live_ub": 176,
+      "beats_codetables": true,
+      "beats_mint": true,
+      "beats_both": true
+    },
+    {
+      "q": 4,
+      "n": 255,
+      "k": 11,
+      "lb": 175,
+      "new_ub": 181,
+      "codetables_live": [
+        175,
+        183
+      ],
+      "mint_live_ub": 184,
+      "beats_codetables": true,
+      "beats_mint": true,
+      "beats_both": true
+    },
+    {
+      "q": 4,
+      "n": 255,
+      "k": 12,
+      "lb": 172,
+      "new_ub": 179,
+      "codetables_live": [
+        172,
+        181
+      ],
+      "mint_live_ub": 183,
+      "beats_codetables": true,
+      "beats_mint": true,
+      "beats_both": true
+    }
+  ]
+}
