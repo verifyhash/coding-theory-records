@@ -1,0 +1,18 @@
+{
+  "title": "New Real Grassmannian Packing Lower Bounds (34 Cells, Squared Chordal Distance)",
+  "upload_type": "dataset",
+  "description": "34 verified real Grassmannian packing lower-bound certificates improving squared chordal distance records, checked via 80-digit Decimal Modified Gram-Schmidt.",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "keywords": [
+    "Grassmannian packing",
+    "chordal distance",
+    "subspace packing",
+    "verified lower bound"
+  ],
+  "version": "1.53.0"
+}
