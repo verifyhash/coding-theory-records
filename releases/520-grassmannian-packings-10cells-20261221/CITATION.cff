@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "New Real Grassmannian Packing Lower Bounds (10 Cells, Squared Chordal Distance)"
+message: "If you use these verified Grassmannian packings, please cite this metadata."
+type: dataset
+authors:
+  - name: VerifyHash
+license: MIT
+repository-code: "https://github.com/verifyhash/coding-theory-records"
+version: "1.51.0"
+doi: "10.5281/zenodo.25504480"
