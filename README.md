@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.47.0` | `2026-12-21T15:58:28Z` | **Improved Pure HSO Quantum Error-Correcting Code over GF(25): [[97, 69, 9]]_5** | [`10.5281/zenodo.25496910`](https://doi.org/10.5281/zenodo.25496910) | [`releases/505-qecc-hso-q5-d9-20261221/`](releases/505-qecc-hso-q5-d9-20261221/) |
 | `v1.46.0` | `2026-12-21T14:18:22Z` | **Improved Pure HSO Quantum Error-Correcting Code over GF(25): [[95, 67, 9]]_5** | [`10.5281/zenodo.25492780`](https://doi.org/10.5281/zenodo.25492780) | [`releases/503-qecc-hso-q5-d9-20261221/`](releases/503-qecc-hso-q5-d9-20261221/) |
 | `v1.45.0` | `2026-12-20T14:11:31Z` | **Improved Pure HSO Quantum Error-Correcting Code over GF(64): [[94, 76, 7]]_8** | [`10.5281/zenodo.25453921`](https://doi.org/10.5281/zenodo.25453921) | [`releases/483-qecc-hso-q8-d7-20261220/`](releases/483-qecc-hso-q8-d7-20261220/) |
 | `v1.44.0` | `2026-12-20T13:32:09Z` | **Improved Pure HSO Quantum Error-Correcting Code over GF(16): [[70, 54, 6]]_4** | [`10.5281/zenodo.25452881`](https://doi.org/10.5281/zenodo.25452881) | [`releases/480-qecc-hso-q4-d6-20261220/`](releases/480-qecc-hso-q4-d6-20261220/) |
