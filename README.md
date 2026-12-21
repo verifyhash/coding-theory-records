@@ -7,6 +7,7 @@ Each subdirectory under `releases/` is **100% self-contained and immutable**, ca
 
 | Tag | Verified (UTC) | Release | Zenodo DOI | Artifacts |
 | :---: | :---: | :--- | :--- | :--- |
+| `v1.52.0` | `2026-12-21T20:53:59Z` | **New Real Grassmannian Packing Lower Bounds (28 Cells, Squared Chordal Distance)** | [`10.5281/zenodo.25504785`](https://doi.org/10.5281/zenodo.25504785) | [`releases/521-grassmannian-packings-28cells-20261221/`](releases/521-grassmannian-packings-28cells-20261221/) |
 | `v1.51.0` | `2026-12-21T20:40:41Z` | **New Real Grassmannian Packing Lower Bounds (10 Cells, Squared Chordal Distance)** | [`10.5281/zenodo.25504480`](https://doi.org/10.5281/zenodo.25504480) | [`releases/520-grassmannian-packings-10cells-20261221/`](releases/520-grassmannian-packings-10cells-20261221/) |
 | `v1.50.0` | `2026-12-21T18:48:17Z` | **Improved Pure HSO Quantum Error-Correcting Code over GF(25): [[79, 53, 9]]_5** | [`10.5281/zenodo.25502042`](https://doi.org/10.5281/zenodo.25502042) | [`releases/517-qecc-hso-q5-d9-20261221/`](releases/517-qecc-hso-q5-d9-20261221/) |
 | `v1.49.0` | `2026-12-21T18:26:21Z` | **Improved Pure HSO Quantum Error-Correcting Code over GF(25): [[78, 52, 9]]_5** | [`10.5281/zenodo.25501547`](https://doi.org/10.5281/zenodo.25501547) | [`releases/515-qecc-hso-q5-d9-20261221/`](releases/515-qecc-hso-q5-d9-20261221/) |
